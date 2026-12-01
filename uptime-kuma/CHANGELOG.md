@@ -1,4 +1,7 @@
 # Changelog since v0.19.7
+- ⬆️ Update louislam/uptime-kuma to v2.5.13 (#429)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update slixmpp to v1.18.0 (#428)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
