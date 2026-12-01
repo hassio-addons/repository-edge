@@ -1,5 +1,5 @@
 name: chrony
-version: 6a3b44f
+version: 63c0846
 slug: chrony
 description: A local NTP (Network Time Protocol) server for cameras etc.
 url: https://github.com/hassio-addons/app-chrony
