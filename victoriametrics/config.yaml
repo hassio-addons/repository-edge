@@ -1,5 +1,5 @@
 name: VictoriaMetrics
-version: 512e01a
+version: e2bd660
 slug: victoriametrics
 description: Fast and resource efficient time series database for your metrics
 url: https://github.com/hassio-addons/app-victoriametrics
