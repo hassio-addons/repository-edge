@@ -833,10 +833,10 @@ SOFTWARE.
 [addon-doc-overseerr]: https://github.com/hassio-addons/app-seerr/blob/ace1d0c/README.md
 [overseerr-issue]: https://github.com/hassio-addons/app-seerr/issues
 [overseerr-version-shield]: https://img.shields.io/badge/version-ace1d0c-blue.svg
-[addon-sonarr]: https://github.com/hassio-addons/app-sonarr/tree/da52980
-[addon-doc-sonarr]: https://github.com/hassio-addons/app-sonarr/blob/da52980/README.md
+[addon-sonarr]: https://github.com/hassio-addons/app-sonarr/tree/7c2e5dc
+[addon-doc-sonarr]: https://github.com/hassio-addons/app-sonarr/blob/7c2e5dc/README.md
 [sonarr-issue]: https://github.com/hassio-addons/app-sonarr/issues
-[sonarr-version-shield]: https://img.shields.io/badge/version-da52980-blue.svg
+[sonarr-version-shield]: https://img.shields.io/badge/version-7c2e5dc-blue.svg
 [addon-sparkyfitness]: https://github.com/hassio-addons/app-sparkyfitness/tree/04844cb
 [addon-doc-sparkyfitness]: https://github.com/hassio-addons/app-sparkyfitness/blob/04844cb/README.md
 [sparkyfitness-issue]: https://github.com/hassio-addons/app-sparkyfitness/issues
