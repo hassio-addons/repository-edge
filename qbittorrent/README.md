@@ -53,5 +53,5 @@ If you are more interested in stable releases of our apps:
 [patreon]: https://www.patreon.com/frenck
 [project-stage-shield]: https://img.shields.io/badge/project%20stage-experimental-yellow.svg
 [qbittorrent]: https://www.qbittorrent.org/
-[release-shield]: https://img.shields.io/badge/version-ea077c2-blue.svg
-[release]: https://github.com/hassio-addons/app-qbittorrent/tree/ea077c2
+[release-shield]: https://img.shields.io/badge/version-caf8cb2-blue.svg
+[release]: https://github.com/hassio-addons/app-qbittorrent/tree/caf8cb2
