@@ -705,10 +705,10 @@ SOFTWARE.
 [addon-doc-appdaemon]: https://github.com/hassio-addons/app-appdaemon/blob/b6a1dce/README.md
 [appdaemon-issue]: https://github.com/hassio-addons/app-appdaemon/issues
 [appdaemon-version-shield]: https://img.shields.io/badge/version-b6a1dce-blue.svg
-[addon-audiobookshelf]: https://github.com/hassio-addons/app-audiobookshelf/tree/8521e5d
-[addon-doc-audiobookshelf]: https://github.com/hassio-addons/app-audiobookshelf/blob/8521e5d/README.md
+[addon-audiobookshelf]: https://github.com/hassio-addons/app-audiobookshelf/tree/6cce206
+[addon-doc-audiobookshelf]: https://github.com/hassio-addons/app-audiobookshelf/blob/6cce206/README.md
 [audiobookshelf-issue]: https://github.com/hassio-addons/app-audiobookshelf/issues
-[audiobookshelf-version-shield]: https://img.shields.io/badge/version-8521e5d-blue.svg
+[audiobookshelf-version-shield]: https://img.shields.io/badge/version-6cce206-blue.svg
 [addon-bazarr]: https://github.com/hassio-addons/app-bazarr/tree/5f91ff2
 [addon-doc-bazarr]: https://github.com/hassio-addons/app-bazarr/blob/5f91ff2/README.md
 [bazarr-issue]: https://github.com/hassio-addons/app-bazarr/issues
