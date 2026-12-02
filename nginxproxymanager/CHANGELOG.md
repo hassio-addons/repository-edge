@@ -1,4 +1,7 @@
 # Changelog since v4.1.1
+- ⬆️ Update NginxProxyManager/nginx-proxy-manager to v2.17.1 (#781)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.6.0 (#788)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
