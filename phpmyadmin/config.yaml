@@ -1,5 +1,5 @@
 name: phpMyAdmin
-version: 3527bcd
+version: 273bc12
 slug: phpmyadmin
 description: A web interface for the official MariaDB app
 url: https://github.com/hassio-addons/app-phpmyadmin
