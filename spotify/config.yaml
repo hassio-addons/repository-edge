@@ -1,5 +1,5 @@
 name: Spotify Connect
-version: b9124da
+version: 12baf3d
 slug: spotify
 description: Play Spotify music on your Home Assistant device
 url: https://github.com/hassio-addons/app-spotify-connect
