@@ -1,4 +1,10 @@
 # Changelog since v0.28.0
+- ⬆️ Update alpine_3_24/nginx to v1.30.8-r1 (#403)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update traccar/traccar to v6.18.0 (#402)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v21.1.0 (#400)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
