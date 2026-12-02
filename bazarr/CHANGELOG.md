@@ -1,4 +1,7 @@
 # Changelog since v0.7.0
+- ⬆️ Update alpine_3_24/ffmpeg to v8.1.4-r0 (#120)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v21.1.1 (#119)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
