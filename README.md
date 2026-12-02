@@ -865,10 +865,10 @@ SOFTWARE.
 [addon-doc-tailscale]: https://github.com/hassio-addons/app-tailscale/blob/8cc0276/README.md
 [tailscale-issue]: https://github.com/hassio-addons/app-tailscale/issues
 [tailscale-version-shield]: https://img.shields.io/badge/version-8cc0276-blue.svg
-[addon-tasmoadmin]: https://github.com/hassio-addons/app-tasmoadmin/tree/6db0e36
-[addon-doc-tasmoadmin]: https://github.com/hassio-addons/app-tasmoadmin/blob/6db0e36/README.md
+[addon-tasmoadmin]: https://github.com/hassio-addons/app-tasmoadmin/tree/508b281
+[addon-doc-tasmoadmin]: https://github.com/hassio-addons/app-tasmoadmin/blob/508b281/README.md
 [tasmoadmin-issue]: https://github.com/hassio-addons/app-tasmoadmin/issues
-[tasmoadmin-version-shield]: https://img.shields.io/badge/version-6db0e36-blue.svg
+[tasmoadmin-version-shield]: https://img.shields.io/badge/version-508b281-blue.svg
 [addon-tautulli]: https://github.com/hassio-addons/app-tautulli/tree/6305f01
 [addon-doc-tautulli]: https://github.com/hassio-addons/app-tautulli/blob/6305f01/README.md
 [tautulli-issue]: https://github.com/hassio-addons/app-tautulli/issues
