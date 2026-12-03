@@ -861,10 +861,10 @@ SOFTWARE.
 [addon-doc-syncthing]: https://github.com/hassio-addons/app-syncthing/blob/30ce6c2/README.md
 [syncthing-issue]: https://github.com/hassio-addons/app-syncthing/issues
 [syncthing-version-shield]: https://img.shields.io/badge/version-30ce6c2-blue.svg
-[addon-tailscale]: https://github.com/hassio-addons/app-tailscale/tree/71c1418
-[addon-doc-tailscale]: https://github.com/hassio-addons/app-tailscale/blob/71c1418/README.md
+[addon-tailscale]: https://github.com/hassio-addons/app-tailscale/tree/c8eba01
+[addon-doc-tailscale]: https://github.com/hassio-addons/app-tailscale/blob/c8eba01/README.md
 [tailscale-issue]: https://github.com/hassio-addons/app-tailscale/issues
-[tailscale-version-shield]: https://img.shields.io/badge/version-71c1418-blue.svg
+[tailscale-version-shield]: https://img.shields.io/badge/version-c8eba01-blue.svg
 [addon-tasmoadmin]: https://github.com/hassio-addons/app-tasmoadmin/tree/508b281
 [addon-doc-tasmoadmin]: https://github.com/hassio-addons/app-tasmoadmin/blob/508b281/README.md
 [tasmoadmin-issue]: https://github.com/hassio-addons/app-tasmoadmin/issues

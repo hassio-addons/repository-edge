@@ -1,4 +1,10 @@
 # Changelog since v0.30.7
+- Clean up S6 service dependency graph (#800) 
+- Make force noise 443 option configurable (#803)
+
+* Make force noise 443 option configurable
+
+* update force noise docs 
 - Rename always_use_derp option to tweaks.always_use_derp - ***config is automatically updated*** (#802)
 
 * Rename always_use_derp option to tweaks.always_use_derp - ***config is automatically updated***
