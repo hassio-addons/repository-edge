@@ -1,4 +1,13 @@
 # Changelog since v0.30.7
+- Rename always_use_derp option to tweaks.always_use_derp - ***config is automatically updated*** (#802)
+
+* Rename always_use_derp option to tweaks.always_use_derp - ***config is automatically updated***
+
+* make warning, error, fatal logging and exit.nok usage consistent
+
+warning: maybe not an error, or at least not now
+error: sg. went wrong, app will start, but user must act something
+fatal/exit.nok: sg. went wrong, app can't start up properly 
 - Refactor subnet protection log messages (#809)
 
 * fine tune subnet protection log messages
