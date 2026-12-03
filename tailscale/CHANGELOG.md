@@ -1,4 +1,7 @@
 # Changelog since v0.30.7
+- ⬆️ Update tailscale/tailscale to v1.106.3 (#810)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update alpine_3_24/nginx to v1.30.8-r1 (#808)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
