@@ -1,4 +1,9 @@
 # Changelog since v0.30.7
+- Refactor subnet protection log messages (#809)
+
+* fine tune subnet protection log messages
+
+* fix subnet log 
 - ⬆️ Update tailscale/tailscale to v1.106.3 (#810)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
