@@ -1,4 +1,15 @@
-# Changelog since v0.31.0
-- ⬆️ Update tailscale/tailscale to v1.106.4 (#812)
+# Changelog since v0.31.1
+- Handle IPv6-only tailnets (#801)
 
-Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+* handle ipv6 only tailnets
+
+* properly support ipv6 hassio network
+
+redirect all packets from hassio aiming MagicDNS, not only coming from hassio dns and su
+
+* forwarding variable names
+
+* ipv6
+
+* update IPv6 related docs 
+- allow DNS query forwarding toward exit nodes (#811) 
