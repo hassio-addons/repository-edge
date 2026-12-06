@@ -889,10 +889,10 @@ SOFTWARE.
 [addon-doc-unifi]: https://github.com/hassio-addons/app-unifi/blob/489b306/README.md
 [unifi-issue]: https://github.com/hassio-addons/app-unifi/issues
 [unifi-version-shield]: https://img.shields.io/badge/version-489b306-blue.svg
-[addon-uptime-kuma]: https://github.com/hassio-addons/app-uptime-kuma/tree/d2c166d
-[addon-doc-uptime-kuma]: https://github.com/hassio-addons/app-uptime-kuma/blob/d2c166d/README.md
+[addon-uptime-kuma]: https://github.com/hassio-addons/app-uptime-kuma/tree/63842ca
+[addon-doc-uptime-kuma]: https://github.com/hassio-addons/app-uptime-kuma/blob/63842ca/README.md
 [uptime-kuma-issue]: https://github.com/hassio-addons/app-uptime-kuma/issues
-[uptime-kuma-version-shield]: https://img.shields.io/badge/version-d2c166d-blue.svg
+[uptime-kuma-version-shield]: https://img.shields.io/badge/version-63842ca-blue.svg
 [addon-bitwarden]: https://github.com/hassio-addons/app-vaultwarden/tree/5b28288
 [addon-doc-bitwarden]: https://github.com/hassio-addons/app-vaultwarden/blob/5b28288/README.md
 [bitwarden-issue]: https://github.com/hassio-addons/app-vaultwarden/issues
