@@ -813,10 +813,10 @@ SOFTWARE.
 [addon-doc-plex]: https://github.com/hassio-addons/app-plex/blob/5959cbe/README.md
 [plex-issue]: https://github.com/hassio-addons/app-plex/issues
 [plex-version-shield]: https://img.shields.io/badge/version-5959cbe-blue.svg
-[addon-prowlarr]: https://github.com/hassio-addons/app-prowlarr/tree/fbae182
-[addon-doc-prowlarr]: https://github.com/hassio-addons/app-prowlarr/blob/fbae182/README.md
+[addon-prowlarr]: https://github.com/hassio-addons/app-prowlarr/tree/2a51a46
+[addon-doc-prowlarr]: https://github.com/hassio-addons/app-prowlarr/blob/2a51a46/README.md
 [prowlarr-issue]: https://github.com/hassio-addons/app-prowlarr/issues
-[prowlarr-version-shield]: https://img.shields.io/badge/version-fbae182-blue.svg
+[prowlarr-version-shield]: https://img.shields.io/badge/version-2a51a46-blue.svg
 [addon-radarr]: https://github.com/hassio-addons/app-radarr/tree/3170573
 [addon-doc-radarr]: https://github.com/hassio-addons/app-radarr/blob/3170573/README.md
 [radarr-issue]: https://github.com/hassio-addons/app-radarr/issues
