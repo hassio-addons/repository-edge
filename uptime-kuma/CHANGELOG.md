@@ -1,4 +1,7 @@
 # Changelog since v0.19.8
+- ⬆️ Update alpine_3_24/python3 to v3.14.11-r0 (#433)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update apprise to v2.4.0 (#432)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
