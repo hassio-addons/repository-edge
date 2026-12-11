@@ -1,4 +1,7 @@
 # Changelog since v0.14.0
+- ⬆️ Update alpine_3_24/go to v1.26.12-r0 (#423)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v21.1.0 (#421)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 

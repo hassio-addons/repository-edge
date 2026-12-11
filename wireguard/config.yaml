@@ -1,5 +1,5 @@
 name: WireGuard
-version: c592571
+version: 46e5a14
 slug: wireguard
 description: Fast, modern, secure VPN tunnel
 url: https://github.com/hassio-addons/app-wireguard

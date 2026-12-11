@@ -905,10 +905,10 @@ SOFTWARE.
 [addon-doc-whisparr]: https://github.com/hassio-addons/app-whisparr/blob/df6b71f/README.md
 [whisparr-issue]: https://github.com/hassio-addons/app-whisparr/issues
 [whisparr-version-shield]: https://img.shields.io/badge/version-df6b71f-blue.svg
-[addon-wireguard]: https://github.com/hassio-addons/app-wireguard/tree/c592571
-[addon-doc-wireguard]: https://github.com/hassio-addons/app-wireguard/blob/c592571/README.md
+[addon-wireguard]: https://github.com/hassio-addons/app-wireguard/tree/46e5a14
+[addon-doc-wireguard]: https://github.com/hassio-addons/app-wireguard/blob/46e5a14/README.md
 [wireguard-issue]: https://github.com/hassio-addons/app-wireguard/issues
-[wireguard-version-shield]: https://img.shields.io/badge/version-c592571-blue.svg
+[wireguard-version-shield]: https://img.shields.io/badge/version-46e5a14-blue.svg
 [addon-zwave-js-ui]: https://github.com/hassio-addons/app-zwave-js-ui/tree/06936fa
 [addon-doc-zwave-js-ui]: https://github.com/hassio-addons/app-zwave-js-ui/blob/06936fa/README.md
 [zwave-js-ui-issue]: https://github.com/hassio-addons/app-zwave-js-ui/issues
