@@ -1,4 +1,7 @@
 # Changelog since v0.1.0
+- ⬆️ Update alpine_3_24/nginx to v1.30.9-r0 (#48)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update pnpm to v12.28.0 (#47)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
