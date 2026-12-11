@@ -929,10 +929,10 @@ SOFTWARE.
 [addon-doc-n8n]: https://github.com/hassio-addons/app-n8n/blob/94dec85/README.md
 [n8n-issue]: https://github.com/hassio-addons/app-n8n/issues
 [n8n-version-shield]: https://img.shields.io/badge/version-94dec85-blue.svg
-[addon-phpmyadmin]: https://github.com/hassio-addons/app-phpmyadmin/tree/273bc12
-[addon-doc-phpmyadmin]: https://github.com/hassio-addons/app-phpmyadmin/blob/273bc12/README.md
+[addon-phpmyadmin]: https://github.com/hassio-addons/app-phpmyadmin/tree/0a5e153
+[addon-doc-phpmyadmin]: https://github.com/hassio-addons/app-phpmyadmin/blob/0a5e153/README.md
 [phpmyadmin-issue]: https://github.com/hassio-addons/app-phpmyadmin/issues
-[phpmyadmin-version-shield]: https://img.shields.io/badge/version-273bc12-blue.svg
+[phpmyadmin-version-shield]: https://img.shields.io/badge/version-0a5e153-blue.svg
 [addon-qbittorrent]: https://github.com/hassio-addons/app-qbittorrent/tree/621f107
 [addon-doc-qbittorrent]: https://github.com/hassio-addons/app-qbittorrent/blob/621f107/README.md
 [qbittorrent-issue]: https://github.com/hassio-addons/app-qbittorrent/issues
