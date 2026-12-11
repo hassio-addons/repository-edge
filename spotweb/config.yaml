@@ -1,5 +1,5 @@
 name: Spotweb
-version: cccad6c
+version: '7020e32'
 slug: spotweb
 description: A decentralized usenet community based on the Spotnet protocol
 url: https://github.com/hassio-addons/app-spotweb
