@@ -1,4 +1,43 @@
 # Changelog since v0.31.1
+- Reconfigure forwarding to host when host IP changes (#820)
+
+* move SU accessibility test from subnet to dispatcher
+
+* longrun forwarding service
+
+* fix forwarding
+
+* fix race in dispatcher
+
+* fix forwarding, thanks bunny
+
+* fix forwarding, again, thanks bunny
+
+* fix forwarding
+
+* simplify regexes
+
+* remove workaround
+
+* make warning, error, fatal logging and exit.nok usage consistent
+
+warning: maybe not an error, or at least not now
+error: sg. went wrong, app will start, but user must act something
+fatal/exit.nok: sg. went wrong, app can't start up properly
+
+* use pkill
+
+* properly check ipvx availability
+
+* check LAN availability on startup of subnet protection
+
+* fix unnecessary default interface check in nm-dispatcher-monitor
+
+* remove caching from subnet-routes
+
+* increase robustness for forwarding config change tests
+
+* fix forwarding config change reporting for IPv6-only tailnets 
 - Make warning, error and fatal logging consistent (#819)
 
 * make warning, error, fatal logging and exit.nok usage consistent
