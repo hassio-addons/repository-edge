@@ -1,4 +1,7 @@
 # Changelog since v0.19.8
+- ⬆️ Update alpine_3_24/nodejs to v24.24.0-r0 (#434)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update alpine_3_24/python3 to v3.14.11-r0 (#433)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
