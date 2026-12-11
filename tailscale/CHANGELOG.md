@@ -1,4 +1,14 @@
 # Changelog since v0.31.1
+- Make warning, error and fatal logging consistent (#819)
+
+* make warning, error, fatal logging and exit.nok usage consistent
+
+warning: maybe not an error, or at least not now
+error: sg. went wrong, app will start, but user must act something
+fatal/exit.nok: sg. went wrong, app can't start up properly
+
+* refactor wait-for-local-network's error logging 
+- Recalculate subnet protection on the reapply nm-dispatcher action also (#818) 
 - Properly handle s6 service readiness notifications (#813)
 
 * readiness - web, nginx
