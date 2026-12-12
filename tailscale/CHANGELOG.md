@@ -1,4 +1,25 @@
 # Changelog since v0.31.1
+- Create IPv4->IPv6 MagicDNS proxy for IPv6-only tailnets (#822)
+
+* add socat proxies for ipv6-only tailnets (no auto-reconfig yet)
+
+* fix socat log
+
+* properly check ipvx availability
+
+* Fix IP address cache handling of MagicDNS ingress proxy
+
+* disable shellcheck, the input for grep -q is way below the buffer size
+
+* Add reuseaddr option to socat command
+
+Updated socat command to include reuseaddr option for better handling of UDP connections.
+
+Co-authored-by: Copilot Autofix powered by AI <175728472+Copilot@users.noreply.github.com>
+
+---------
+
+Co-authored-by: Copilot Autofix powered by AI <175728472+Copilot@users.noreply.github.com> 
 - Reconfigure forwarding to host when host IP changes (#820)
 
 * move SU accessibility test from subnet to dispatcher
