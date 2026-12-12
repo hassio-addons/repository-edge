@@ -1,4 +1,5 @@
 # Changelog since v0.31.1
+- Log only warning for missing xt-owner filter in case of ingress proxy (#824) 
 - ⬆️ Update tailscale/tailscale to v1.106.5 (#823)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
