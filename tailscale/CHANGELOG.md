@@ -1,4 +1,7 @@
 # Changelog since v0.31.1
+- ⬆️ Update tailscale/tailscale to v1.106.5 (#823)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - Create IPv4->IPv6 MagicDNS proxy for IPv6-only tailnets (#822)
 
 * add socat proxies for ipv6-only tailnets (no auto-reconfig yet)
