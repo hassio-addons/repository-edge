@@ -1,4 +1,27 @@
 # Changelog since v0.31.1
+- Display error banner after non-fatal startup errors (#825)
+
+* display error banner service and calling script
+
+* fine tune key expiry and dns config messages
+
+* disable exit node instead of halting app startup
+
+* split extra long log messages
+
+* fix typos
+
+* test IPv6 in services.target
+
+* fix shellcheck
+
+* fine tune services target log messages
+
+* use ipcalc for IPv6 address validation
+
+* fix failed merge conflict resolution
+
+* better regex 
 - Log only warning for missing xt-owner filter in case of ingress proxy (#824) 
 - ⬆️ Update tailscale/tailscale to v1.106.5 (#823)
 
