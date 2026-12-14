@@ -1,4 +1,25 @@
 # Changelog since v0.34.1
+- 🐛 Fix direct access to sensitive files under /data (#539)
+
+The regex location for static assets took precedence over the prefix
+location denying /data/, so any .json file in the data volume (notably
+MyConfig.json, containing the admin password hash and MQTT credentials)
+was served unauthenticated. Using ^~ skips regex evaluation for /data/
+entirely. Firmware downloads are unaffected since /data/firmwares is
+the longer prefix.
+
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
+- 🐛 Add php85-openssl extension (#544)
+
+TasmoAdmin v5 uses openssl for device password encryption
+(DevicePasswordCipher). The PHP openssl extension is not loaded in
+the image, causing a fatal error and HTTP 500 on every request:
+
+    PHP Fatal error: Uncaught Error: Call to undefined function
+    TasmoAdmin\openssl_cipher_iv_length() in
+    src/DevicePasswordCipher.php:19
+
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - ⬆️ Update alpine_3_24/nginx to v1.30.9-r0 (#546)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
