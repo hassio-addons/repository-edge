@@ -1,4 +1,7 @@
 # Changelog since v5.2.3
+- ⬆️ Update philippe44/AirConnect to v1.12.7 (#276)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update philippe44/AirConnect to v1.12.5 (#275)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
