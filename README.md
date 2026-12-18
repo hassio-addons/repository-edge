@@ -681,10 +681,10 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-[addon-actual-budget]: https://github.com/hassio-addons/app-actual-budget/tree/066a4eb
-[addon-doc-actual-budget]: https://github.com/hassio-addons/app-actual-budget/blob/066a4eb/README.md
+[addon-actual-budget]: https://github.com/hassio-addons/app-actual-budget/tree/01c7c32
+[addon-doc-actual-budget]: https://github.com/hassio-addons/app-actual-budget/blob/01c7c32/README.md
 [actual-budget-issue]: https://github.com/hassio-addons/app-actual-budget/issues
-[actual-budget-version-shield]: https://img.shields.io/badge/version-066a4eb-blue.svg
+[actual-budget-version-shield]: https://img.shields.io/badge/version-01c7c32-blue.svg
 [addon-adguard]: https://github.com/hassio-addons/app-adguard-home/tree/067c420
 [addon-doc-adguard]: https://github.com/hassio-addons/app-adguard-home/blob/067c420/README.md
 [adguard-issue]: https://github.com/hassio-addons/app-adguard-home/issues
