@@ -1,4 +1,10 @@
 # Changelog since v0.2.2
+- ⬆️ Update alpine_3_24/nginx to v1.30.9-r0 (#35)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update alpine_3_24/nodejs to v24.24.0-r0 (#36)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update alpine_3_24/python3 to v3.14.11-r0 (#34)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
