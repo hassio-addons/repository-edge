@@ -733,10 +733,10 @@ SOFTWARE.
 [addon-doc-example]: https://github.com/hassio-addons/app-example/blob/1cbc95b/README.md
 [example-issue]: https://github.com/hassio-addons/app-example/issues
 [example-version-shield]: https://img.shields.io/badge/version-1cbc95b-blue.svg
-[addon-ftp]: https://github.com/hassio-addons/app-ftp/tree/d286d4b
-[addon-doc-ftp]: https://github.com/hassio-addons/app-ftp/blob/d286d4b/README.md
+[addon-ftp]: https://github.com/hassio-addons/app-ftp/tree/b60b154
+[addon-doc-ftp]: https://github.com/hassio-addons/app-ftp/blob/b60b154/README.md
 [ftp-issue]: https://github.com/hassio-addons/app-ftp/issues
-[ftp-version-shield]: https://img.shields.io/badge/version-d286d4b-blue.svg
+[ftp-version-shield]: https://img.shields.io/badge/version-b60b154-blue.svg
 [addon-file-explorer]: https://github.com/hassio-addons/app-file-explorer/tree/97a5980
 [addon-doc-file-explorer]: https://github.com/hassio-addons/app-file-explorer/blob/97a5980/README.md
 [file-explorer-issue]: https://github.com/hassio-addons/app-file-explorer/issues
