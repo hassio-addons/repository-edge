@@ -1,4 +1,13 @@
 # Changelog since v0.23.2
+- ⬆️ Update Python to v3.14.11-r0 (#721)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update alpine_3_24/nginx to v1.30.9-r0 (#722)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update alpine_3_24/nginx to v1.30.8-r2 (#718)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update fastapi to v0.165.1 (#714)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
