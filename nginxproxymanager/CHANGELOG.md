@@ -1,4 +1,10 @@
 # Changelog since v4.2.0
+- ⬆️ Update nginx to v1.31.11-1~trixie (#790)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update certbot to v5.12.1 (#793)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update certbot to v5.12.0 (#792)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
