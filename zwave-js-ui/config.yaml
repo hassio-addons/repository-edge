@@ -1,5 +1,5 @@
 name: Z-Wave JS UI
-version: cbe7937
+version: c67638c
 slug: zwavejs2mqtt
 description: Fully configurable Z-Wave JS gateway and control panel
 url: https://github.com/hassio-addons/app-zwave-js-ui
