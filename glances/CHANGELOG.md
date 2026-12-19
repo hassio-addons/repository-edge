@@ -1,4 +1,10 @@
 # Changelog since v0.23.2
+- ⬆️ Update uvicorn to v0.58.0 (#719)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update fastapi to v0.168.3 (#715)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update Python to v3.14.11-r0 (#721)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
