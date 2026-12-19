@@ -1,4 +1,10 @@
 # Changelog since v0.7.0
+- ⬆️ Update alpine_3_24/python3 to v3.14.11-r0 (#121)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update alpine_3_24/python3-dev to v3.14.11-r0 (#122)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update alpine_3_24/ffmpeg to v8.1.4-r0 (#120)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
