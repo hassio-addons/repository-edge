@@ -1,4 +1,10 @@
 # Changelog since v0.5.0
+- ⬆️ Update Python to v3.14.11-r0 (#206)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update alpine_3_24/libffi-dev to v3.8.3-r0 (#205)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update alpine_3_24/libffi-dev to v3.8.2-r0 (#203)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
