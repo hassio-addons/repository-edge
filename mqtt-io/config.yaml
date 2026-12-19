@@ -1,5 +1,5 @@
 name: MQTT IO
-version: ab4930d
+version: dbc9450
 slug: mqtt-io
 description: Expose GPIO modules and digital sensors via MQTT for remote control and
   monitoring.

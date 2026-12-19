@@ -1,4 +1,7 @@
 # Changelog since v0.5.0
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v21.1.1 (#204)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update adafruit-circuitpython-ads1x15 to v3.0.6 (#207)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 

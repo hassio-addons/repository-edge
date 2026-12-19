@@ -31,5 +31,5 @@ If you are more interested in stable releases of our apps:
 
 [maintenance-shield]: https://img.shields.io/maintenance/yes/2026.svg
 [project-stage-shield]: https://img.shields.io/badge/project%20stage-experimental-yellow.svg
-[release-shield]: https://img.shields.io/badge/version-ab4930d-blue.svg
-[release]: https://github.com/hassio-addons/app-mqtt-io/tree/ab4930d
+[release-shield]: https://img.shields.io/badge/version-dbc9450-blue.svg
+[release]: https://github.com/hassio-addons/app-mqtt-io/tree/dbc9450
