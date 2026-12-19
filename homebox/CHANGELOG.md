@@ -1,4 +1,7 @@
 # Changelog since v0.1.0
+- ⬆️ Update pnpm to v12.30.1 (#50)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update pnpm to v12.29.0 (#49)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
