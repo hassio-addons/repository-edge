@@ -1,4 +1,7 @@
 # Changelog since v0.5.0
+- ⬆️ Update adafruit-circuitpython-ads1x15 to v3.0.6 (#207)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update Python to v3.14.11-r0 (#206)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
