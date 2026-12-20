@@ -1,4 +1,14 @@
 # Changelog since v0.32.1
+- Fix link-local filter for subnet protection (#831) 
+- Skip link-local addresses when setting up forwarding (#829)
+
+* Skip link-local addresses when setting up forwarding
+
+* simplify ipv6 regex, use string comparison for ipv4
+
+---------
+
+Co-authored-by: Laszlo Magyar <lmagyar1973@gmail.com> 
 - ⬆️ Update App base image to v22 (#828)
 
 * ⬆️ Update App base image to v22
