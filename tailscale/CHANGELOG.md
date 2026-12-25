@@ -1,4 +1,5 @@
 # Changelog since v0.32.2
+- Fix indentation in stage2_hook script (#840) 
 - Use awk for log filtering instead of sed (#838)
 
 BusyBox sed reads one line ahead so it knows whether the current line is the last one (the $ address). Line N is only processed once line N+1 arrives or the input closes.
