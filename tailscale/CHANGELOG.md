@@ -1,4 +1,9 @@
 # Changelog since v0.32.2
+- Temporary workaround for missing owner filter for tailscaled on ingress DNS proxy's inward OUTPUT chain, until HA OS 19.0 is released (#839)
+
+* Temporary workaround for owner filter for tailscaled on ingress DNS proxy's OUTPUT chain (inward), until HA OS 19.0 is available
+
+* fix shellchecks 
 - Fix indentation in stage2_hook script (#840) 
 - Use awk for log filtering instead of sed (#838)
 
