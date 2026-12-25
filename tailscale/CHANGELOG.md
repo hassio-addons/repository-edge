@@ -1,4 +1,9 @@
 # Changelog since v0.32.2
+- Use awk for log filtering instead of sed (#838)
+
+BusyBox sed reads one line ahead so it knows whether the current line is the last one (the $ address). Line N is only processed once line N+1 arrives or the input closes.
+
+stdbuf can't fix that, because this isn't a buffering problem: sed is deliberately holding the line. 
 - Drop superfluous arguments from awk commands (#837) 
 - Make regexs consistent in config.yaml (#836) 
 - Make sed, grep and awk parameter usage consistent (#835) 
