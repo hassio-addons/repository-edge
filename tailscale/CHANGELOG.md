@@ -1,4 +1,16 @@
 # Changelog since v0.32.3
+- Fix some typos (#843)
+
+* fix formatting
+
+* Fix typos in docs
+
+* fix typos in log messages
+
+---------
+
+Co-authored-by: Andrii Abramov <11317222+aaabramov@users.noreply.github.com> 
+- Log warning when watchdog is disabled (#844) 
 - Recommend enabling the Watchdog option in docs (#841)
 
 * Fix typos in docs
