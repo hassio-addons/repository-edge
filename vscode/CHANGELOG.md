@@ -1,4 +1,7 @@
 # Changelog since v7.2.0
+- ⬆️: migrate config .github/renovate.json (#1193)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - Give the changed files of code-server a new address (#1192)
 
 Browsers keep the files of code-server for a year, and their address only
