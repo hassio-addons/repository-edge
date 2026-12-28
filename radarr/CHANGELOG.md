@@ -1,4 +1,7 @@
 # Changelog since v0.32.0
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v21.1.1 (#122)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update alpine_3_24/sqlite-libs to v3.54.1-r1 (#123)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
