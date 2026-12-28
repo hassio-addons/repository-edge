@@ -749,10 +749,10 @@ SOFTWARE.
 [addon-doc-freshrss]: https://github.com/hassio-addons/app-freshrss/blob/42c67de/README.md
 [freshrss-issue]: https://github.com/hassio-addons/app-freshrss/issues
 [freshrss-version-shield]: https://img.shields.io/badge/version-42c67de-blue.svg
-[addon-glances]: https://github.com/hassio-addons/app-glances/tree/6e702cd
-[addon-doc-glances]: https://github.com/hassio-addons/app-glances/blob/6e702cd/README.md
+[addon-glances]: https://github.com/hassio-addons/app-glances/tree/ccc627e
+[addon-doc-glances]: https://github.com/hassio-addons/app-glances/blob/ccc627e/README.md
 [glances-issue]: https://github.com/hassio-addons/app-glances/issues
-[glances-version-shield]: https://img.shields.io/badge/version-6e702cd-blue.svg
+[glances-version-shield]: https://img.shields.io/badge/version-ccc627e-blue.svg
 [addon-grafana]: https://github.com/hassio-addons/app-grafana/tree/71d9260
 [addon-doc-grafana]: https://github.com/hassio-addons/app-grafana/blob/71d9260/README.md
 [grafana-issue]: https://github.com/hassio-addons/app-grafana/issues

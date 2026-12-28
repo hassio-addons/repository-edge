@@ -1,4 +1,7 @@
 # Changelog since v0.23.2
+- ⬆️ Update fastapi to v0.170.1 (#726)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update fastapi to v0.169.1 (#724)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
