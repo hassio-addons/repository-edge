@@ -1,4 +1,13 @@
 # Changelog since v0.19.3
+- ⬆️ Update mikefarah/yq to v4.55.1 (#568)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update ghcr.io/astral-sh/uv Docker tag to v0.14.0 (#567)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.6.0 (#566)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update ghcr.io/astral-sh/uv Docker tag to v0.13.10 (#565)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
