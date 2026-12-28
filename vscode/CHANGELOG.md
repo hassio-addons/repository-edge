@@ -1,4 +1,12 @@
 # Changelog since v7.2.0
+- Give the changed files of code-server a new address (#1192)
+
+Browsers keep the files of code-server for a year, and their address only
+changes with its version. Studio already had this version before #1191, so
+the pages of extensions stayed empty for people who had opened it before.
+
+The address now carries a mark that is made from the changed files. A file
+with a version in its address, like a.png?v=2, now also loads over HTTP. 
 - Show the pages of extensions over plain HTTP (#1191)
 
 VS Code loads such a page through a service worker, which a browser only
