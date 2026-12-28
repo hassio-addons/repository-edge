@@ -1,4 +1,15 @@
 # Changelog since v7.2.0
+- Build in Spook, and remove what it replaces (#1187)
+
+* Build in Spook, and remove what it replaces
+
+* Use Spook 6.2.0
+
+Spook for VS Code is in the Visual Studio Marketplace now, so its
+version replaces the placeholder. 
+- ⬆️ Update cdr/code-server to v4.151.0 (#1188)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update esphome to v2026.12.2 (#1189)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
