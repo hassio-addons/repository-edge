@@ -1,4 +1,12 @@
 # Changelog since v7.2.0
+- Show the pages of extensions over plain HTTP (#1191)
+
+VS Code loads such a page through a service worker, which a browser only
+has over HTTPS. On http://homeassistant.local:8123 the page stayed empty,
+like the preview of a Markdown file and most pages of Spook.
+
+Over plain HTTP, code-server now shows them without a service worker and
+gets their files straight from the server. Over HTTPS nothing changes. 
 - Build in Spook, and remove what it replaces (#1187)
 
 * Build in Spook, and remove what it replaces
