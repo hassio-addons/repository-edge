@@ -1,4 +1,5 @@
 # Changelog since v0.32.3
+- Refactor finish scripts (#845) 
 - Common log-formatter service for magicdns-ingress-ipv4-proxies and web services (#842) 
 - Fix some typos (#843)
 
