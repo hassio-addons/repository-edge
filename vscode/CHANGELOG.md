@@ -1,4 +1,21 @@
 # Changelog since v7.2.0
+- ⬆️ Update esphome to v2026.12.3 (#1195)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- Trust the workspace, and clean up closed sessions sooner (#1194)
+
+Spook does not connect or recognize files in a folder that is not trusted,
+and VS Code only shows a banner about that. The app is made to edit your own
+configuration, so Workspace Trust is now off.
+
+Every time Studio is opened, it starts a new extension host. Those of closed
+sessions stayed for 3 hours and piled up in memory. They now go after 10
+minutes.
+
+The YAML extension also learns the !input tag. It sometimes checked a
+blueprint before Spook took over, and its errors about the tag stayed.
+
+This also updates openssl and locales to their security updates. 
 - ⬆️: migrate config .github/renovate.json (#1193)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
