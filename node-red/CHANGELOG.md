@@ -1,4 +1,13 @@
 # Changelog since v22.2.2
+- ⬆️ Update node-red-contrib-home-assistant-websocket to v0.89.1 (#2325)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update node-red-node-email to v5.5.4 (#2331)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update node-red-node-smooth to v0.1.3 (#2332)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update node-red-node-serialport to v2.1.1 (#2324)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
