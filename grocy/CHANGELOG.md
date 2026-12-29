@@ -1,4 +1,16 @@
 # Changelog since v0.26.5
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22 (#603)
+
+* ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22
+
+* ⬆️ Update Alpine packages for base image v22 (Alpine 3.25)
+
+npm 12 refuses git dependencies by default, allow the one Grocy lists itself.
+
+---------
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - ⬆️ Update grocy/grocy to v4.8.1 (#604)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
