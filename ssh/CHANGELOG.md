@@ -1,4 +1,7 @@
 # Changelog since v24.2.1
+- ⬆️ Update home-assistant/cli to v6.2.0 (#1198)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22 (#1206)
 
 * ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22
