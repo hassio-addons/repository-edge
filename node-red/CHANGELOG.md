@@ -1,4 +1,7 @@
 # Changelog since v22.2.2
+- ⬆️ Update node-red-node-serialport to v2.1.1 (#2324)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update js-yaml to v5.6.2 (#2335)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
