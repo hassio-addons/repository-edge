@@ -1,4 +1,21 @@
 # Changelog since v0.2.2
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22 (#37)
+
+* ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22
+
+* Update Alpine package pins for base image 22 (Alpine 3.25)
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+* 🐛 Fix startup crash on Node 26
+
+buffer-equal-constant-time still relies on SlowBuffer, which Node 26 removed. Patch both copies in the image and load them during the build, so a regression fails there instead of at startup.
+
+---------
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev>
+Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com> 
 - ⬆️ Update alpine_3_24/nginx to v1.30.9-r0 (#35)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
