@@ -1,4 +1,38 @@
 # Changelog since v24.2.1
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22 (#1206)
+
+* ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22
+
+* Update pinned Alpine packages for Alpine 3.25
+
+The v22 base image moves to Alpine 3.25, which no longer carries several
+of the pinned package versions. Bump all pins to their Alpine 3.25
+versions and point the Renovate Alpine datasource at v3.25.
+
+* ⬆️ Update alpine_3_25/screen to v5.0.4-r0
+
+---------
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
+- ⬆️ Update alpine_3_24/nano-syntax to v9.4-r0 (#1205)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update alpine_3_24/nano to v9.4-r0 (#1204)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update Python to v3.14.11-r0 (#1203)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update alpine_3_24/libffi-dev to v3.8.3-r0 (#1202)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update alpine_3_24/sqlite to v3.54.1-r1 (#1201)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update OpenSSL to v3.5.10-r0 (#1196)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update alpine_3_24/libffi-dev to v3.8.2-r0 (#1195)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
