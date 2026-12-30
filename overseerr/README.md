@@ -38,5 +38,5 @@ If you are more interested in stable releases of our apps:
 
 [maintenance-shield]: https://img.shields.io/maintenance/yes/2026.svg
 [project-stage-shield]: https://img.shields.io/badge/project%20stage-experimental-yellow.svg
-[release-shield]: https://img.shields.io/badge/version-be832f7-blue.svg
-[release]: https://github.com/hassio-addons/app-seerr/tree/be832f7
+[release-shield]: https://img.shields.io/badge/version-2eacce3-blue.svg
+[release]: https://github.com/hassio-addons/app-seerr/tree/2eacce3

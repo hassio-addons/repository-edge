@@ -1,4 +1,7 @@
 # Changelog since v0.3.0
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 (#64)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update nodejs to v22.24.0-1nodesource1 (#63)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 

@@ -829,10 +829,10 @@ SOFTWARE.
 [addon-doc-sqlite-web]: https://github.com/hassio-addons/app-sqlite-web/blob/84f5034/README.md
 [sqlite-web-issue]: https://github.com/hassio-addons/app-sqlite-web/issues
 [sqlite-web-version-shield]: https://img.shields.io/badge/version-84f5034-blue.svg
-[addon-overseerr]: https://github.com/hassio-addons/app-seerr/tree/be832f7
-[addon-doc-overseerr]: https://github.com/hassio-addons/app-seerr/blob/be832f7/README.md
+[addon-overseerr]: https://github.com/hassio-addons/app-seerr/tree/2eacce3
+[addon-doc-overseerr]: https://github.com/hassio-addons/app-seerr/blob/2eacce3/README.md
 [overseerr-issue]: https://github.com/hassio-addons/app-seerr/issues
-[overseerr-version-shield]: https://img.shields.io/badge/version-be832f7-blue.svg
+[overseerr-version-shield]: https://img.shields.io/badge/version-2eacce3-blue.svg
 [addon-sonarr]: https://github.com/hassio-addons/app-sonarr/tree/7448a08
 [addon-doc-sonarr]: https://github.com/hassio-addons/app-sonarr/blob/7448a08/README.md
 [sonarr-issue]: https://github.com/hassio-addons/app-sonarr/issues
