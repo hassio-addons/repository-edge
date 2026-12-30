@@ -1,4 +1,16 @@
 # Changelog since v0.6.0
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22 (#65)
+
+* ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22
+
+* ⬆️ Update Alpine packages for base image v22 (Alpine 3.25)
+
+npm 12 skips install scripts unless told otherwise, which left n8n without its native modules. Allow them, load the essential ones during the build so it fails there instead of at startup, and override the Kafka client with a version that ships Node 26 binaries.
+
+---------
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - ⬆️ Update alpine_3_24/nodejs to v24.24.0-r0 (#64)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
