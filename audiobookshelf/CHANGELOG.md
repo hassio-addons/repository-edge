@@ -1,4 +1,7 @@
 # Changelog since v0.2.2
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 (#43)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - Fix audio streams being cut off for slow clients (#41)
 
 Co-authored-by: Franck Nijhof <git@frenck.dev> 
