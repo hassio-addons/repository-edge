@@ -1,4 +1,18 @@
 # Changelog since v6.3.2
+- Add Hebrew translations for block host settings (#731)
+
+* Add Hebrew translations for block host settings
+
+Added translations for safe browsing and parental control block hosts in Hebrew.
+
+* 🌎 Separate the two sentences
+
+---------
+
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
+- Use faster health checks during startup (#747)
+
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - ⬆️ Update hassio-addons/workflows action to v5.0.1 (#763)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
