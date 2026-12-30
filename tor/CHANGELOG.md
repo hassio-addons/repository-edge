@@ -1,4 +1,7 @@
 # Changelog since v8.2.0
+- docs: update Tor docs link (#349)
+
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22 (#368)
 
 * ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22
