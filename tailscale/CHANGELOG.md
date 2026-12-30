@@ -1,4 +1,7 @@
 # Changelog since v0.32.3
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 (#847)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update App base image to v22.0.1 (#846)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
