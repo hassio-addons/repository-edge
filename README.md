@@ -885,10 +885,10 @@ SOFTWARE.
 [addon-doc-traccar]: https://github.com/hassio-addons/app-traccar/blob/8af2613/README.md
 [traccar-issue]: https://github.com/hassio-addons/app-traccar/issues
 [traccar-version-shield]: https://img.shields.io/badge/version-8af2613-blue.svg
-[addon-unifi]: https://github.com/hassio-addons/app-unifi/tree/489b306
-[addon-doc-unifi]: https://github.com/hassio-addons/app-unifi/blob/489b306/README.md
+[addon-unifi]: https://github.com/hassio-addons/app-unifi/tree/438de9c
+[addon-doc-unifi]: https://github.com/hassio-addons/app-unifi/blob/438de9c/README.md
 [unifi-issue]: https://github.com/hassio-addons/app-unifi/issues
-[unifi-version-shield]: https://img.shields.io/badge/version-489b306-blue.svg
+[unifi-version-shield]: https://img.shields.io/badge/version-438de9c-blue.svg
 [addon-uptime-kuma]: https://github.com/hassio-addons/app-uptime-kuma/tree/82f54e7
 [addon-doc-uptime-kuma]: https://github.com/hassio-addons/app-uptime-kuma/blob/82f54e7/README.md
 [uptime-kuma-issue]: https://github.com/hassio-addons/app-uptime-kuma/issues
