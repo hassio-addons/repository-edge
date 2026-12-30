@@ -30,9 +30,9 @@ comparison to installing any other Home Assistant app.
 1. Check the logs of the "Stirling PDF" app to see if everything went well.
 1. Click the "OPEN WEB UI" button to open the Stirling PDF web interface.
 
-This app is a large download. It carries a Java runtime, a headless
-LibreOffice, an OCR engine and the usual row of PDF command line tools,
-because that is what the tools in the interface are made of.
+This app is a large download. It carries a Java runtime, an OCR engine, a set
+of fonts and the usual row of PDF command line tools, because that is what the
+tools in the interface are made of.
 
 The first start takes a minute or two longer than later ones, while it writes
 its settings and prepares its database.
@@ -73,7 +73,7 @@ A few worth knowing about:
 - **Compress** takes a size target and works towards it, which is the usual
   answer to an upload form that refuses anything over ten megabytes.
 - **Convert** goes both ways between PDF and Word, Excel, PowerPoint, images,
-  HTML and Markdown. The office side is real LibreOffice doing the work.
+  HTML and Markdown, and from PDF to EPUB.
 - **Redact** in its automatic mode removes the text underneath rather than
   drawing a black box over it, which is the part people usually get wrong.
 - **Pipeline** saves a sequence of operations and runs it over a batch of
@@ -228,17 +228,11 @@ in front of this app is already doing it.
 
 ## What is missing
 
-Two things upstream ships that this app does not:
-
-- **PDF to EPUB.** It is the only tool that needs Calibre, and Calibre costs
-  833MB installed because it brings a browser engine with it. The tool is
-  switched off by name, so it is greyed out rather than offered and then
-  failing. Every other conversion, the office formats included, goes through
-  LibreOffice and works.
-- **Several users, teams, single sign-on and the audit log.** These are the
-  parts of Stirling PDF that are not open source. Logging in still works, and
-  is described under [Logging in](#logging-in); what you do not get is more
-  than one account with files of their own.
+Upstream ships support for several users, teams, single sign-on and an audit
+log, and this app does not. These are the parts of Stirling PDF that are not
+open source. Logging in still works, and is described under
+[Logging in](#logging-in); what you do not get is more than one account with
+files of their own.
 
 **PDF to CBR** is also absent, for a different reason: it needs `rar`, which
 is not free software and cannot be shipped in an image that is redistributed.
@@ -263,11 +257,9 @@ you.
   it. Stirling PDF's own multi-user support is not in the open source build.
 - The first start after an update is slower than the rest, and the panel will
   not answer until it finishes. The log says what it is doing.
-- Conversion of a large or complicated office document is slow, particularly
-  on ARM. LibreOffice is doing a real rendering pass, not a translation.
-- The first office conversion after a quiet spell takes a few seconds longer
-  than the ones that follow. LibreOffice is started when there is something to
-  convert, and stopped again after two minutes without work to free up memory.
+- An office document can come out looking slightly different from what Word or
+  Excel makes of it. Stirling PDF draws it itself, with fonts that take up the
+  same space as Microsoft's own, which are not free to ship.
 - OCR is slower still, and its accuracy depends on the scan. A crooked page
   photographed on a desk gives worse results than a flatbed scan, and no
   setting fixes that after the fact.
