@@ -1,4 +1,10 @@
 # Changelog since v0.7.0
+- ⬆️ Update ghcr.io/astral-sh/uv Docker tag to v0.14.0 (#68)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update pnpm to v12.31.0 (#67)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update Debian packages (#71) 
 - ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.6.0 (#66)
 
