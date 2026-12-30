@@ -1,4 +1,7 @@
 # Changelog since v0.23.2
+- ⬆️ Update glances to v4.5.11 (#716)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update fastapi to v0.170.4 (#728)
 
 * ⬆️ Update fastapi to v0.170.4
