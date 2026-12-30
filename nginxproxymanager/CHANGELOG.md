@@ -1,4 +1,7 @@
 # Changelog since v4.2.0
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 (#795)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update Debian packages (#794) 
 - ⬆️ Update nginx to v1.31.11-1~trixie (#790)
 
