@@ -1,5 +1,5 @@
 name: Traccar
-version: 847c549
+version: '32e9020'
 slug: traccar
 description: Modern GPS Tracking Platform
 url: https://github.com/hassio-addons/app-traccar

@@ -1,4 +1,7 @@
 # Changelog since v0.28.0
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 (#411)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update traccar/traccar to v6.18.1 (#405)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
