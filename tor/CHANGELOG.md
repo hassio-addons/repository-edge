@@ -1,4 +1,28 @@
 # Changelog since v8.2.0
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22 (#368)
+
+* ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22
+
+* ⬆️ Update Alpine packages for base image v22 (Alpine 3.25)
+
+Uses base image 22.0.1, which is needed to install the build dependencies: Alpine 3.25 moved to a newer musl than the one in 22.0.0.
+
+---------
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
+- ⬆️ Update alpine_3_24/tor to v0.4.9.18-r0 (#366)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️: migrate config .github/renovate.json (#365)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update alpine_3_24/openssl to v3.5.10-r0 (#364)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update alpine_3_24/openssl to v3.5.9-r2 (#362)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v21.1.0 (#361)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 

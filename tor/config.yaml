@@ -1,5 +1,5 @@
 name: Tor
-version: bf2c7e3
+version: a7870ab
 slug: tor
 description: Protect your privacy and access Home Assistant via Tor
 url: https://github.com/hassio-addons/app-tor
