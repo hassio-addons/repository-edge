@@ -913,10 +913,10 @@ SOFTWARE.
 [addon-doc-zwave-js-ui]: https://github.com/hassio-addons/app-zwave-js-ui/blob/5dfbd56/README.md
 [zwave-js-ui-issue]: https://github.com/hassio-addons/app-zwave-js-ui/issues
 [zwave-js-ui-version-shield]: https://img.shields.io/badge/version-5dfbd56-blue.svg
-[addon-zerotier]: https://github.com/hassio-addons/app-zerotier/tree/79172e7
-[addon-doc-zerotier]: https://github.com/hassio-addons/app-zerotier/blob/79172e7/README.md
+[addon-zerotier]: https://github.com/hassio-addons/app-zerotier/tree/66755f2
+[addon-doc-zerotier]: https://github.com/hassio-addons/app-zerotier/blob/66755f2/README.md
 [zerotier-issue]: https://github.com/hassio-addons/app-zerotier/issues
-[zerotier-version-shield]: https://img.shields.io/badge/version-79172e7-blue.svg
+[zerotier-version-shield]: https://img.shields.io/badge/version-66755f2-blue.svg
 [addon-chrony]: https://github.com/hassio-addons/app-chrony/tree/aa1ab02
 [addon-doc-chrony]: https://github.com/hassio-addons/app-chrony/blob/aa1ab02/README.md
 [chrony-issue]: https://github.com/hassio-addons/app-chrony/issues
