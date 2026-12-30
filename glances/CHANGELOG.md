@@ -1,4 +1,16 @@
 # Changelog since v0.23.2
+- ⬆️ Update fastapi to v0.170.4 (#728)
+
+* ⬆️ Update fastapi to v0.170.4
+
+* ⬆️ Update base image to v22.0.1
+
+Alpine 3.25 moved to a newer musl than the one in 22.0.0, so the build dependencies no longer install on that version.
+
+---------
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22 (#723)
 
 * ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22
