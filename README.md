@@ -753,10 +753,10 @@ SOFTWARE.
 [addon-doc-glances]: https://github.com/hassio-addons/app-glances/blob/83f9013/README.md
 [glances-issue]: https://github.com/hassio-addons/app-glances/issues
 [glances-version-shield]: https://img.shields.io/badge/version-83f9013-blue.svg
-[addon-grafana]: https://github.com/hassio-addons/app-grafana/tree/71d9260
-[addon-doc-grafana]: https://github.com/hassio-addons/app-grafana/blob/71d9260/README.md
+[addon-grafana]: https://github.com/hassio-addons/app-grafana/tree/a5c8937
+[addon-doc-grafana]: https://github.com/hassio-addons/app-grafana/blob/a5c8937/README.md
 [grafana-issue]: https://github.com/hassio-addons/app-grafana/issues
-[grafana-version-shield]: https://img.shields.io/badge/version-71d9260-blue.svg
+[grafana-version-shield]: https://img.shields.io/badge/version-a5c8937-blue.svg
 [addon-grocy]: https://github.com/hassio-addons/app-grocy/tree/a2404be
 [addon-doc-grocy]: https://github.com/hassio-addons/app-grocy/blob/a2404be/README.md
 [grocy-issue]: https://github.com/hassio-addons/app-grocy/issues

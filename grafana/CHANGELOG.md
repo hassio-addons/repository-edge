@@ -1,3 +1,11 @@
-# Changelog since v13.0.4
-- ⬆️ Update App base image to v9.5.2 (#541) 
-- ⬆️ Update grafana/grafana to v13.3.0 (#540) 
+# Changelog since v13.1.0
+- ⬆️ Update App base image to v9.6.0 (#544)
+
+* ⬆️ Update App base image to v9.6.0
+
+* ⬆️ Update Debian packages for base image v9.6.0
+
+---------
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
