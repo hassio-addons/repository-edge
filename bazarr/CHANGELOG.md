@@ -1,4 +1,16 @@
 # Changelog since v0.7.0
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22 (#124)
+
+* ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22
+
+* ⬆️ Update Alpine packages for base image v22 (Alpine 3.25)
+
+Uses base image 22.0.1, which is needed to install the build dependencies: Alpine 3.25 moved to a newer musl than the one in 22.0.0.
+
+---------
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - ⬆️ Update alpine_3_24/python3 to v3.14.11-r0 (#121)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
