@@ -1,4 +1,16 @@
 # Changelog since v22.2.2
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22 (#2333)
+
+* ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22
+
+* ⬆️ Update Alpine packages for base image v22 (Alpine 3.25)
+
+npm 12 removed --unsafe-perm, errors on unknown flags, refuses remote and git dependencies, and skips install scripts unless approved. Adjust the build for that, and keep user configured npm_packages installing as before.
+
+---------
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - ⬆️ Update node-red-contrib-home-assistant-websocket to v0.89.1 (#2325)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
