@@ -1,4 +1,7 @@
 # Changelog since v0.23.2
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 (#732)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update fastapi to v0.170.6 (#730)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
