@@ -737,10 +737,10 @@ SOFTWARE.
 [addon-doc-ftp]: https://github.com/hassio-addons/app-ftp/blob/8fad68d/README.md
 [ftp-issue]: https://github.com/hassio-addons/app-ftp/issues
 [ftp-version-shield]: https://img.shields.io/badge/version-8fad68d-blue.svg
-[addon-file-explorer]: https://github.com/hassio-addons/app-file-explorer/tree/e6b0582
-[addon-doc-file-explorer]: https://github.com/hassio-addons/app-file-explorer/blob/e6b0582/README.md
+[addon-file-explorer]: https://github.com/hassio-addons/app-file-explorer/tree/2c3ad3e
+[addon-doc-file-explorer]: https://github.com/hassio-addons/app-file-explorer/blob/2c3ad3e/README.md
 [file-explorer-issue]: https://github.com/hassio-addons/app-file-explorer/issues
-[file-explorer-version-shield]: https://img.shields.io/badge/version-e6b0582-blue.svg
+[file-explorer-version-shield]: https://img.shields.io/badge/version-2c3ad3e-blue.svg
 [addon-foldingathome]: https://github.com/hassio-addons/app-foldingathome/tree/62ee87f
 [addon-doc-foldingathome]: https://github.com/hassio-addons/app-foldingathome/blob/62ee87f/README.md
 [foldingathome-issue]: https://github.com/hassio-addons/app-foldingathome/issues
