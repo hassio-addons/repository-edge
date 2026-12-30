@@ -1,4 +1,8 @@
 # Changelog since v0.1.0
+- Merge pull request #22 from hassio-addons/renovate/syncthing-syncthing-2.x
+
+⬆️ Update syncthing/syncthing to v2.2.0 
+- ⬆️ Update syncthing/syncthing to v2.2.0 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22 (#24)
 
 * ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22
