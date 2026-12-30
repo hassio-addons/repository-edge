@@ -1,5 +1,5 @@
 name: Prowlarr
-version: 94f0c3d
+version: 2aadcbe
 slug: prowlarr
 description: Indexer manager/proxy built on the popular arr stack to integrate with
   your various PVR apps
