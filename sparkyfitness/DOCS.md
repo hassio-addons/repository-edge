@@ -95,11 +95,11 @@ off, see "Option: `env_vars`" below.
 
 ## Connecting fitness services
 
-Fitbit, Google Health, Oura, Polar, Strava and Withings are connected by
-approving SparkyFitness on their own site, which then sends your browser back
-to SparkyFitness. That way back has to be registered with them beforehand, in
-the developer app you create there for yourself, and it has to be an address
-your browser can reach.
+COROS, Fitbit, Google Health, Huawei Health, Oura, Polar, Strava and Withings
+are connected by approving SparkyFitness on their own site, which then sends
+your browser back to SparkyFitness. That way back has to be registered with them
+beforehand, in the developer app you create there for yourself, and it has to be
+an address your browser can reach.
 
 The Ingress address Home Assistant uses behind the scenes cannot be that
 address, since it is only valid inside a Home Assistant session. What can be,
@@ -113,6 +113,9 @@ is the page Home Assistant shows SparkyFitness on. So:
    `/app/a0d7b954_sparkyfitness/fitbit/callback`.
 1. Register exactly that address in your developer app at the service, and
    click "Connect".
+
+COROS needs no developer app, since SparkyFitness registers itself there. It
+does insist on an address that starts with `https://`.
 
 The service sends you back to Home Assistant, which opens SparkyFitness and
 hands it the result. Connect services from the Home Assistant sidebar, so that

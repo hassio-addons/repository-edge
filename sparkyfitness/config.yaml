@@ -1,5 +1,5 @@
 name: SparkyFitness
-version: 3bfda9a
+version: 9572b30
 slug: sparkyfitness
 description: Self-hosted food, exercise, sleep and body measurement tracker
 url: https://github.com/hassio-addons/app-sparkyfitness
@@ -7,6 +7,7 @@ homeassistant: 2026.2.0
 ingress: true
 ingress_stream: true
 init: false
+timeout: 30
 panel_icon: mdi:run-fast
 arch:
 - aarch64
