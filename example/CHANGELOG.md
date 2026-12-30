@@ -1,4 +1,10 @@
 # Changelog since v14.0.1
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.0.1 (#254)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 (#255)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22 (#253)
 
 * ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22
