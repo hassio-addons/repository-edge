@@ -1,4 +1,7 @@
 # Changelog since v0.19.3
+- ⬆️ Update appdaemon to v4.6.0 (#563)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update mikefarah/yq to v4.55.1 (#568)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
