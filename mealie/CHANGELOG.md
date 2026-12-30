@@ -1,4 +1,7 @@
 # Changelog since v0.7.0
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 (#72)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - Allow non-admin users to access Mealie via Ingress (#70)
 
 Co-authored-by: Franck Nijhof <git@frenck.dev> 
