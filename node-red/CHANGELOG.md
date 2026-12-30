@@ -1,4 +1,7 @@
 # Changelog since v22.2.2
+- ⬆️ Update node-red to v5.0.12 (#2313)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update node-red-node-feedparser to v1.0.8 (#2323)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
