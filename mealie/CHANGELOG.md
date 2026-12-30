@@ -1,4 +1,16 @@
 # Changelog since v0.7.0
+- ⬆️ Update mealie-recipes/mealie to v3.33.0 (#58)
+
+* ⬆️ Update mealie-recipes/mealie to v3.33.0
+
+* Modify links to use absolute URLs with subPath
+
+Updated links in axios and use-recipe-ingredients to use absolute URLs with subPath.
+
+---------
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+Co-authored-by: Toni Riegler <toni.riegler@gmail.com> 
 - ⬆️ Update ghcr.io/astral-sh/uv Docker tag to v0.14.0 (#68)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
