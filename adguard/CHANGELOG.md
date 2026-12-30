@@ -1,4 +1,7 @@
 # Changelog since v6.3.2
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 (#763)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - 🐛 Answer DNS right after installing (#762)
 
 The starter configuration did not say which version of the format it is in, so AdGuard Home converted it from its oldest one. That dropped the addresses this app collected, leaving it listening on localhost only until the first restart. 
