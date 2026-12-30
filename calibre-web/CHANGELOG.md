@@ -1,4 +1,10 @@
 # Changelog since v0.1.0
+- ⬆️ Update calibreweb to v0.6.28 (#19)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update kovidgoyal/calibre to v9.21.0 (#13)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update pgaskin/kepubify to v5.1.0 (#18)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 

@@ -717,10 +717,10 @@ SOFTWARE.
 [addon-doc-bookstack]: https://github.com/hassio-addons/app-bookstack/blob/e035e3e/README.md
 [bookstack-issue]: https://github.com/hassio-addons/app-bookstack/issues
 [bookstack-version-shield]: https://img.shields.io/badge/version-e035e3e-blue.svg
-[addon-calibre-web]: https://github.com/hassio-addons/app-calibre-web/tree/325b9a9
-[addon-doc-calibre-web]: https://github.com/hassio-addons/app-calibre-web/blob/325b9a9/README.md
+[addon-calibre-web]: https://github.com/hassio-addons/app-calibre-web/tree/67fab5b
+[addon-doc-calibre-web]: https://github.com/hassio-addons/app-calibre-web/blob/67fab5b/README.md
 [calibre-web-issue]: https://github.com/hassio-addons/app-calibre-web/issues
-[calibre-web-version-shield]: https://img.shields.io/badge/version-325b9a9-blue.svg
+[calibre-web-version-shield]: https://img.shields.io/badge/version-67fab5b-blue.svg
 [addon-dispatcharr]: https://github.com/hassio-addons/app-dispatcharr/tree/545b101
 [addon-doc-dispatcharr]: https://github.com/hassio-addons/app-dispatcharr/blob/545b101/README.md
 [dispatcharr-issue]: https://github.com/hassio-addons/app-dispatcharr/issues
