@@ -1,5 +1,5 @@
 name: MQTT Explorer
-version: 08a2fa7
+version: c21e890
 slug: mqtt-explorer
 description: Explore the topics and messages on your MQTT broker
 url: https://github.com/hassio-addons/app-mqtt-explorer
