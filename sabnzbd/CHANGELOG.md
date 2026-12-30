@@ -1,4 +1,7 @@
 # Changelog since v0.8.3
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 (#178)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update sabnzbd/sabnzbd to v5.2.1 (#177)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 

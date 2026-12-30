@@ -821,10 +821,10 @@ SOFTWARE.
 [addon-doc-radarr]: https://github.com/hassio-addons/app-radarr/blob/02b2ab3/README.md
 [radarr-issue]: https://github.com/hassio-addons/app-radarr/issues
 [radarr-version-shield]: https://img.shields.io/badge/version-02b2ab3-blue.svg
-[addon-sabnzbd]: https://github.com/hassio-addons/app-sabnzbd/tree/c4b2909
-[addon-doc-sabnzbd]: https://github.com/hassio-addons/app-sabnzbd/blob/c4b2909/README.md
+[addon-sabnzbd]: https://github.com/hassio-addons/app-sabnzbd/tree/666a037
+[addon-doc-sabnzbd]: https://github.com/hassio-addons/app-sabnzbd/blob/666a037/README.md
 [sabnzbd-issue]: https://github.com/hassio-addons/app-sabnzbd/issues
-[sabnzbd-version-shield]: https://img.shields.io/badge/version-c4b2909-blue.svg
+[sabnzbd-version-shield]: https://img.shields.io/badge/version-666a037-blue.svg
 [addon-sqlite-web]: https://github.com/hassio-addons/app-sqlite-web/tree/84f5034
 [addon-doc-sqlite-web]: https://github.com/hassio-addons/app-sqlite-web/blob/84f5034/README.md
 [sqlite-web-issue]: https://github.com/hassio-addons/app-sqlite-web/issues
