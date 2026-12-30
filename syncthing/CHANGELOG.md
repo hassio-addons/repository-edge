@@ -1,4 +1,10 @@
 # Changelog since v0.1.0
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.0.1 (#25)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 (#26)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - Merge pull request #22 from hassio-addons/renovate/syncthing-syncthing-2.x
 
 ⬆️ Update syncthing/syncthing to v2.2.0 
