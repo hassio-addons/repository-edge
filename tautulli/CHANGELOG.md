@@ -1,4 +1,7 @@
 # Changelog since v6.1.2
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 (#467)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update Tautulli/Tautulli to v2.19.2 (#466)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
