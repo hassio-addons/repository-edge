@@ -925,10 +925,10 @@ SOFTWARE.
 [addon-doc-motioneye]: https://github.com/hassio-addons/app-motioneye/blob/855f2e4/README.md
 [motioneye-issue]: https://github.com/hassio-addons/app-motioneye/issues
 [motioneye-version-shield]: https://img.shields.io/badge/version-855f2e4-blue.svg
-[addon-n8n]: https://github.com/hassio-addons/app-n8n/tree/a15e4ed
-[addon-doc-n8n]: https://github.com/hassio-addons/app-n8n/blob/a15e4ed/README.md
+[addon-n8n]: https://github.com/hassio-addons/app-n8n/tree/3a63b8b
+[addon-doc-n8n]: https://github.com/hassio-addons/app-n8n/blob/3a63b8b/README.md
 [n8n-issue]: https://github.com/hassio-addons/app-n8n/issues
-[n8n-version-shield]: https://img.shields.io/badge/version-a15e4ed-blue.svg
+[n8n-version-shield]: https://img.shields.io/badge/version-3a63b8b-blue.svg
 [addon-phpmyadmin]: https://github.com/hassio-addons/app-phpmyadmin/tree/b012307
 [addon-doc-phpmyadmin]: https://github.com/hassio-addons/app-phpmyadmin/blob/b012307/README.md
 [phpmyadmin-issue]: https://github.com/hassio-addons/app-phpmyadmin/issues
