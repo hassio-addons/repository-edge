@@ -1,4 +1,7 @@
 # Changelog since v0.28.0
+- ⬆️ Update traccar/traccar to v6.18.1 (#405)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.0.1 (#410)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
