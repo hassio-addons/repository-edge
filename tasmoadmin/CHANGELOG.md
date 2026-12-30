@@ -1,4 +1,10 @@
 # Changelog since v0.34.1
+- DOCS.md: Minor edits (#534)
+
+* Fix paste typo
+* Consistently use the same quotes
+
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.0.1 (#549)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
