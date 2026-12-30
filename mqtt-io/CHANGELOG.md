@@ -1,4 +1,16 @@
 # Changelog since v0.5.0
+- ⬆️ Update flyte/mqtt-io digest to 443ef08 (#190)
+
+* ⬆️ Update flyte/mqtt-io digest to 443ef08
+
+* 🔨 Add what mqtt-io 2.7.0 needs to build
+
+The new USB and HID support needs libusb and libudev, both to build and to run. The patch replacing pkg_resources is gone, since upstream now has that change.
+
+---------
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22 (#208)
 
 * ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22
