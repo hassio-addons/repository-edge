@@ -1,4 +1,7 @@
 # Changelog since v0.19.3
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 (#569)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update appdaemon to v4.6.0 (#563)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
