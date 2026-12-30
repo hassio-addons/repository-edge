@@ -1,4 +1,20 @@
 # Changelog since v0.1.0
+- ⬆️ Update gtsteffaniak/filebrowser to v2 (#5)
+
+* ⬆️ Update gtsteffaniak/filebrowser to v2
+
+* 🔨 Prepare the app for File Browser 2
+
+- Move to the new configuration format, without which it does not start
+- Import the accounts, settings and shares from the old database once
+- Pass on the real host and client address, which NGINX left out
+- Keep the session cookie to the Ingress path of this app
+- Tell users that existing API tokens have to be made again
+
+---------
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.0.1 (#24)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 

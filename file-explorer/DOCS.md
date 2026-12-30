@@ -182,6 +182,9 @@ does not matter. Make one under "API Tokens" on your profile page in File
 Browser, which works just as well from the panel, and keep to the plain token;
 the customized kind is longer than some WebDAV clients can handle.
 
+API tokens made with version 1 of File Browser do not work anymore, since that
+version did not sign them safely. Make a new one to replace them.
+
 ## About Ingress and File Browser
 
 File Browser expects to own the whole domain it is served from. Ingress gives
