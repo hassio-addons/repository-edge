@@ -1,4 +1,16 @@
 # Changelog since v0.8.3
+- ⬆️ Update alpine_3_25/musl-dev to v1.2.6-r9 (#175)
+
+* ⬆️ Update alpine_3_25/musl-dev to v1.2.6-r9
+
+* ⬆️ Update base image to v22.0.1
+
+The newer musl-dev only installs next to the matching musl, which ships with this base image.
+
+---------
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - ⬆️ Update sabnzbd/sabnzbd to v5.2.0 (#173)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
