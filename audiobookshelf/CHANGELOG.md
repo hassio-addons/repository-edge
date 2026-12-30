@@ -1,4 +1,7 @@
 # Changelog since v0.2.2
+- Fix audio streams being cut off for slow clients (#41)
+
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - ⬆️ Update advplyr/audiobookshelf to v3 (#38)
 
 * ⬆️ Update advplyr/audiobookshelf to v3
