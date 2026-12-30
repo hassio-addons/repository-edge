@@ -713,10 +713,10 @@ SOFTWARE.
 [addon-doc-bazarr]: https://github.com/hassio-addons/app-bazarr/blob/3c78cf3/README.md
 [bazarr-issue]: https://github.com/hassio-addons/app-bazarr/issues
 [bazarr-version-shield]: https://img.shields.io/badge/version-3c78cf3-blue.svg
-[addon-bookstack]: https://github.com/hassio-addons/app-bookstack/tree/e035e3e
-[addon-doc-bookstack]: https://github.com/hassio-addons/app-bookstack/blob/e035e3e/README.md
+[addon-bookstack]: https://github.com/hassio-addons/app-bookstack/tree/569e7a9
+[addon-doc-bookstack]: https://github.com/hassio-addons/app-bookstack/blob/569e7a9/README.md
 [bookstack-issue]: https://github.com/hassio-addons/app-bookstack/issues
-[bookstack-version-shield]: https://img.shields.io/badge/version-e035e3e-blue.svg
+[bookstack-version-shield]: https://img.shields.io/badge/version-569e7a9-blue.svg
 [addon-calibre-web]: https://github.com/hassio-addons/app-calibre-web/tree/67fab5b
 [addon-doc-calibre-web]: https://github.com/hassio-addons/app-calibre-web/blob/67fab5b/README.md
 [calibre-web-issue]: https://github.com/hassio-addons/app-calibre-web/issues
