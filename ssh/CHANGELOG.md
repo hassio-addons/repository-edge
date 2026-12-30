@@ -1,4 +1,16 @@
 # Changelog since v24.2.1
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 (#1215)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update alpine_3_25/tmux to v3.8b-r0 (#1214)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update alpine_3_25/sqlite to v3.54.1-r2 (#1213)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- Remove executable bits from .zshrc (#1209)
+
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.0.1 (#1197)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
