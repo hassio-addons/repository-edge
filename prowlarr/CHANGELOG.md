@@ -1,4 +1,7 @@
 # Changelog since v0.29.0
+- ⬆️ Update Prowlarr/Prowlarr to v2.7.0.5723 (#105)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22 (#113)
 
 * ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22
