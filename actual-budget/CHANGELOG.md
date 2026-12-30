@@ -1,4 +1,21 @@
 # Changelog since v0.2.0
+- ⬆️ Update @actual-app/sync-server to v26.12.0 (#18)
+
+* ⬆️ Update @actual-app/sync-server to v26.12.0
+
+* 🔨 Update the Ingress patch for Actual 26.12.0
+
+Actual now ships a second storage engine next to the current one, which loads its WebAssembly build and seed files from the site root too. Both are pointed at the Ingress path, so the new engine also works from the sidebar.
+
+Co-authored-by: PeterB-arch <202015777+PeterB-arch@users.noreply.github.com>
+Co-authored-by: Angus Ireland <762026+angusi@users.noreply.github.com>
+
+---------
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev>
+Co-authored-by: PeterB-arch <202015777+PeterB-arch@users.noreply.github.com>
+Co-authored-by: Angus Ireland <762026+angusi@users.noreply.github.com> 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.0.1 (#33)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
