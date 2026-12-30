@@ -1,4 +1,5 @@
 # Changelog since v0.18.2
+- ⬆️ Update libssl-dev to v3.5.10-1~deb13u1 (#545) 
 - ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.6.0 (#542)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
