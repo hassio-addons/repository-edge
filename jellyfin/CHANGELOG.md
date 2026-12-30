@@ -1,4 +1,7 @@
 # Changelog since v0.4.0
+- 🐛 Listen on IPv6 for direct access ports (#17)
+
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.6.0 (#14)
 
 * ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.6.0
