@@ -1,4 +1,7 @@
 # Changelog since v7.1.0
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 (#289)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update alpine_3_25/musl-dev to v1.2.6-r9 (#287)
 
 * ⬆️ Update alpine_3_25/musl-dev to v1.2.6-r9
