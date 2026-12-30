@@ -1,4 +1,7 @@
 # Changelog since v6.3.2
+- 🐛 Answer DNS right after installing (#762)
+
+The starter configuration did not say which version of the format it is in, so AdGuard Home converted it from its oldest one. That dropped the addresses this app collected, leaving it listening on localhost only until the first restart. 
 - ⬆️ Update AdguardTeam/AdGuardHome to v1 (#749)
 
 * ⬆️ Update AdguardTeam/AdGuardHome to v1
