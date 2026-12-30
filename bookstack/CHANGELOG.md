@@ -1,4 +1,17 @@
 # Changelog since v5.0.3
+- ⬆️ Update BookStackApp/BookStack to v26.12.1 (#474)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22 (#476)
+
+* ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22
+
+* ⬆️ Update Alpine packages for base image v22 (Alpine 3.25)
+
+---------
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - ⬆️ Update alpine_3_24/nginx to v1.30.9-r0 (#475)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
