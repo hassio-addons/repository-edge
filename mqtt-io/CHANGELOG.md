@@ -1,4 +1,5 @@
 # Changelog since v0.5.0
+- ⬆️ Move to version 6 of our workflows (#210) 
 - ⬆️ Update flyte/mqtt-io digest to 443ef08 (#190)
 
 * ⬆️ Update flyte/mqtt-io digest to 443ef08
