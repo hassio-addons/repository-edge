@@ -1,4 +1,7 @@
 # Changelog since v5.2.3
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 (#220)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update philippe44/AirConnect to v1.12.8 (#219)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
