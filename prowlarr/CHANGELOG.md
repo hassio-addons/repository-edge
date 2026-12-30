@@ -1,4 +1,10 @@
 # Changelog since v0.29.0
+- ⬆️ Update alpine_3_25/sqlite-libs to v3.54.1-r2 (#115)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update Prowlarr/Prowlarr to v3 (#107)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.0.1 (#114)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
