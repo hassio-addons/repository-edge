@@ -1,4 +1,10 @@
 # Changelog since v0.5.2
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 (#121)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update alpine_3_25/sqlite-libs to v3.54.1-r2 (#120)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.0.1 (#119)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
