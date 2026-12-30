@@ -1,4 +1,7 @@
 # Changelog since v0.7.0
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 (#126)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update morpheus65535/bazarr to v1.6.3 (#123)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 

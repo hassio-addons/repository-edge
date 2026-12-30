@@ -709,10 +709,10 @@ SOFTWARE.
 [addon-doc-audiobookshelf]: https://github.com/hassio-addons/app-audiobookshelf/blob/e55f955/README.md
 [audiobookshelf-issue]: https://github.com/hassio-addons/app-audiobookshelf/issues
 [audiobookshelf-version-shield]: https://img.shields.io/badge/version-e55f955-blue.svg
-[addon-bazarr]: https://github.com/hassio-addons/app-bazarr/tree/3c78cf3
-[addon-doc-bazarr]: https://github.com/hassio-addons/app-bazarr/blob/3c78cf3/README.md
+[addon-bazarr]: https://github.com/hassio-addons/app-bazarr/tree/20e20ad
+[addon-doc-bazarr]: https://github.com/hassio-addons/app-bazarr/blob/20e20ad/README.md
 [bazarr-issue]: https://github.com/hassio-addons/app-bazarr/issues
-[bazarr-version-shield]: https://img.shields.io/badge/version-3c78cf3-blue.svg
+[bazarr-version-shield]: https://img.shields.io/badge/version-20e20ad-blue.svg
 [addon-bookstack]: https://github.com/hassio-addons/app-bookstack/tree/1b494b7
 [addon-doc-bookstack]: https://github.com/hassio-addons/app-bookstack/blob/1b494b7/README.md
 [bookstack-issue]: https://github.com/hassio-addons/app-bookstack/issues
