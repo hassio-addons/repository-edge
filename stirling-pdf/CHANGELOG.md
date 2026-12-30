@@ -1,4 +1,23 @@
 # Changelog since v0.1.0
+- ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.6.0 (#11)
+
+* ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.6.0
+
+* ⬆️ Update Debian packages for base image v9.6.0
+
+---------
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
+- ⬆️ Update imagemagick to v8:7.1.1.43+dfsg1-1+deb13u14 (#13)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update LibreOffice to v4:25.2.3-2+deb13u9 (#14)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update openjdk-25-jre-headless to v25.0.5+8-1~deb13u1 (#15)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.5.1 (#10)
 
 Co-authored-by: frenck <195327+frenck@users.noreply.github.com>
