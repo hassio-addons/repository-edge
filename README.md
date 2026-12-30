@@ -921,10 +921,10 @@ SOFTWARE.
 [addon-doc-chrony]: https://github.com/hassio-addons/app-chrony/blob/aa1ab02/README.md
 [chrony-issue]: https://github.com/hassio-addons/app-chrony/issues
 [chrony-version-shield]: https://img.shields.io/badge/version-aa1ab02-blue.svg
-[addon-motioneye]: https://github.com/hassio-addons/app-motioneye/tree/855f2e4
-[addon-doc-motioneye]: https://github.com/hassio-addons/app-motioneye/blob/855f2e4/README.md
+[addon-motioneye]: https://github.com/hassio-addons/app-motioneye/tree/b51a90c
+[addon-doc-motioneye]: https://github.com/hassio-addons/app-motioneye/blob/b51a90c/README.md
 [motioneye-issue]: https://github.com/hassio-addons/app-motioneye/issues
-[motioneye-version-shield]: https://img.shields.io/badge/version-855f2e4-blue.svg
+[motioneye-version-shield]: https://img.shields.io/badge/version-b51a90c-blue.svg
 [addon-n8n]: https://github.com/hassio-addons/app-n8n/tree/3a63b8b
 [addon-doc-n8n]: https://github.com/hassio-addons/app-n8n/blob/3a63b8b/README.md
 [n8n-issue]: https://github.com/hassio-addons/app-n8n/issues
