@@ -1,4 +1,7 @@
 # Changelog since v0.8.3
+- 🔥 Remove par2cmdline-turbo (#179)
+
+SABnzbd has its own par2 support built in since version 5.2, and does not use the separate program anymore. That also goes for what was only needed to build it. 
 - ⬆️ Update hassio-addons/workflows action to v5.0.1 (#178)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
