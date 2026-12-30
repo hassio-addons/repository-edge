@@ -46,5 +46,5 @@ If you are more interested in stable releases of our apps:
 [patreon-shield]: https://frenck.dev/wp-content/uploads/2019/12/patreon.png
 [patreon]: https://www.patreon.com/frenck
 [project-stage-shield]: https://img.shields.io/badge/project%20stage-production%20ready-brightgreen.svg
-[release-shield]: https://img.shields.io/badge/version-8e8587e-blue.svg
-[release]: https://github.com/hassio-addons/app-aircast/tree/8e8587e
+[release-shield]: https://img.shields.io/badge/version-dbfd635-blue.svg
+[release]: https://github.com/hassio-addons/app-aircast/tree/dbfd635
