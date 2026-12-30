@@ -1,4 +1,14 @@
 # Changelog since v0.19.8
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22 (#438)
+
+* ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22
+
+* ⬆️ Update Alpine packages for base image v22 (Alpine 3.25)
+
+---------
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - ⬆️ Update cloudflare/cloudflared to v2026.12.2 (#437)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
