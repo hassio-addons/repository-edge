@@ -1,4 +1,7 @@
 # Changelog since v0.28.3
+- ⬆️ Update vaultwarden/server Docker tag to v1.38.0 (#477)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.6.0 (#474)
 
 * ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.6.0
