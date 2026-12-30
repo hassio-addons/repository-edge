@@ -1,5 +1,5 @@
 name: Uptime Kuma
-version: 72fabae
+version: 82f54e7
 slug: uptime-kuma
 description: It is a self-hosted monitoring tool like "Uptime Robot"
 url: https://github.com/hassio-addons/app-uptime-kuma
