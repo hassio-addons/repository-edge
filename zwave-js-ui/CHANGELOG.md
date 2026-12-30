@@ -1,4 +1,14 @@
 # Changelog since v7.10.0
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22 (#977)
+
+* ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22
+
+* ⬆️ Update Alpine packages for base image v22 (Alpine 3.25)
+
+---------
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - ⬆️ Update zwave-js/zwave-js-ui to v11.29.0 (#979)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
