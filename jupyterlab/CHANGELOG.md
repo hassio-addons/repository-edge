@@ -1,4 +1,56 @@
 # Changelog since v0.18.3
+- ⬆️ Update nbconvert to v7.18.0 (#888)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update nodejs to v22.24.0-1nodesource1 (#887)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update SQLAlchemy to v2.1.10 (#886)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update pandas to v3.1.2 (#885)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.6.0 (#884)
+
+* ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.6.0
+
+* ⬆️ Update Debian packages for base image v9.6.0
+
+---------
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
+- ⬆️ Update libfreetype6 to v2.13.3+dfsg-1+deb13u2 (#876)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update libssl-dev to v3.5.9-1~deb13u1 (#879)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update libpng16-16t64 to v1.6.48-1+deb13u6 (#878)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update libfreetype-dev to v2.13.3+dfsg-1+deb13u2 (#875)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update libpq-dev to v17.12-0+deb13u1 (#882)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update libpng-dev to v1.6.48-1+deb13u6 (#877)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update MariaDB to v1:11.8.9+ds-0+deb13u1 (#880)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update zlib1g-dev to v1:1.3.dfsg+really1.3.1-1+deb13u1 (#881)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update libpq5 to v17.12-0+deb13u1 (#883)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update SQLAlchemy to v2.1.9 (#873)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update mysqlclient to v2.3.2 (#874) 
 - ⬆️ Update numpy to v2.5.5 (#872)
 
