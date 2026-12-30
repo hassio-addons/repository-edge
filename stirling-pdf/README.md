@@ -50,6 +50,6 @@ If you are more interested in stable releases of our apps:
 [patreon-shield]: https://frenck.dev/wp-content/uploads/2019/12/patreon.png
 [patreon]: https://www.patreon.com/frenck
 [project-stage-shield]: https://img.shields.io/badge/project%20stage-experimental-yellow.svg
-[release-shield]: https://img.shields.io/badge/version-4f98005-blue.svg
-[release]: https://github.com/hassio-addons/app-stirling-pdf/tree/4f98005
+[release-shield]: https://img.shields.io/badge/version-5a4ebae-blue.svg
+[release]: https://github.com/hassio-addons/app-stirling-pdf/tree/5a4ebae
 [stirling-pdf]: https://www.stirlingpdf.com/

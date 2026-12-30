@@ -1,4 +1,8 @@
 # Changelog since v0.1.0
+- ⬆️ Update Stirling-Tools/Stirling-PDF to v3.6.3 (#8)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- 🚑 Fix slow office conversions by running unoserver (#16) 
 - ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.6.0 (#11)
 
 * ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.6.0

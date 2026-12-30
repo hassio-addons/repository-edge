@@ -265,6 +265,9 @@ you.
   not answer until it finishes. The log says what it is doing.
 - Conversion of a large or complicated office document is slow, particularly
   on ARM. LibreOffice is doing a real rendering pass, not a translation.
+- The first office conversion after a quiet spell takes a few seconds longer
+  than the ones that follow. LibreOffice is started when there is something to
+  convert, and stopped again after two minutes without work to free up memory.
 - OCR is slower still, and its accuracy depends on the scan. A crooked page
   photographed on a desk gives worse results than a flatbed scan, and no
   setting fixes that after the fact.
