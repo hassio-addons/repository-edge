@@ -1,4 +1,13 @@
 # Changelog since v22.2.2
+- ⬆️ Update node-red-node-feedparser to v1.0.8 (#2323)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update node-red-node-suncalc to v1.3.0 (#2334)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.0.1 (#2338)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22 (#2333)
 
 * ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22
