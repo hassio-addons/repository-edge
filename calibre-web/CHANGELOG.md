@@ -1,4 +1,23 @@
 # Changelog since v0.1.0
+- ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.6.0 (#17)
+
+* ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.6.0
+
+* ⬆️ Update Debian packages for base image v9.6.0
+
+---------
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
+- ⬆️ Update libmagickwand-7.q16-10 to v8:7.1.1.43+dfsg1-1+deb13u14 (#15)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update libfreetype6 to v2.13.3+dfsg-1+deb13u2 (#14)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update libnss3 to v2:3.110-1+deb13u5 (#16)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update pgaskin/kepubify to v5 (#12)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
