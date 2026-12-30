@@ -1,4 +1,7 @@
 # Changelog since v0.5.0
+- ⬆️ Update VictoriaMetrics/VictoriaMetrics to v1.159.0 (#45)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22 (#47)
 
 * ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22

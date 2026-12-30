@@ -897,10 +897,10 @@ SOFTWARE.
 [addon-doc-bitwarden]: https://github.com/hassio-addons/app-vaultwarden/blob/027ae05/README.md
 [bitwarden-issue]: https://github.com/hassio-addons/app-vaultwarden/issues
 [bitwarden-version-shield]: https://img.shields.io/badge/version-027ae05-blue.svg
-[addon-victoriametrics]: https://github.com/hassio-addons/app-victoriametrics/tree/3639a5a
-[addon-doc-victoriametrics]: https://github.com/hassio-addons/app-victoriametrics/blob/3639a5a/README.md
+[addon-victoriametrics]: https://github.com/hassio-addons/app-victoriametrics/tree/1c34a07
+[addon-doc-victoriametrics]: https://github.com/hassio-addons/app-victoriametrics/blob/1c34a07/README.md
 [victoriametrics-issue]: https://github.com/hassio-addons/app-victoriametrics/issues
-[victoriametrics-version-shield]: https://img.shields.io/badge/version-3639a5a-blue.svg
+[victoriametrics-version-shield]: https://img.shields.io/badge/version-1c34a07-blue.svg
 [addon-whisparr]: https://github.com/hassio-addons/app-whisparr/tree/df6b71f
 [addon-doc-whisparr]: https://github.com/hassio-addons/app-whisparr/blob/df6b71f/README.md
 [whisparr-issue]: https://github.com/hassio-addons/app-whisparr/issues
