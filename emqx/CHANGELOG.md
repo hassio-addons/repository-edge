@@ -1,4 +1,17 @@
 # Changelog since v0.10.1
+- ⬆️ Update emqx/emqx to v6.3.4 (#187)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.6.0 (#188)
+
+* ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.6.0
+
+* ⬆️ Update Debian packages for base image v9.6.0
+
+---------
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.5.2 (#186) 
 - ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.5.1 (#184)
 

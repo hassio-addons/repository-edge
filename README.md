@@ -725,10 +725,10 @@ SOFTWARE.
 [addon-doc-dispatcharr]: https://github.com/hassio-addons/app-dispatcharr/blob/545b101/README.md
 [dispatcharr-issue]: https://github.com/hassio-addons/app-dispatcharr/issues
 [dispatcharr-version-shield]: https://img.shields.io/badge/version-545b101-blue.svg
-[addon-emqx]: https://github.com/hassio-addons/app-emqx/tree/2fe826e
-[addon-doc-emqx]: https://github.com/hassio-addons/app-emqx/blob/2fe826e/README.md
+[addon-emqx]: https://github.com/hassio-addons/app-emqx/tree/a294e4e
+[addon-doc-emqx]: https://github.com/hassio-addons/app-emqx/blob/a294e4e/README.md
 [emqx-issue]: https://github.com/hassio-addons/app-emqx/issues
-[emqx-version-shield]: https://img.shields.io/badge/version-2fe826e-blue.svg
+[emqx-version-shield]: https://img.shields.io/badge/version-a294e4e-blue.svg
 [addon-example]: https://github.com/hassio-addons/app-example/tree/b4bc5f4
 [addon-doc-example]: https://github.com/hassio-addons/app-example/blob/b4bc5f4/README.md
 [example-issue]: https://github.com/hassio-addons/app-example/issues
