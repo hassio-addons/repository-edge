@@ -1,4 +1,5 @@
 # Changelog since v4.2.0
+- ⬆️ Update Debian packages (#794) 
 - ⬆️ Update nginx to v1.31.11-1~trixie (#790)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
