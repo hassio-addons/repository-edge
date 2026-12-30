@@ -1,4 +1,20 @@
 # Changelog since v0.28.3
+- ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.6.0 (#474)
+
+* ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.6.0
+
+* ⬆️ Update Debian packages for base image v9.6.0
+
+---------
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
+- ⬆️ Update libmariadb-dev-compat to v1:11.8.9+ds-0+deb13u1 (#471)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update libpq5 to v17.12-0+deb13u1 (#472)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.5.2 (#469) 
 - ⬆️ Update vaultwarden/server Docker tag to v1.37.5 (#468) 
 - ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.5.1 (#465)
