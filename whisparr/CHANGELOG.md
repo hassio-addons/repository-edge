@@ -1,4 +1,20 @@
 # Changelog since v0.6.0
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.0.1 (#79)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22 (#78)
+
+* ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22
+
+* ⬆️ Update Alpine packages for base image v22 (Alpine 3.25)
+
+---------
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
+- ⬆️ Update alpine_3_24/sqlite-libs to v3.54.1-r1 (#77)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update alpine_3_24/sqlite-libs to v3.54.1-r0 (#76)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
