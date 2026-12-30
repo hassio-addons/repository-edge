@@ -1,4 +1,7 @@
 # Changelog since v6.1.2
+- ⬆️ Update Tautulli/Tautulli to v2.19.2 (#466)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update Tautulli/Tautulli to v2.19.1 (#464)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
