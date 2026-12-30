@@ -1,4 +1,7 @@
 # Changelog since v0.10.1
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 (#189)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update emqx/emqx to v6.3.4 (#187)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 

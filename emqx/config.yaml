@@ -1,5 +1,5 @@
 name: EMQX
-version: a294e4e
+version: d7a3a76
 slug: emqx
 description: The most scalable MQTT broker for IoT. An alternative for the Mosquitto
   app
