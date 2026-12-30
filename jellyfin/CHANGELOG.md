@@ -1,4 +1,7 @@
 # Changelog since v0.4.0
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 (#18)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - 🐛 Listen on IPv6 for direct access ports (#17)
 
 Co-authored-by: Franck Nijhof <git@frenck.dev> 

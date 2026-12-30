@@ -769,10 +769,10 @@ SOFTWARE.
 [addon-doc-influxdb]: https://github.com/hassio-addons/app-influxdb/blob/e310d00/README.md
 [influxdb-issue]: https://github.com/hassio-addons/app-influxdb/issues
 [influxdb-version-shield]: https://img.shields.io/badge/version-e310d00-blue.svg
-[addon-jellyfin]: https://github.com/hassio-addons/app-jellyfin/tree/875b179
-[addon-doc-jellyfin]: https://github.com/hassio-addons/app-jellyfin/blob/875b179/README.md
+[addon-jellyfin]: https://github.com/hassio-addons/app-jellyfin/tree/ffd4134
+[addon-doc-jellyfin]: https://github.com/hassio-addons/app-jellyfin/blob/ffd4134/README.md
 [jellyfin-issue]: https://github.com/hassio-addons/app-jellyfin/issues
-[jellyfin-version-shield]: https://img.shields.io/badge/version-875b179-blue.svg
+[jellyfin-version-shield]: https://img.shields.io/badge/version-ffd4134-blue.svg
 [addon-jupyterlab]: https://github.com/hassio-addons/app-jupyterlab/tree/9997750
 [addon-doc-jupyterlab]: https://github.com/hassio-addons/app-jupyterlab/blob/9997750/README.md
 [jupyterlab-issue]: https://github.com/hassio-addons/app-jupyterlab/issues
