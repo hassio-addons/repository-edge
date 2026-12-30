@@ -805,10 +805,10 @@ SOFTWARE.
 [addon-doc-nginxproxymanager]: https://github.com/hassio-addons/app-nginx-proxy-manager/blob/2dc5689/README.md
 [nginxproxymanager-issue]: https://github.com/hassio-addons/app-nginx-proxy-manager/issues
 [nginxproxymanager-version-shield]: https://img.shields.io/badge/version-2dc5689-blue.svg
-[addon-node-red]: https://github.com/hassio-addons/app-node-red/tree/087f6cc
-[addon-doc-node-red]: https://github.com/hassio-addons/app-node-red/blob/087f6cc/README.md
+[addon-node-red]: https://github.com/hassio-addons/app-node-red/tree/c2f074e
+[addon-doc-node-red]: https://github.com/hassio-addons/app-node-red/blob/c2f074e/README.md
 [node-red-issue]: https://github.com/hassio-addons/app-node-red/issues
-[node-red-version-shield]: https://img.shields.io/badge/version-087f6cc-blue.svg
+[node-red-version-shield]: https://img.shields.io/badge/version-c2f074e-blue.svg
 [addon-plex]: https://github.com/hassio-addons/app-plex/tree/36ecfa8
 [addon-doc-plex]: https://github.com/hassio-addons/app-plex/blob/36ecfa8/README.md
 [plex-issue]: https://github.com/hassio-addons/app-plex/issues

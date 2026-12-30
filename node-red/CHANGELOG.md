@@ -1,4 +1,7 @@
 # Changelog since v22.2.2
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 (#2342)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update node-red-node-email to v6 (#2341)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
