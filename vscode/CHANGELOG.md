@@ -1,4 +1,5 @@
 # Changelog since v7.2.0
+- ⬆️ Update mariadb-client to v1:11.8.10+ds-0+deb13u1 (#1196) 
 - ⬆️ Update esphome to v2026.12.3 (#1195)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
