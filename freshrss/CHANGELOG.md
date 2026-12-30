@@ -1,4 +1,7 @@
 # Changelog since v0.2.2
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.0.1 (#33)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update FreshRSS to v1.31.1 (#32)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
