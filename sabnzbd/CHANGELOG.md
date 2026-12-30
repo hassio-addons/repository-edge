@@ -1,4 +1,7 @@
 # Changelog since v0.8.3
+- ⬆️ Update sabnzbd/sabnzbd to v5.2.1 (#177)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update alpine_3_25/musl-dev to v1.2.6-r9 (#175)
 
 * ⬆️ Update alpine_3_25/musl-dev to v1.2.6-r9
