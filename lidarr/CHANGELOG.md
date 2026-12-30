@@ -1,4 +1,7 @@
 # Changelog since v0.16.1
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 (#99)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update alpine_3_25/sqlite-libs to v3.54.1-r2 (#98)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
