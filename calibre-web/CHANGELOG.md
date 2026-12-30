@@ -1,4 +1,13 @@
 # Changelog since v0.1.0
+- Fix Kobo sync failing with upstream sent too big header (#20)
+
+* Fix Kobo sync failing with upstream sent too big header
+
+* Increase NGINX large_client_header_buffers for Kobo sync
+
+---------
+
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - ⬆️ Update calibreweb to v0.6.28 (#19)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
