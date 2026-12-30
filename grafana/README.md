@@ -47,6 +47,6 @@ If you are more interested in stable releases of our apps:
 [patreon-shield]: https://frenck.dev/wp-content/uploads/2019/12/patreon.png
 [patreon]: https://www.patreon.com/frenck
 [project-stage-shield]: https://img.shields.io/badge/project%20stage-production%20ready-brightgreen.svg
-[release-shield]: https://img.shields.io/badge/version-b4022eb-blue.svg
-[release]: https://github.com/hassio-addons/app-grafana/tree/b4022eb
+[release-shield]: https://img.shields.io/badge/version-c2b3aba-blue.svg
+[release]: https://github.com/hassio-addons/app-grafana/tree/c2b3aba
 [screenshot]: https://github.com/hassio-addons/app-grafana/raw/main/images/screenshot.png

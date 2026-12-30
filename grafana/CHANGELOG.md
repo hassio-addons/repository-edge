@@ -1,4 +1,7 @@
 # Changelog since v13.1.0
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 (#547)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update grafana/grafana to v13.4.1 (#542)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
