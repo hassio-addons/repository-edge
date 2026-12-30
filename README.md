@@ -689,10 +689,10 @@ SOFTWARE.
 [addon-doc-adguard]: https://github.com/hassio-addons/app-adguard-home/blob/3ef6374/README.md
 [adguard-issue]: https://github.com/hassio-addons/app-adguard-home/issues
 [adguard-version-shield]: https://img.shields.io/badge/version-3ef6374-blue.svg
-[addon-ssh]: https://github.com/hassio-addons/app-ssh/tree/27d8070
-[addon-doc-ssh]: https://github.com/hassio-addons/app-ssh/blob/27d8070/README.md
+[addon-ssh]: https://github.com/hassio-addons/app-ssh/tree/7710ce9
+[addon-doc-ssh]: https://github.com/hassio-addons/app-ssh/blob/7710ce9/README.md
 [ssh-issue]: https://github.com/hassio-addons/app-ssh/issues
-[ssh-version-shield]: https://img.shields.io/badge/version-27d8070-blue.svg
+[ssh-version-shield]: https://img.shields.io/badge/version-7710ce9-blue.svg
 [addon-aircast]: https://github.com/hassio-addons/app-aircast/tree/8e8587e
 [addon-doc-aircast]: https://github.com/hassio-addons/app-aircast/blob/8e8587e/README.md
 [aircast-issue]: https://github.com/hassio-addons/app-aircast/issues
