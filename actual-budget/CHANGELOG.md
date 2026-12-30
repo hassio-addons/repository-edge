@@ -1,4 +1,7 @@
 # Changelog since v0.2.0
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 (#34)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update @actual-app/sync-server to v26.12.0 (#18)
 
 * ⬆️ Update @actual-app/sync-server to v26.12.0
