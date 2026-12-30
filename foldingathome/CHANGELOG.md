@@ -1,4 +1,7 @@
 # Changelog since v1.0.0
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 (#109)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.6.0 (#108)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
