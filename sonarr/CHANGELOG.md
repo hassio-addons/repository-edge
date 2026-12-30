@@ -1,4 +1,5 @@
 # Changelog since v0.5.2
+- 👷 Let Renovate follow Sonarr releases instead of tags (#118) 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22 (#117)
 
 * ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22
