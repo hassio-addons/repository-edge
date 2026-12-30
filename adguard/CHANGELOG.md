@@ -1,4 +1,18 @@
 # Changelog since v6.3.2
+- ⬆️ Update AdguardTeam/AdGuardHome to v1 (#749)
+
+* ⬆️ Update AdguardTeam/AdGuardHome to v1
+
+* 🚑 Start AdGuard Home 1.0 on the right address
+
+AdGuard Home 1.0 ignores the --host and --port options. New installs would show its web interface to the whole network on port 3000, without a login, and not in Home Assistant. The --web-addr option replaces both.
+
+It also dropped API calls the AdGuard Home integration used before Home Assistant 2026.11.0, so that is now the minimum version.
+
+---------
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.0.1 (#761)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
