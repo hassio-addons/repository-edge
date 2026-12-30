@@ -151,7 +151,9 @@ sitting in front of Home Assistant:
 - [RSS feeds and share links](#rss-feeds-and-share-links).
 - Single sign-on through OpenID Connect, which needs a callback address that
   does not change.
-- A reverse proxy of your own, or anything talking to the API.
+- A reverse proxy of your own, or anything talking to the API. The API takes an
+  API key, which you create under **Settings** > **API Keys**. The API token
+  every user had before version 3 of Audiobookshelf does not work anymore.
 
 Audiobookshelf's own login guards that port, so give the accounts real
 passwords before publishing it, and turn on [`ssl`](#option-ssl) if you expose
@@ -196,9 +198,9 @@ it left them.
   links among them, cannot be produced from the sidebar. See
   [RSS feeds and share links](#rss-feeds-and-share-links).
 - The web interface cannot be installed as a progressive web app from the
-  sidebar. Its service worker is switched off in this app, since one registered
-  against an Ingress address is orphaned as soon as that address changes.
-  Installing it from the [published port](#direct-access) is unaffected.
+  sidebar, as that would only work inside of a Home Assistant session. The part
+  of it that is for that is switched off there. Installing it from the
+  [published port](#direct-access) is unaffected.
 - Casting to a Chromecast needs an address the Chromecast itself can fetch,
   which an Ingress address is not.
 - Audiobookshelf checks for new releases and will tell you one is out. Updates

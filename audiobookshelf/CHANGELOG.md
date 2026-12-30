@@ -1,4 +1,20 @@
 # Changelog since v0.2.2
+- ⬆️ Update advplyr/audiobookshelf to v3 (#38)
+
+* ⬆️ Update advplyr/audiobookshelf to v3
+
+* ✨ Move to the new web client of Audiobookshelf 3
+
+Audiobookshelf 3 comes with a completely new web client, which only works from the one address it is set up for. The published port and Ingress now each have a copy of their own, that share a single server.
+
+- Set up the client for Ingress when the app starts, with the script it comes with
+- Keep the session cookies to the Ingress path of this app
+- Make the server work on Node.js 26
+
+---------
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - ⬆️ Update advplyr/audiobookshelf to v2.39.0 (#24)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
