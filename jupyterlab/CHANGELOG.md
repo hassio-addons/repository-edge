@@ -1,4 +1,7 @@
 # Changelog since v0.18.3
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 (#890)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update jupyterlab to v4.7.0 (#868)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 

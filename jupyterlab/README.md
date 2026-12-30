@@ -48,6 +48,6 @@ If you are more interested in stable releases of our apps:
 [patreon-shield]: https://frenck.dev/wp-content/uploads/2019/12/patreon.png
 [patreon]: https://www.patreon.com/frenck
 [project-stage-shield]: https://img.shields.io/badge/project%20stage-experimental-yellow.svg
-[release-shield]: https://img.shields.io/badge/version-9997750-blue.svg
-[release]: https://github.com/hassio-addons/app-jupyterlab/tree/9997750
+[release-shield]: https://img.shields.io/badge/version-b7d7119-blue.svg
+[release]: https://github.com/hassio-addons/app-jupyterlab/tree/b7d7119
 [screenshot]: https://github.com/hassio-addons/app-jupyterlab/raw/main/images/screenshot.png
