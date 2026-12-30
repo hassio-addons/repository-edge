@@ -1,4 +1,28 @@
 # Changelog since v0.8.3
+- 🐛 Fix ingress Web UI loading Home Assistant instead of SABnzbd (#158)
+
+* 🐛 Fix ingress Web UI loading Home Assistant instead of SABnzbd
+
+SABnzbd 4.4.0 changed the default url_base from /sabnzbd to empty, so
+installs created since then serve the UI at / only. Ingress requests
+/sabnzbd/, SABnzbd answers 404, and its 404 page navigates the iframe to
+the Home Assistant origin.
+
+Seed url_base = /sabnzbd on first run, and repair an existing empty
+url_base once on start. Any explicitly set value is left alone.
+
+Fixes #142
+
+Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>
+
+* 🐛 Follow redirects and links properly in Ingress
+
+SABnzbd 5.2 redirects addresses with a trailing slash to one that includes the host, which was left as it is. Links to sabnzbd.org were rewritten as if they were part of the app.
+
+---------
+
+Co-authored-by: Claude Fable 5.1 <noreply@anthropic.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - 🔥 Remove par2cmdline-turbo (#179)
 
 SABnzbd has its own par2 support built in since version 5.2, and does not use the separate program anymore. That also goes for what was only needed to build it. 
