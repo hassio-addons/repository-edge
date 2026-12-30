@@ -765,10 +765,10 @@ SOFTWARE.
 [addon-doc-homebox]: https://github.com/hassio-addons/app-homebox/blob/fd9aa6c/README.md
 [homebox-issue]: https://github.com/hassio-addons/app-homebox/issues
 [homebox-version-shield]: https://img.shields.io/badge/version-fd9aa6c-blue.svg
-[addon-influxdb]: https://github.com/hassio-addons/app-influxdb/tree/5ba0a73
-[addon-doc-influxdb]: https://github.com/hassio-addons/app-influxdb/blob/5ba0a73/README.md
+[addon-influxdb]: https://github.com/hassio-addons/app-influxdb/tree/e310d00
+[addon-doc-influxdb]: https://github.com/hassio-addons/app-influxdb/blob/e310d00/README.md
 [influxdb-issue]: https://github.com/hassio-addons/app-influxdb/issues
-[influxdb-version-shield]: https://img.shields.io/badge/version-5ba0a73-blue.svg
+[influxdb-version-shield]: https://img.shields.io/badge/version-e310d00-blue.svg
 [addon-jellyfin]: https://github.com/hassio-addons/app-jellyfin/tree/875b179
 [addon-doc-jellyfin]: https://github.com/hassio-addons/app-jellyfin/blob/875b179/README.md
 [jellyfin-issue]: https://github.com/hassio-addons/app-jellyfin/issues

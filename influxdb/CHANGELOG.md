@@ -1,4 +1,7 @@
 # Changelog since v6.0.1
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 (#429)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update influxdata/chronograf to v1.11.9 (#427)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
