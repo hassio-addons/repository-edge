@@ -1,5 +1,5 @@
 name: Mealie
-version: bc92fa2
+version: ae01d94
 slug: mealie
 description: Recipe manager and meal planner for your kitchen
 url: https://github.com/hassio-addons/app-mealie
@@ -7,6 +7,7 @@ ingress: true
 ingress_port: 1337
 ingress_stream: true
 panel_icon: mdi:silverware-fork-knife
+panel_admin: false
 init: false
 arch:
 - aarch64

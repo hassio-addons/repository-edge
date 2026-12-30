@@ -1,4 +1,7 @@
 # Changelog since v0.7.0
+- Allow non-admin users to access Mealie via Ingress (#70)
+
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - ⬆️ Update mealie-recipes/mealie to v3.33.0 (#58)
 
 * ⬆️ Update mealie-recipes/mealie to v3.33.0
