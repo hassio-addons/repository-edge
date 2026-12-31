@@ -1,5 +1,5 @@
 name: Nginx Proxy Manager
-version: 794c980
+version: b1d4ce8
 slug: nginxproxymanager
 description: Manage Nginx proxy hosts with a simple, powerful interface
 url: https://github.com/hassio-addons/app-nginx-proxy-manager
