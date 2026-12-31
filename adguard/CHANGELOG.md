@@ -1,4 +1,5 @@
 # Changelog since v6.3.2
+- ✨ Check logins over the socket of the Supervisor (#768) 
 - 🐛 Fix and update the NGINX configuration (#767) 
 - 📚 Update our standard files (#766)
 

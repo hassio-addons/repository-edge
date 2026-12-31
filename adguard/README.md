@@ -51,6 +51,6 @@ If you are more interested in stable releases of our apps:
 [patreon-shield]: https://frenck.dev/wp-content/uploads/2019/12/patreon.png
 [patreon]: https://www.patreon.com/frenck
 [project-stage-shield]: https://img.shields.io/badge/project%20stage-production%20ready-brightgreen.svg
-[release-shield]: https://img.shields.io/badge/version-bb699d1-blue.svg
-[release]: https://github.com/hassio-addons/app-adguard-home/tree/bb699d1
-[screenshot]: https://github.com/hassio-addons/app-adguard-home/raw/bb699d1/images/screenshot.png
+[release-shield]: https://img.shields.io/badge/version-f58b00e-blue.svg
+[release]: https://github.com/hassio-addons/app-adguard-home/tree/f58b00e
+[screenshot]: https://github.com/hassio-addons/app-adguard-home/raw/f58b00e/images/screenshot.png
