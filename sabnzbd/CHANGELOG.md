@@ -1,4 +1,5 @@
 # Changelog since v0.8.3
+- ⬆️ Move to version 6 of our workflows (#180) 
 - 🐛 Fix ingress Web UI loading Home Assistant instead of SABnzbd (#158)
 
 * 🐛 Fix ingress Web UI loading Home Assistant instead of SABnzbd
