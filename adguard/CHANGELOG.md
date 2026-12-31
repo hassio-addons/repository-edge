@@ -1,4 +1,15 @@
 # Changelog since v6.3.2
+- 🐛 Fix and update the NGINX configuration (#767) 
+- 📚 Update our standard files (#766)
+
+Nothing changes in what we publish, so merging this does not have to publish it again: [skip ci] 
+- 🔒 Lock the actions our workflows use (#765)
+
+* 🔒 Lock the actions our workflows use
+
+Nothing changes in the app itself, so merging this does not have to publish it again: [skip ci]
+
+* Run the checks of the pull request 
 - ⬆️ Move to version 6 of our workflows (#764) 
 - Add Hebrew translations for block host settings (#731)
 
