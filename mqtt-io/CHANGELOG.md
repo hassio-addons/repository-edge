@@ -1,4 +1,5 @@
 # Changelog since v0.5.0
+- 🔒 Lock the actions our workflows use (#211) 
 - ⬆️ Move to version 6 of our workflows (#210) 
 - ⬆️ Update flyte/mqtt-io digest to 443ef08 (#190)
 
