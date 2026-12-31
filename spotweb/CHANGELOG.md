@@ -1,4 +1,8 @@
 # Changelog since v0.2.0
+- 🔧 Update the NGINX configuration (#35) 
+- 📚 Update our standard files (#34)
+
+Nothing changes in what we publish, so merging this does not have to publish it again: [skip ci] 
 - 🔒 Lock the actions our workflows use (#33) 
 - ⬆️ Move to version 6 of our workflows (#31) 
 - ⬆️ Update Spotweb to c7a1dcb (#18)
