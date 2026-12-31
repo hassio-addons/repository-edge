@@ -1,4 +1,8 @@
 # Changelog since v0.8.3
+- 🐛 Fix and update the NGINX configuration (#184) 
+- 📚 Update our standard files (#183)
+
+Nothing changes in what we publish, so merging this does not have to publish it again: [skip ci] 
 - 🔒 Lock the actions our workflows use (#182) 
 - ⬆️ Move to version 6 of our workflows (#180) 
 - 🐛 Fix ingress Web UI loading Home Assistant instead of SABnzbd (#158)
