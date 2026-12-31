@@ -1,4 +1,5 @@
 # Changelog since v0.1.0
+- 🔒 Lock the actions our workflows use (#19) 
 - ⬆️ Move to version 6 of our workflows (#18) 
 - 🔥 Remove tools Stirling PDF no longer uses (#17)
 
