@@ -1,4 +1,8 @@
 # Changelog since v0.32.3
+- 🐛 Fix and update the NGINX configuration (#852) 
+- 📚 Update our standard files (#851)
+
+Nothing changes in what we publish, so merging this does not have to publish it again: [skip ci] 
 - 🔒 Lock the actions our workflows use (#850) 
 - Use a 5s startup healthcheck interval (#788)
 
