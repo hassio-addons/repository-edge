@@ -1,4 +1,8 @@
 # Changelog since v6.1.1
+- 🐛 Fix and update the NGINX configuration (#449) 
+- 📚 Update our standard files (#448)
+
+Nothing changes in what we publish, so merging this does not have to publish it again: [skip ci] 
 - 🔒 Lock the actions our workflows use (#447) 
 - ⬆️ Move to version 6 of our workflows (#445) 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.0.1 (#443)
