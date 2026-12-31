@@ -1,4 +1,5 @@
 # Changelog since v0.2.0
+- ⬆️ Move to version 6 of our workflows (#31) 
 - ⬆️ Update Spotweb to c7a1dcb (#18)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
