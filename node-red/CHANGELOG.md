@@ -1,4 +1,5 @@
 # Changelog since v22.2.2
+- ✨ Check logins over the socket of the Supervisor (#2349) 
 - 🐛 Fix and update the NGINX configuration (#2347) 
 - 📚 Update our standard files (#2346)
 
