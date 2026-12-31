@@ -1,1 +1,1 @@
-- ⬆️ Move to version 6 of our workflows (#30)
+- 🔧 Update the NGINX configuration (#33)
