@@ -1,4 +1,5 @@
 # Changelog since v6.3.2
+- ⬆️ Move to version 6 of our workflows (#764) 
 - Add Hebrew translations for block host settings (#731)
 
 * Add Hebrew translations for block host settings
