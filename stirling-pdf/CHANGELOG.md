@@ -1,4 +1,8 @@
 # Changelog since v0.1.0
+- 🔧 Update the NGINX configuration (#21) 
+- 📚 Update our standard files (#20)
+
+Nothing changes in what we publish, so merging this does not have to publish it again: [skip ci] 
 - 🔒 Lock the actions our workflows use (#19) 
 - ⬆️ Move to version 6 of our workflows (#18) 
 - 🔥 Remove tools Stirling PDF no longer uses (#17)
