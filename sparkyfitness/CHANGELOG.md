@@ -1,1 +1,1 @@
-- ⬆️ Move to version 6 of our workflows (#29)
+- 🔒 Lock the actions our workflows use (#31)
