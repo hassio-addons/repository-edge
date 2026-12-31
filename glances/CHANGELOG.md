@@ -1,4 +1,8 @@
 # Changelog since v0.23.2
+- 🐛 Fix and update the NGINX configuration (#736) 
+- 📚 Update our standard files (#735)
+
+Nothing changes in what we publish, so merging this does not have to publish it again: [skip ci] 
 - 🔒 Lock the actions our workflows use (#734) 
 - ⬆️ Move to version 6 of our workflows (#733) 
 - ⬆️ Update fastapi to v0.170.8 (#731)
