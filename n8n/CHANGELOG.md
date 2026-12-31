@@ -1,4 +1,7 @@
 # Changelog since v0.6.0
+- ⬆️ Update n8n to v2.50.23 (#72)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - 🐛 Fix and update the NGINX configuration (#71) 
 - 📚 Update our standard files (#70)
 
