@@ -1,4 +1,5 @@
 # Changelog since v0.34.1
+- ⬆️ Move to version 6 of our workflows (#551) 
 - ⬆️ Update hassio-addons/workflows action to v5.0.1 (#550)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
