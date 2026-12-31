@@ -1,4 +1,5 @@
 # Changelog since v0.23.2
+- ⬆️ Move to version 6 of our workflows (#733) 
 - ⬆️ Update fastapi to v0.170.8 (#731)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 

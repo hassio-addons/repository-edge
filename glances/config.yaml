@@ -1,5 +1,5 @@
 name: Glances
-version: 87e1db3
+version: '8482669'
 slug: glances
 description: A cross-platform system monitoring tool
 url: https://github.com/hassio-addons/app-glances
