@@ -841,10 +841,10 @@ SOFTWARE.
 [addon-doc-sparkyfitness]: https://github.com/hassio-addons/app-sparkyfitness/blob/b427d7e/README.md
 [sparkyfitness-issue]: https://github.com/hassio-addons/app-sparkyfitness/issues
 [sparkyfitness-version-shield]: https://img.shields.io/badge/version-b427d7e-blue.svg
-[addon-spotify]: https://github.com/hassio-addons/app-spotify-connect/tree/ed338df
-[addon-doc-spotify]: https://github.com/hassio-addons/app-spotify-connect/blob/ed338df/README.md
+[addon-spotify]: https://github.com/hassio-addons/app-spotify-connect/tree/85cfdfc
+[addon-doc-spotify]: https://github.com/hassio-addons/app-spotify-connect/blob/85cfdfc/README.md
 [spotify-issue]: https://github.com/hassio-addons/app-spotify-connect/issues
-[spotify-version-shield]: https://img.shields.io/badge/version-ed338df-blue.svg
+[spotify-version-shield]: https://img.shields.io/badge/version-85cfdfc-blue.svg
 [addon-spotweb]: https://github.com/hassio-addons/app-spotweb/tree/4d3e3b6
 [addon-doc-spotweb]: https://github.com/hassio-addons/app-spotweb/blob/4d3e3b6/README.md
 [spotweb-issue]: https://github.com/hassio-addons/app-spotweb/issues
