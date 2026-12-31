@@ -1,4 +1,5 @@
 # Changelog since v0.1.0
+- ⬆️ Move to version 6 of our workflows (#18) 
 - 🔥 Remove tools Stirling PDF no longer uses (#17)
 
 Stirling PDF 3.6 converts office documents, HTML and e-books by itself, so LibreOffice, unoserver, WeasyPrint, FontForge, ImageMagick and OpenCV are no longer called by anything. The symbol font LibreOffice brought along is still used, and is now installed by itself. 
