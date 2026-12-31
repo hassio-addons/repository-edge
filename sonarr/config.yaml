@@ -1,5 +1,5 @@
 name: Sonarr
-version: ef3e823
+version: cc8d13e
 slug: sonarr
 description: Smart PVR for newsgroup and bittorrent users
 url: https://github.com/hassio-addons/app-sonarr/tree/main/README.md
