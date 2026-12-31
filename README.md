@@ -773,10 +773,10 @@ SOFTWARE.
 [addon-doc-jellyfin]: https://github.com/hassio-addons/app-jellyfin/blob/e3dd9f6/README.md
 [jellyfin-issue]: https://github.com/hassio-addons/app-jellyfin/issues
 [jellyfin-version-shield]: https://img.shields.io/badge/version-e3dd9f6-blue.svg
-[addon-jupyterlab]: https://github.com/hassio-addons/app-jupyterlab/tree/93df0c9
-[addon-doc-jupyterlab]: https://github.com/hassio-addons/app-jupyterlab/blob/93df0c9/README.md
+[addon-jupyterlab]: https://github.com/hassio-addons/app-jupyterlab/tree/22b2d64
+[addon-doc-jupyterlab]: https://github.com/hassio-addons/app-jupyterlab/blob/22b2d64/README.md
 [jupyterlab-issue]: https://github.com/hassio-addons/app-jupyterlab/issues
-[jupyterlab-version-shield]: https://img.shields.io/badge/version-93df0c9-blue.svg
+[jupyterlab-version-shield]: https://img.shields.io/badge/version-22b2d64-blue.svg
 [addon-lidarr]: https://github.com/hassio-addons/app-lidarr/tree/b05080d
 [addon-doc-lidarr]: https://github.com/hassio-addons/app-lidarr/blob/b05080d/README.md
 [lidarr-issue]: https://github.com/hassio-addons/app-lidarr/issues
