@@ -1,1 +1,1 @@
-- 🔒 Lock the actions our workflows use (#31)
+- 🔧 Update the NGINX configuration (#33)
