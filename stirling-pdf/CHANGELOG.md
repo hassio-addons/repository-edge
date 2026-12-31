@@ -1,4 +1,5 @@
 # Changelog since v0.1.0
+- ✨ Check logins over the socket of the Supervisor (#22) 
 - 🔧 Update the NGINX configuration (#21) 
 - 📚 Update our standard files (#20)
 
