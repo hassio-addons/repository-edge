@@ -1,5 +1,5 @@
 name: FTP
-version: 70bd6f9
+version: 5f9550e
 slug: ftp
 description: A secure and fast FTP server for Home Assistant
 url: https://github.com/hassio-addons/app-ftp
