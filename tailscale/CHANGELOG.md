@@ -1,4 +1,5 @@
 # Changelog since v0.32.3
+- 🔒 Lock the actions our workflows use (#850) 
 - Use a 5s startup healthcheck interval (#788)
 
 Co-authored-by: Franck Nijhof <git@frenck.dev> 
