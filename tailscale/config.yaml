@@ -1,5 +1,5 @@
 name: Tailscale
-version: 07ad1c7
+version: e9decf7
 slug: tailscale
 description: Zero config VPN for building secure networks
 url: https://github.com/hassio-addons/app-tailscale

@@ -1,4 +1,7 @@
 # Changelog since v0.32.3
+- Use a 5s startup healthcheck interval (#788)
+
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - ⬆️ Move to version 6 of our workflows (#848) 
 - ⬆️ Update hassio-addons/workflows action to v5.0.1 (#847)
 
