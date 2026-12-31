@@ -901,10 +901,10 @@ SOFTWARE.
 [addon-doc-victoriametrics]: https://github.com/hassio-addons/app-victoriametrics/blob/f6db82a/README.md
 [victoriametrics-issue]: https://github.com/hassio-addons/app-victoriametrics/issues
 [victoriametrics-version-shield]: https://img.shields.io/badge/version-f6db82a-blue.svg
-[addon-whisparr]: https://github.com/hassio-addons/app-whisparr/tree/e100974
-[addon-doc-whisparr]: https://github.com/hassio-addons/app-whisparr/blob/e100974/README.md
+[addon-whisparr]: https://github.com/hassio-addons/app-whisparr/tree/c222e6c
+[addon-doc-whisparr]: https://github.com/hassio-addons/app-whisparr/blob/c222e6c/README.md
 [whisparr-issue]: https://github.com/hassio-addons/app-whisparr/issues
-[whisparr-version-shield]: https://img.shields.io/badge/version-e100974-blue.svg
+[whisparr-version-shield]: https://img.shields.io/badge/version-c222e6c-blue.svg
 [addon-wireguard]: https://github.com/hassio-addons/app-wireguard/tree/62fb1b1
 [addon-doc-wireguard]: https://github.com/hassio-addons/app-wireguard/blob/62fb1b1/README.md
 [wireguard-issue]: https://github.com/hassio-addons/app-wireguard/issues

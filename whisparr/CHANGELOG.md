@@ -1,4 +1,11 @@
 # Changelog since v0.6.0
+- ⬆️ Move to version 6 of our workflows (#82) 
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 (#81)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update alpine_3_25/sqlite-libs to v3.54.1-r2 (#80)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update Whisparr/Whisparr to v2.3.0-release.455 (#71)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
