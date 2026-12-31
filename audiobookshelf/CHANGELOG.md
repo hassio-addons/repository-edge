@@ -1,4 +1,15 @@
 # Changelog since v0.2.2
+- 🐛 Fix and update the NGINX configuration (#47) 
+- 📚 Update our standard files (#46)
+
+Nothing changes in what we publish, so merging this does not have to publish it again: [skip ci] 
+- 🔒 Lock the actions our workflows use (#45)
+
+* 🔒 Lock the actions our workflows use
+
+Nothing changes in the app itself, so merging this does not have to publish it again: [skip ci]
+
+* Run the checks of the pull request 
 - ⬆️ Move to version 6 of our workflows (#44) 
 - ⬆️ Update hassio-addons/workflows action to v5.0.1 (#43)
 
