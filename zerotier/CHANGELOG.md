@@ -1,4 +1,5 @@
 # Changelog since v0.26.3
+- ⬆️ Move to version 6 of our workflows (#345) 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22 (#344)
 
 * ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22
