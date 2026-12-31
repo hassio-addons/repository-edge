@@ -44,6 +44,6 @@ If you are more interested in stable releases of our apps:
 [forum]: https://community.home-assistant.io/t/home-assistant-community-add-on-tautulli/68745
 [maintenance-shield]: https://img.shields.io/maintenance/yes/2026.svg
 [project-stage-shield]: https://img.shields.io/badge/project%20stage-production%20ready-brightgreen.svg
-[release-shield]: https://img.shields.io/badge/version-80f9778-blue.svg
-[release]: https://github.com/hassio-addons/app-tautulli/tree/80f9778
+[release-shield]: https://img.shields.io/badge/version-70a4c40-blue.svg
+[release]: https://github.com/hassio-addons/app-tautulli/tree/70a4c40
 [screenshot]: https://github.com/hassio-addons/app-tautulli/raw/main/images/screenshot.png
