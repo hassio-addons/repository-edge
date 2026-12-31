@@ -1,4 +1,8 @@
 # Changelog since v0.34.1
+- 🔒 Only serve the files TasmoAdmin's pages and devices need (#555) 
+- 📚 Update our standard files (#554)
+
+Nothing changes in what we publish, so merging this does not have to publish it again: [skip ci] 
 - 🔒 Lock the actions our workflows use (#553) 
 - ⬆️ Move to version 6 of our workflows (#551) 
 - ⬆️ Update hassio-addons/workflows action to v5.0.1 (#550)
