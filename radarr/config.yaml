@@ -1,5 +1,5 @@
 name: Radarr
-version: 02b2ab3
+version: 5942f46
 slug: radarr
 description: Movie organizer/manager for usenet and torrent users
 url: https://github.com/hassio-addons/app-radarr/tree/main/README.md
