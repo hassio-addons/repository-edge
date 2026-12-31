@@ -1,5 +1,5 @@
 name: Jellyfin
-version: c69fcb5
+version: e3dd9f6
 slug: jellyfin
 description: The free software media system for your movies, shows and music
 url: https://github.com/hassio-addons/app-jellyfin
