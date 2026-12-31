@@ -729,10 +729,10 @@ SOFTWARE.
 [addon-doc-emqx]: https://github.com/hassio-addons/app-emqx/blob/78c263b/README.md
 [emqx-issue]: https://github.com/hassio-addons/app-emqx/issues
 [emqx-version-shield]: https://img.shields.io/badge/version-78c263b-blue.svg
-[addon-example]: https://github.com/hassio-addons/app-example/tree/af7f57f
-[addon-doc-example]: https://github.com/hassio-addons/app-example/blob/af7f57f/README.md
+[addon-example]: https://github.com/hassio-addons/app-example/tree/8e32925
+[addon-doc-example]: https://github.com/hassio-addons/app-example/blob/8e32925/README.md
 [example-issue]: https://github.com/hassio-addons/app-example/issues
-[example-version-shield]: https://img.shields.io/badge/version-af7f57f-blue.svg
+[example-version-shield]: https://img.shields.io/badge/version-8e32925-blue.svg
 [addon-ftp]: https://github.com/hassio-addons/app-ftp/tree/70bd6f9
 [addon-doc-ftp]: https://github.com/hassio-addons/app-ftp/blob/70bd6f9/README.md
 [ftp-issue]: https://github.com/hassio-addons/app-ftp/issues
