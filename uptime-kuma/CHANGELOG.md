@@ -1,4 +1,12 @@
 # Changelog since v0.19.8
+- ⬆️ Update apprise to v2.5.0 (#445) 
+- 🔒 Lock the actions our workflows use (#444)
+
+* 🔒 Lock the actions our workflows use
+
+Nothing changes in the app itself, so merging this does not have to publish it again: [skip ci]
+
+* Run the checks of the pull request 
 - ⬆️ Move to version 6 of our workflows (#442) 
 - ⬆️ Update hassio-addons/workflows action to v5.0.1 (#441)
 
