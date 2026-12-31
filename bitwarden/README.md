@@ -58,7 +58,7 @@ If you are more interested in stable releases of our apps:
 [patreon-shield]: https://frenck.dev/wp-content/uploads/2019/12/patreon.png
 [patreon]: https://www.patreon.com/frenck
 [project-stage-shield]: https://img.shields.io/badge/project%20stage-experimental-yellow.svg
-[release-shield]: https://img.shields.io/badge/version-ac9e233-blue.svg
-[release]: https://github.com/hassio-addons/app-vaultwarden/tree/ac9e233
+[release-shield]: https://img.shields.io/badge/version-864c194-blue.svg
+[release]: https://github.com/hassio-addons/app-vaultwarden/tree/864c194
 [screenshot]: https://github.com/hassio-addons/app-vaultwarden/raw/main/images/screenshot.png
 [vaultwarden]: https://github.com/dani-garcia/vaultwarden
