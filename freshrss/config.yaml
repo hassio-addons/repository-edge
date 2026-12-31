@@ -1,5 +1,5 @@
 name: FreshRSS
-version: f7401de
+version: '72e8888'
 slug: freshrss
 description: A free, self-hostable RSS and Atom feed aggregator
 url: https://github.com/hassio-addons/app-freshrss
