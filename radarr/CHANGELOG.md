@@ -1,4 +1,5 @@
 # Changelog since v0.32.0
+- 🔒 Lock the actions our workflows use (#130) 
 - ⬆️ Move to version 6 of our workflows (#127) 
 - ⬆️ Update alpine_3_25/sqlite-libs to v3.54.1-r2 (#126)
 
