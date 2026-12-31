@@ -1,4 +1,5 @@
 # Changelog since v0.6.0
+- 🔒 Lock the actions our workflows use (#69) 
 - ⬆️ Move to version 6 of our workflows (#68) 
 - ⬆️ Update hassio-addons/workflows action to v5.0.1 (#67)
 
