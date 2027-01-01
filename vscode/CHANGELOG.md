@@ -1,4 +1,7 @@
 # Changelog since v8.0.0
+- ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.7.0 (#1210)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update frenck/spook to v6.2.2 (#1207)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
