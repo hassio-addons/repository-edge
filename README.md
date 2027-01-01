@@ -837,10 +837,10 @@ SOFTWARE.
 [addon-doc-sonarr]: https://github.com/hassio-addons/app-sonarr/blob/6e1232a/README.md
 [sonarr-issue]: https://github.com/hassio-addons/app-sonarr/issues
 [sonarr-version-shield]: https://img.shields.io/badge/version-6e1232a-blue.svg
-[addon-sparkyfitness]: https://github.com/hassio-addons/app-sparkyfitness/tree/0742b34
-[addon-doc-sparkyfitness]: https://github.com/hassio-addons/app-sparkyfitness/blob/0742b34/README.md
+[addon-sparkyfitness]: https://github.com/hassio-addons/app-sparkyfitness/tree/55cb3bf
+[addon-doc-sparkyfitness]: https://github.com/hassio-addons/app-sparkyfitness/blob/55cb3bf/README.md
 [sparkyfitness-issue]: https://github.com/hassio-addons/app-sparkyfitness/issues
-[sparkyfitness-version-shield]: https://img.shields.io/badge/version-0742b34-blue.svg
+[sparkyfitness-version-shield]: https://img.shields.io/badge/version-55cb3bf-blue.svg
 [addon-spotify]: https://github.com/hassio-addons/app-spotify-connect/tree/85cfdfc
 [addon-doc-spotify]: https://github.com/hassio-addons/app-spotify-connect/blob/85cfdfc/README.md
 [spotify-issue]: https://github.com/hassio-addons/app-spotify-connect/issues
