@@ -1,4 +1,5 @@
 # Changelog since v0.23.2
+- ✅ Test that the app works (#289) 
 - ⬆️ Update linkify-it to v5.0.5 (#285)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
