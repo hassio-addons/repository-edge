@@ -1,4 +1,7 @@
 # Changelog since v14.0.1
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.0 (#259)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - 📚 Update our standard files (#258) 
 - 🔒 Lock the actions our workflows use (#257) 
 - ⬆️ Move to version 6 of our workflows (#256) 
