@@ -1,4 +1,8 @@
 # Changelog since v0.4.0
+- ♻️ Use the same NGINX setup as the other apps (#25) 
+- ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.7.0 (#24)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ✨ Use a renewed SSL certificate without a restart (#23)
 
 * ✨ Use a renewed SSL certificate without a restart
