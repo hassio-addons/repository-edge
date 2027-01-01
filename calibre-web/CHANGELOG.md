@@ -1,4 +1,9 @@
 # Changelog since v0.1.0
+- ✨ Use a renewed SSL certificate without a restart (#27)
+
+* ✨ Use a renewed SSL certificate without a restart
+
+* 🐛 Try a renewed certificate again if it fails at first 
 - ⬆️ Update kovidgoyal/calibre to v9.22.0 (#26)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
