@@ -1,5 +1,5 @@
 name: Bazarr
-version: b1d1ad8
+version: f32e5e2
 slug: bazarr
 description: Download and manage subtitles for Sonarr and Radarr
 url: https://github.com/hassio-addons/app-bazarr/tree/main/README.md
