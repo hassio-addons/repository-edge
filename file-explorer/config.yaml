@@ -1,5 +1,5 @@
 name: File Explorer
-version: '2155526'
+version: a48f6c7
 slug: file-explorer
 description: Browse, edit, upload and organize the files of your Home Assistant installation
 url: https://github.com/hassio-addons/app-file-explorer
@@ -36,6 +36,7 @@ ports_description:
   80/tcp: Web interface, API & WebDAV (not required for Ingress)
 options:
   ingress_auto_login: true
+  extra_sources: []
   ssl: false
   certfile: fullchain.pem
   keyfile: privkey.pem
@@ -43,6 +44,9 @@ schema:
   log_level: list(trace|debug|info|notice|warning|error|fatal)?
   password: password?
   ingress_auto_login: bool
+  extra_sources:
+  - name: str
+    path: str
   ssl: bool
   certfile: str
   keyfile: str

@@ -1,4 +1,13 @@
 # Changelog since v0.1.0
+- ✨ Add extra_sources option (#7)
+
+File Browser works out the used and free space per source, so a drive
+mounted inside one of the Home Assistant directories, such as media,
+showed the size of the disk Home Assistant lives on. Listing it in
+extra_sources makes it a source of its own, with its own size.
+
+Co-authored-by: RJ-XY <rj-xy@redacted.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - ♻️ Use the shared stop script of the base image (#33) 
 - ♻️ Use the same NGINX setup as the other apps (#32) 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.0 (#31)
