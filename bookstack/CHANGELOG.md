@@ -1,4 +1,9 @@
 # Changelog since v5.0.3
+- ✨ Use a renewed SSL certificate without a restart (#483)
+
+* ✨ Use a renewed SSL certificate without a restart
+
+* 🐛 Try a renewed certificate again if it fails at first 
 - 🐛 Fix and update the NGINX configuration (#482) 
 - 📚 Update our standard files (#481)
 
