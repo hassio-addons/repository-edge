@@ -1,4 +1,5 @@
 # Changelog since v6.0.1
+- ♻️ Use the shared stop script of the base image (#438) 
 - ♻️ Use the same NGINX setup as the other apps (#437) 
 - ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.7.0 (#436)
 
