@@ -1,4 +1,12 @@
 # Changelog since v0.28.3
+- feat: exclude icon_cache and tmp from HA backups (#488)
+
+Exclude Vaultwarden's regenerable icon cache and temporary upload
+directory from Home Assistant backups. 
+- Align runtime dependencies with official Vaultwarden image (#486)
+
+- Replace libmariadb-dev-compat with libmariadb3 to match the official image (libmariadb3 is the runtime dependency since Vaultwarden 1.35.0)
+- Remove unused sqlite3 package (removed from official images in Vaultwarden 1.21.0; SQLite backups use VACUUM INTO) 
 - ♻️ Use the shared stop script of the base image (#493) 
 - ♻️ Use the same NGINX setup as the other apps (#492) 
 - ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.7.0 (#491)
