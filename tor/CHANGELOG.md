@@ -1,4 +1,17 @@
 # Changelog since v8.2.0
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.0 (#363)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- 📚 Update our standard files (#375)
+
+Nothing changes in what we publish, so merging this does not have to publish it again: [skip ci] 
+- 🔒 Lock the actions our workflows use (#374)
+
+* 🔒 Lock the actions our workflows use
+
+Nothing changes in the app itself, so merging this does not have to publish it again: [skip ci]
+
+* Run the checks of the pull request 
 - ⬆️ Move to version 6 of our workflows (#372) 
 - ⬆️ Update hassio-addons/workflows action to v5.0.1 (#371)
 
