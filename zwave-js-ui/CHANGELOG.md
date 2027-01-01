@@ -1,4 +1,9 @@
 # Changelog since v7.10.0
+- 🐛 Stop quickly when no Z-Wave stick is set up (#991)
+
+The discovery service waits until the Z-Wave server answers, which doesn't happen without a stick. It was a oneshot, and S6 can't stop the app while it waits for one. So the app only stopped when the Supervisor killed it after 30 seconds.
+
+It's a longrun now, which S6 can stop at any time. Once the server answers, Home Assistant still gets the discovery. 
 - 🔒 Install from a lock file and verify npm signatures (#990) 
 - ♻️ Use the shared stop script of the base image (#989) 
 - ♻️ Use the same NGINX setup as the other apps (#988) 
