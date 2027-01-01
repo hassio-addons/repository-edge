@@ -55,6 +55,6 @@ If you are more interested in stable releases of our apps:
 [patreon-shield]: https://frenck.dev/wp-content/uploads/2019/12/patreon.png
 [patreon]: https://www.patreon.com/frenck
 [project-stage-shield]: https://img.shields.io/badge/project%20stage-production%20ready-brightgreen.svg
-[release-shield]: https://img.shields.io/badge/version-1d68c5b-blue.svg
-[release]: https://github.com/hassio-addons/app-tor/tree/1d68c5b
+[release-shield]: https://img.shields.io/badge/version-3ffb719-blue.svg
+[release]: https://github.com/hassio-addons/app-tor/tree/3ffb719
 [tor-hidden-service]: https://support.torproject.org/about-tor/onion-services/what-is-a-dot-onion/

@@ -1,4 +1,5 @@
 # Changelog since v8.2.0
+- ✅ Test that the app works (#378) 
 - 📚 Explain the ports of the SOCKS and HTTP proxy (#377)
 
 Ports 9050 and 9080 are published by default, while the proxies behind them are
