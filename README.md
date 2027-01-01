@@ -809,10 +809,10 @@ SOFTWARE.
 [addon-doc-node-red]: https://github.com/hassio-addons/app-node-red/blob/7ee9823/README.md
 [node-red-issue]: https://github.com/hassio-addons/app-node-red/issues
 [node-red-version-shield]: https://img.shields.io/badge/version-7ee9823-blue.svg
-[addon-plex]: https://github.com/hassio-addons/app-plex/tree/8bf8930
-[addon-doc-plex]: https://github.com/hassio-addons/app-plex/blob/8bf8930/README.md
+[addon-plex]: https://github.com/hassio-addons/app-plex/tree/e3df77b
+[addon-doc-plex]: https://github.com/hassio-addons/app-plex/blob/e3df77b/README.md
 [plex-issue]: https://github.com/hassio-addons/app-plex/issues
-[plex-version-shield]: https://img.shields.io/badge/version-8bf8930-blue.svg
+[plex-version-shield]: https://img.shields.io/badge/version-e3df77b-blue.svg
 [addon-prowlarr]: https://github.com/hassio-addons/app-prowlarr/tree/3f41844
 [addon-doc-prowlarr]: https://github.com/hassio-addons/app-prowlarr/blob/3f41844/README.md
 [prowlarr-issue]: https://github.com/hassio-addons/app-prowlarr/issues
