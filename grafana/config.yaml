@@ -1,5 +1,5 @@
 name: Grafana
-version: c52c733
+version: 57f5297
 slug: grafana
 description: The open platform for beautiful analytics and monitoring
 url: https://github.com/hassio-addons/app-grafana
