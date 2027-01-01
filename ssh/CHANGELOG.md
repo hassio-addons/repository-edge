@@ -1,4 +1,23 @@
 # Changelog since v24.2.1
+- Rename addons/addon_configs to local_apps/app_configs, with backwards compatibility (#1158)
+
+* Implement legacy paths for backwards compatibility
+
+Added support for legacy paths for backwards compatibility, enabling existing installs to work as before unless explicitly disabled.
+
+* Update legacy maps to local_apps/all_app_configs
+
+* Add legacy_paths option to SSH config
+
+Enabled unless explicitly turned off, so existing installs keep backwards compatibility.
+
+* Document 'legacy_paths' option in app configuration
+
+Added documentation for the 'legacy_paths' option in app configuration.
+
+---------
+
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - ♻️ Use the shared stop script of the base image (#1222) 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.0 (#1221)
 
