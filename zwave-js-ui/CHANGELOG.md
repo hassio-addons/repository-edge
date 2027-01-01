@@ -1,4 +1,7 @@
 # Changelog since v7.10.0
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.0 (#987)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - 🐛 Fix and update the NGINX configuration (#986) 
 - 📚 Update our standard files (#985)
 
