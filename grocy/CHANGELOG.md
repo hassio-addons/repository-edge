@@ -1,4 +1,6 @@
 # Changelog since v0.26.5
+- 🐛 Make the culture option work again (#616) 
+- 🐛 Fix signing in the Ingress user (#615) 
 - ♻️ Use the shared stop script of the base image (#614) 
 - ♻️ Use the same NGINX setup as the other apps (#613) 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.0 (#612)
