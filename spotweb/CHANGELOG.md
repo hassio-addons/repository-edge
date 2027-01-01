@@ -1,4 +1,5 @@
 # Changelog since v0.2.0
+- ♻️ Use the shared stop script of the base image (#40) 
 - ♻️ Use the same NGINX setup as the other apps (#39) 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.0 (#38)
 
