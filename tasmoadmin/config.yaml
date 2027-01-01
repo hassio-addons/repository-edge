@@ -1,5 +1,5 @@
 name: TasmoAdmin
-version: e090c88
+version: 3a94cca
 slug: sonweb
 description: Centrally manage all your Sonoff-Tasmota devices
 url: https://github.com/hassio-addons/app-tasmoadmin
