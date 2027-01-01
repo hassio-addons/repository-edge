@@ -721,10 +721,10 @@ SOFTWARE.
 [addon-doc-calibre-web]: https://github.com/hassio-addons/app-calibre-web/blob/ebf8d56/README.md
 [calibre-web-issue]: https://github.com/hassio-addons/app-calibre-web/issues
 [calibre-web-version-shield]: https://img.shields.io/badge/version-ebf8d56-blue.svg
-[addon-dispatcharr]: https://github.com/hassio-addons/app-dispatcharr/tree/52f6fa3
-[addon-doc-dispatcharr]: https://github.com/hassio-addons/app-dispatcharr/blob/52f6fa3/README.md
+[addon-dispatcharr]: https://github.com/hassio-addons/app-dispatcharr/tree/8df6464
+[addon-doc-dispatcharr]: https://github.com/hassio-addons/app-dispatcharr/blob/8df6464/README.md
 [dispatcharr-issue]: https://github.com/hassio-addons/app-dispatcharr/issues
-[dispatcharr-version-shield]: https://img.shields.io/badge/version-52f6fa3-blue.svg
+[dispatcharr-version-shield]: https://img.shields.io/badge/version-8df6464-blue.svg
 [addon-emqx]: https://github.com/hassio-addons/app-emqx/tree/566583e
 [addon-doc-emqx]: https://github.com/hassio-addons/app-emqx/blob/566583e/README.md
 [emqx-issue]: https://github.com/hassio-addons/app-emqx/issues
