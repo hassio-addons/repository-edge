@@ -1,4 +1,7 @@
 # Changelog since v0.1.0
+- ⬆️ Update kovidgoyal/calibre to v9.22.0 (#26)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - 🔧 Update the NGINX configuration (#25) 
 - 📚 Update our standard files (#24)
 
