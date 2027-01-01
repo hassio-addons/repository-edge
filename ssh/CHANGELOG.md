@@ -1,4 +1,10 @@
 # Changelog since v24.2.1
+- Add support for auth via TrustedUserCAKeys (#1200)
+
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
+- Install custom packages once the network is up (#1199)
+
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - Rename addons/addon_configs to local_apps/app_configs, with backwards compatibility (#1158)
 
 * Implement legacy paths for backwards compatibility
