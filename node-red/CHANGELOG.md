@@ -1,4 +1,15 @@
 # Changelog since v22.2.2
+- ⬆️ Update protobufjs to v8 (#2358)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update axios to v1 (#2357)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ✨ Add a persistent context store for new installations (#2348)
+
+* ✨ Add a persistent context store for new installations
+
+* 📚 Explain how to add the persistent store to an existing contextStorage 
 - 🔒 Install from a lock file and verify npm signatures (#2356)
 
 * 🔒 Install from a lock file and verify npm signatures
