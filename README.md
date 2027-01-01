@@ -801,10 +801,10 @@ SOFTWARE.
 [addon-doc-nut]: https://github.com/hassio-addons/app-nut/blob/9140790/README.md
 [nut-issue]: https://github.com/hassio-addons/app-nut/issues
 [nut-version-shield]: https://img.shields.io/badge/version-9140790-blue.svg
-[addon-nginxproxymanager]: https://github.com/hassio-addons/app-nginx-proxy-manager/tree/fac5b06
-[addon-doc-nginxproxymanager]: https://github.com/hassio-addons/app-nginx-proxy-manager/blob/fac5b06/README.md
+[addon-nginxproxymanager]: https://github.com/hassio-addons/app-nginx-proxy-manager/tree/06f7bf9
+[addon-doc-nginxproxymanager]: https://github.com/hassio-addons/app-nginx-proxy-manager/blob/06f7bf9/README.md
 [nginxproxymanager-issue]: https://github.com/hassio-addons/app-nginx-proxy-manager/issues
-[nginxproxymanager-version-shield]: https://img.shields.io/badge/version-fac5b06-blue.svg
+[nginxproxymanager-version-shield]: https://img.shields.io/badge/version-06f7bf9-blue.svg
 [addon-node-red]: https://github.com/hassio-addons/app-node-red/tree/7ee9823
 [addon-doc-node-red]: https://github.com/hassio-addons/app-node-red/blob/7ee9823/README.md
 [node-red-issue]: https://github.com/hassio-addons/app-node-red/issues
