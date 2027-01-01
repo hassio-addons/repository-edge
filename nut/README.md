@@ -61,5 +61,5 @@ If you are more interested in stable releases of our apps:
 [nut-features]: https://networkupstools.org/features.html
 [nut-ha-docs]: https://www.home-assistant.io/integrations/nut/
 [project-stage-shield]: https://img.shields.io/badge/project%20stage-experimental-yellow.svg
-[release-shield]: https://img.shields.io/badge/version-c86445a-blue.svg
-[release]: https://github.com/hassio-addons/app-nut/tree/c86445a
+[release-shield]: https://img.shields.io/badge/version-4c88edd-blue.svg
+[release]: https://github.com/hassio-addons/app-nut/tree/4c88edd
