@@ -845,10 +845,10 @@ SOFTWARE.
 [addon-doc-spotify]: https://github.com/hassio-addons/app-spotify-connect/blob/04a8d3c/README.md
 [spotify-issue]: https://github.com/hassio-addons/app-spotify-connect/issues
 [spotify-version-shield]: https://img.shields.io/badge/version-04a8d3c-blue.svg
-[addon-spotweb]: https://github.com/hassio-addons/app-spotweb/tree/6b56456
-[addon-doc-spotweb]: https://github.com/hassio-addons/app-spotweb/blob/6b56456/README.md
+[addon-spotweb]: https://github.com/hassio-addons/app-spotweb/tree/2878961
+[addon-doc-spotweb]: https://github.com/hassio-addons/app-spotweb/blob/2878961/README.md
 [spotweb-issue]: https://github.com/hassio-addons/app-spotweb/issues
-[spotweb-version-shield]: https://img.shields.io/badge/version-6b56456-blue.svg
+[spotweb-version-shield]: https://img.shields.io/badge/version-2878961-blue.svg
 [addon-stirling-pdf]: https://github.com/hassio-addons/app-stirling-pdf/tree/e1d8989
 [addon-doc-stirling-pdf]: https://github.com/hassio-addons/app-stirling-pdf/blob/e1d8989/README.md
 [stirling-pdf-issue]: https://github.com/hassio-addons/app-stirling-pdf/issues
