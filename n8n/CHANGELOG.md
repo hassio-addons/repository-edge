@@ -1,4 +1,5 @@
 # Changelog since v0.6.0
+- ✨ Use a renewed SSL certificate without a restart (#74) 
 - ⬆️ Update n8n to v2.50.24 (#73)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
