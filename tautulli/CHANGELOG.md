@@ -1,4 +1,5 @@
 # Changelog since v6.1.2
+- ♻️ Use the shared stop script of the base image (#473) 
 - ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.7.0 (#472)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
