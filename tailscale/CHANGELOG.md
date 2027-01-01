@@ -1,4 +1,9 @@
 # Changelog since v0.32.3
+- 🐛 Stop quickly when Tailscale is not logged in (#858)
+
+The post-tailscaled service waits for the login. It was a oneshot, and S6 can't stop the app while it waits for one. So without a login, the app only stopped when the Supervisor killed it after 120 seconds, without cleaning up its network rules.
+
+It's a longrun now, which S6 can stop at any time. A dependency on it doesn't wait for the login anymore, so everything that needs a login moved from the user bundle to a new logged-in bundle. The post-tailscaled service starts that bundle after the login. If that fails, the app stops with exit code 1, as before. 
 - ♻️ Use the shared stop script of the base image (#857) 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.0 (#856)
 
