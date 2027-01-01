@@ -1,4 +1,16 @@
 # Changelog since v0.24.1
+- ♻️ Align default configuration with motionEye 0.44.0 (#673)
+
+motion.conf:
+- Remove show_advanced, which motionEye dropped in 2019
+- Remove the reference to thread-1.conf, a file the app never shipped
+- Replace webcontrol_html_output with webcontrol_interface 1, the
+  motionEye default
+- Add the lang option
+
+motioneye.conf:
+- Add list_media_timeout_telegram
+- Update the SMB shares comment 
 - ♻️ Use the shared stop script of the base image (#672) 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.0 (#656)
 
