@@ -1,4 +1,8 @@
 # Changelog since v0.18.3
+- ♻️ Use the same NGINX setup as the other apps (#896) 
+- ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.7.0 (#895)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - 🔧 Update the NGINX configuration (#894) 
 - 📚 Update our standard files (#893)
 
