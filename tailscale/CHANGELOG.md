@@ -1,4 +1,13 @@
 # Changelog since v0.32.3
+- Mention confirming the HTTP server settings after restart (#853)
+
+* Mention confirming the HTTP server settings after restart
+
+* add Note prefix, remove link
+
+---------
+
+Co-authored-by: Laszlo Magyar <lmagyar1973@gmail.com> 
 - 🐛 Fix and update the NGINX configuration (#852) 
 - 📚 Update our standard files (#851)
 
