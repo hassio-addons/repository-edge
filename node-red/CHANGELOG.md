@@ -1,4 +1,7 @@
 # Changelog since v22.2.2
+- ⬆️ Update js-yaml to v5.7.0 (#2355)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ♻️ Use the shared stop script of the base image (#2354) 
 - ♻️ Use the same NGINX setup as the other apps (#2353) 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.0 (#2352)
