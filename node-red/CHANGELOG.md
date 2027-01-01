@@ -1,4 +1,9 @@
 # Changelog since v22.2.2
+- 🔒 Install from a lock file and verify npm signatures (#2356)
+
+* 🔒 Install from a lock file and verify npm signatures
+
+* 🔒 Override vulnerable dependencies with patched versions 
 - ⬆️ Update js-yaml to v5.7.0 (#2355)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
