@@ -1,4 +1,7 @@
 # Changelog since v0.23.2
+- ⬆️ Update fastapi to v0.170.9 (#738)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ✨ Check logins over the socket of the Supervisor (#737) 
 - 🐛 Fix and update the NGINX configuration (#736) 
 - 📚 Update our standard files (#735)
