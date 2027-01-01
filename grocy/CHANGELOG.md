@@ -1,4 +1,7 @@
 # Changelog since v0.26.5
+- 🔥 Remove the hook_json option of the label printer, it never did anything (#618) 
+- 🔥 Remove the option for opened products that Grocy no longer has (#619) 
+- 🐛 Make the params option of the label printer work (#617) 
 - 🐛 Make the culture option work again (#616) 
 - 🐛 Fix signing in the Ingress user (#615) 
 - ♻️ Use the shared stop script of the base image (#614) 
