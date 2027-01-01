@@ -1,4 +1,5 @@
 # Changelog since v14.0.1
+- ♻️ Use the shared stop script of the base image (#260) 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.0 (#259)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
