@@ -1,5 +1,5 @@
 name: Node-RED
-version: a383c1e
+version: 8d62463
 slug: nodered
 description: Flow-based programming for the Internet of Things
 url: https://github.com/hassio-addons/app-node-red
