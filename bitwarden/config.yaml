@@ -1,5 +1,5 @@
 name: Vaultwarden
-version: b72b40e
+version: 775f98f
 slug: bitwarden
 description: Open source password management solution
 url: https://github.com/hassio-addons/app-vaultwarden

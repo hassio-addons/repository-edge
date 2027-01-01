@@ -893,10 +893,10 @@ SOFTWARE.
 [addon-doc-uptime-kuma]: https://github.com/hassio-addons/app-uptime-kuma/blob/addfa52/README.md
 [uptime-kuma-issue]: https://github.com/hassio-addons/app-uptime-kuma/issues
 [uptime-kuma-version-shield]: https://img.shields.io/badge/version-addfa52-blue.svg
-[addon-bitwarden]: https://github.com/hassio-addons/app-vaultwarden/tree/b72b40e
-[addon-doc-bitwarden]: https://github.com/hassio-addons/app-vaultwarden/blob/b72b40e/README.md
+[addon-bitwarden]: https://github.com/hassio-addons/app-vaultwarden/tree/775f98f
+[addon-doc-bitwarden]: https://github.com/hassio-addons/app-vaultwarden/blob/775f98f/README.md
 [bitwarden-issue]: https://github.com/hassio-addons/app-vaultwarden/issues
-[bitwarden-version-shield]: https://img.shields.io/badge/version-b72b40e-blue.svg
+[bitwarden-version-shield]: https://img.shields.io/badge/version-775f98f-blue.svg
 [addon-victoriametrics]: https://github.com/hassio-addons/app-victoriametrics/tree/6a0c854
 [addon-doc-victoriametrics]: https://github.com/hassio-addons/app-victoriametrics/blob/6a0c854/README.md
 [victoriametrics-issue]: https://github.com/hassio-addons/app-victoriametrics/issues
