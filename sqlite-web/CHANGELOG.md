@@ -1,4 +1,5 @@
 # Changelog since v6.1.1
+- ✅ Test that the app works (#453) 
 - ♻️ Use the shared stop script of the base image (#452) 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.0 (#451)
 
