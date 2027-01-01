@@ -761,10 +761,10 @@ SOFTWARE.
 [addon-doc-grocy]: https://github.com/hassio-addons/app-grocy/blob/5527c52/README.md
 [grocy-issue]: https://github.com/hassio-addons/app-grocy/issues
 [grocy-version-shield]: https://img.shields.io/badge/version-5527c52-blue.svg
-[addon-homebox]: https://github.com/hassio-addons/app-homebox/tree/e8269a3
-[addon-doc-homebox]: https://github.com/hassio-addons/app-homebox/blob/e8269a3/README.md
+[addon-homebox]: https://github.com/hassio-addons/app-homebox/tree/bca51db
+[addon-doc-homebox]: https://github.com/hassio-addons/app-homebox/blob/bca51db/README.md
 [homebox-issue]: https://github.com/hassio-addons/app-homebox/issues
-[homebox-version-shield]: https://img.shields.io/badge/version-e8269a3-blue.svg
+[homebox-version-shield]: https://img.shields.io/badge/version-bca51db-blue.svg
 [addon-influxdb]: https://github.com/hassio-addons/app-influxdb/tree/cce9903
 [addon-doc-influxdb]: https://github.com/hassio-addons/app-influxdb/blob/cce9903/README.md
 [influxdb-issue]: https://github.com/hassio-addons/app-influxdb/issues
