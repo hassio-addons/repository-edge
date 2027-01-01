@@ -1,4 +1,9 @@
 # Changelog since v0.34.1
+- ✨ Use a renewed SSL certificate without a restart (#557)
+
+* ✨ Use a renewed SSL certificate without a restart
+
+* 🐛 Try a renewed certificate again if it fails at first 
 - 🐛 Fix and update the NGINX configuration (#556) 
 - 🔒 Only serve the files TasmoAdmin's pages and devices need (#555) 
 - 📚 Update our standard files (#554)
