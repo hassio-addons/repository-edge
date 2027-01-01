@@ -1,4 +1,13 @@
 # Changelog since v6.0.1
+- 🐛 Make remote backup and restore work, when enabled (#439)
+
+The app publishes port 8088 for `influxd backup` and `influxd restore`, but
+InfluxDB only listened on 127.0.0.1 inside the app. So the port never worked
+from another machine.
+
+The service behind it has no login, and the port is published by default. So
+this adds the `remote_backup` option, and InfluxDB only listens for others if
+that is on and the port is set. Nothing changes for who doesn't turn it on. 
 - ♻️ Use the shared stop script of the base image (#438) 
 - ♻️ Use the same NGINX setup as the other apps (#437) 
 - ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.7.0 (#436)

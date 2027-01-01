@@ -1,5 +1,5 @@
 name: InfluxDB v1
-version: '9089073'
+version: 762718e
 slug: influxdb
 description: InfluxDB 1.x time series database with Chronograf and Kapacitor
 url: https://github.com/hassio-addons/app-influxdb
@@ -25,7 +25,7 @@ ports:
 ports_description:
   80/tcp: Chronograf web interface (Not required for Ingress)
   8086/tcp: InfluxDB HTTP API
-  8088/tcp: InfluxDB RPC service for backup and restore
+  8088/tcp: InfluxDB RPC service (Needs to be enabled using remote_backup)
   8089/udp: InfluxDB UDP listener (Needs to be enabled using envvars)
   9092/tcp: Kapacitor HTTP API
 ulimits:
@@ -49,4 +49,5 @@ schema:
   - name: match(^INFLUXDB_([A-Z0-9_])+$)
     value: str
   leave_front_door_open: bool?
+  remote_backup: bool?
 image: ghcr.io/hassio-addons/influxdb
