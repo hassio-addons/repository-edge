@@ -881,10 +881,10 @@ SOFTWARE.
 [addon-doc-tor]: https://github.com/hassio-addons/app-tor/blob/a6267fe/README.md
 [tor-issue]: https://github.com/hassio-addons/app-tor/issues
 [tor-version-shield]: https://img.shields.io/badge/version-a6267fe-blue.svg
-[addon-traccar]: https://github.com/hassio-addons/app-traccar/tree/88bd8a1
-[addon-doc-traccar]: https://github.com/hassio-addons/app-traccar/blob/88bd8a1/README.md
+[addon-traccar]: https://github.com/hassio-addons/app-traccar/tree/10ec8ac
+[addon-doc-traccar]: https://github.com/hassio-addons/app-traccar/blob/10ec8ac/README.md
 [traccar-issue]: https://github.com/hassio-addons/app-traccar/issues
-[traccar-version-shield]: https://img.shields.io/badge/version-88bd8a1-blue.svg
+[traccar-version-shield]: https://img.shields.io/badge/version-10ec8ac-blue.svg
 [addon-unifi]: https://github.com/hassio-addons/app-unifi/tree/6720f3f
 [addon-doc-unifi]: https://github.com/hassio-addons/app-unifi/blob/6720f3f/README.md
 [unifi-issue]: https://github.com/hassio-addons/app-unifi/issues
