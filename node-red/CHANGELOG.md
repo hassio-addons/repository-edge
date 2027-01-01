@@ -1,4 +1,9 @@
 # Changelog since v22.2.2
+- ✨ Use a renewed SSL certificate without a restart (#2351)
+
+* ✨ Use a renewed SSL certificate without a restart
+
+* 🐛 Try a renewed certificate again if it fails at first 
 - ✨ Check logins over the socket of the Supervisor (#2349) 
 - 🐛 Fix and update the NGINX configuration (#2347) 
 - 📚 Update our standard files (#2346)
