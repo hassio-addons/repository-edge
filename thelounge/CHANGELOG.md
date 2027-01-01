@@ -1,4 +1,7 @@
 # Changelog since v0.23.2
+- ⬆️ Update linkify-it to v5.0.5 (#285)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - 🔒 Override vulnerable dependencies with patched versions (#284) 
 - 🔒 Install from a lock file and verify npm signatures (#283) 
 - ♻️ Use the shared stop script of the base image (#282) 

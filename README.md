@@ -873,10 +873,10 @@ SOFTWARE.
 [addon-doc-tautulli]: https://github.com/hassio-addons/app-tautulli/blob/b4cf86a/README.md
 [tautulli-issue]: https://github.com/hassio-addons/app-tautulli/issues
 [tautulli-version-shield]: https://img.shields.io/badge/version-b4cf86a-blue.svg
-[addon-thelounge]: https://github.com/hassio-addons/app-thelounge/tree/e17424d
-[addon-doc-thelounge]: https://github.com/hassio-addons/app-thelounge/blob/e17424d/README.md
+[addon-thelounge]: https://github.com/hassio-addons/app-thelounge/tree/ee7cffd
+[addon-doc-thelounge]: https://github.com/hassio-addons/app-thelounge/blob/ee7cffd/README.md
 [thelounge-issue]: https://github.com/hassio-addons/app-thelounge/issues
-[thelounge-version-shield]: https://img.shields.io/badge/version-e17424d-blue.svg
+[thelounge-version-shield]: https://img.shields.io/badge/version-ee7cffd-blue.svg
 [addon-tor]: https://github.com/hassio-addons/app-tor/tree/c0e8b94
 [addon-doc-tor]: https://github.com/hassio-addons/app-tor/blob/c0e8b94/README.md
 [tor-issue]: https://github.com/hassio-addons/app-tor/issues
