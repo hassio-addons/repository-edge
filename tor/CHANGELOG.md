@@ -1,4 +1,11 @@
 # Changelog since v8.2.0
+- 📚 Explain the ports of the SOCKS and HTTP proxy (#377)
+
+Ports 9050 and 9080 are published by default, while the proxies behind them are
+off by default. Turning the ports off by default would break the proxy of
+everybody who only turned on the option, so tell what they are for instead.
+
+Also mention that the HTTP proxy has no login, as we already did for SOCKS. 
 - ♻️ Use the shared stop script of the base image (#376) 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.0 (#363)
 

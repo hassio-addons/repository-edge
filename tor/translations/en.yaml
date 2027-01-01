@@ -42,5 +42,5 @@ configuration:
       Open this port to listen for proxy connections using the HTTP protocol
       instead of SOCKS.
 network:
-  9050/tcp: Tor SOCKS proxy port
-  9080/tcp: Tor HTTP proxy port
+  9050/tcp: Tor SOCKS proxy, only used if that option is on
+  9080/tcp: Tor HTTP proxy, only used if that option is on

@@ -1,5 +1,5 @@
 name: Tor
-version: c0e8b94
+version: 1d68c5b
 slug: tor
 description: Protect your privacy and access Home Assistant via Tor
 url: https://github.com/hassio-addons/app-tor
@@ -13,8 +13,8 @@ ports:
   9050/tcp: 9050
   9080/tcp: 9080
 ports_description:
-  9050/tcp: Tor SOCKS proxy port
-  9080/tcp: Tor HTTP proxy port
+  9050/tcp: Tor SOCKS proxy, only used if that option is on
+  9080/tcp: Tor HTTP proxy, only used if that option is on
 map:
 - ssl:rw
 options:
