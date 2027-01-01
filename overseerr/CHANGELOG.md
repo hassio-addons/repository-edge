@@ -1,4 +1,8 @@
 # Changelog since v0.3.0
+- ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.7.0 (#70) 
+- 📚 Update our standard files (#68)
+
+Nothing changes in what we publish, so merging this does not have to publish it again: [skip ci] 
 - 🔒 Lock the actions our workflows use (#67) 
 - ⬆️ Move to version 6 of our workflows (#65) 
 - ⬆️ Update hassio-addons/workflows action to v5.0.1 (#64)
