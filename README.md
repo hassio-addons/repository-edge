@@ -789,10 +789,10 @@ SOFTWARE.
 [addon-doc-mqtt-io]: https://github.com/hassio-addons/app-mqtt-io/blob/c202b90/README.md
 [mqtt-io-issue]: https://github.com/hassio-addons/app-mqtt-io/issues
 [mqtt-io-version-shield]: https://img.shields.io/badge/version-c202b90-blue.svg
-[addon-mealie]: https://github.com/hassio-addons/app-mealie/tree/bddd893
-[addon-doc-mealie]: https://github.com/hassio-addons/app-mealie/blob/bddd893/README.md
+[addon-mealie]: https://github.com/hassio-addons/app-mealie/tree/fcc6073
+[addon-doc-mealie]: https://github.com/hassio-addons/app-mealie/blob/fcc6073/README.md
 [mealie-issue]: https://github.com/hassio-addons/app-mealie/issues
-[mealie-version-shield]: https://img.shields.io/badge/version-bddd893-blue.svg
+[mealie-version-shield]: https://img.shields.io/badge/version-fcc6073-blue.svg
 [addon-nzbget]: https://github.com/hassio-addons/app-nzbget/tree/fb9a578
 [addon-doc-nzbget]: https://github.com/hassio-addons/app-nzbget/blob/fb9a578/README.md
 [nzbget-issue]: https://github.com/hassio-addons/app-nzbget/issues
