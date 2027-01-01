@@ -1,4 +1,5 @@
 # Changelog since v0.10.1
+- ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.7.0 (#194) 
 - 🔧 Update the NGINX configuration (#193) 
 - 📚 Update our standard files (#192)
 
