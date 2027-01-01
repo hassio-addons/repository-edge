@@ -1,5 +1,5 @@
 name: Grocy
-version: 89fee55
+version: 334d451
 slug: grocy
 description: ERP beyond your fridge! A groceries & household management solution for
   your home
@@ -48,6 +48,7 @@ options:
   ssl: true
   certfile: fullchain.pem
   keyfile: privkey.pem
+  ha_user: false
   grocy_ingress_user: ''
 schema:
   log_level: list(trace|debug|info|notice|warning|error|fatal)?
@@ -89,5 +90,6 @@ schema:
   ssl: bool
   certfile: str
   keyfile: str
+  ha_user: bool
   grocy_ingress_user: str
 image: ghcr.io/hassio-addons/grocy

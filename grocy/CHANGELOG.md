@@ -1,4 +1,22 @@
 # Changelog since v0.26.5
+- Implement native Home Assistant Ingress authentication (#544)
+
+* Erase HTTP_REMOTE_USER header.
+
+* Implement HA user forwarding.
+Uses http_x_remote_user_name to get the name of the user that is logged into ingress.
+
+* Add documentation for the ha_user option.
+
+* Make ha_user default to false.
+
+* Preserve boolean typing for ha_user.
+
+Fixes tempio serialization.
+
+---------
+
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - 🔥 Remove the hook_json option of the label printer, it never did anything (#618) 
 - 🔥 Remove the option for opened products that Grocy no longer has (#619) 
 - 🐛 Make the params option of the label printer work (#617) 
