@@ -1,4 +1,10 @@
 # Changelog since v0.29.0
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.0 (#121)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- 📚 Update our standard files (#120)
+
+Nothing changes in what we publish, so merging this does not have to publish it again: [skip ci] 
 - 🔒 Lock the actions our workflows use (#119) 
 - ⬆️ Move to version 6 of our workflows (#116) 
 - ⬆️ Update alpine_3_25/sqlite-libs to v3.54.1-r2 (#115)
