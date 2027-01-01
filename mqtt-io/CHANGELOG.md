@@ -1,4 +1,10 @@
 # Changelog since v0.5.0
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.0 (#213)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- 📚 Update our standard files (#212)
+
+Nothing changes in what we publish, so merging this does not have to publish it again: [skip ci] 
 - 🔒 Lock the actions our workflows use (#211) 
 - ⬆️ Move to version 6 of our workflows (#210) 
 - ⬆️ Update flyte/mqtt-io digest to 443ef08 (#190)

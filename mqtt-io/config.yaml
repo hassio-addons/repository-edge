@@ -1,5 +1,5 @@
 name: MQTT IO
-version: c202b90
+version: 99124d5
 slug: mqtt-io
 description: Expose GPIO modules and digital sensors via MQTT for remote control and
   monitoring.
