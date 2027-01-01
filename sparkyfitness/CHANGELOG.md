@@ -1,5 +1,3 @@
-- ✨ Use a renewed SSL certificate without a restart (#34)
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.0 (#35)
 
-* ✨ Use a renewed SSL certificate without a restart
-
-* 🐛 Try a renewed certificate again if it fails at first
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
