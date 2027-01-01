@@ -1,4 +1,7 @@
 # Changelog since v0.2.0
+- ⬆️ Update @actual-app/sync-server to v27 (#45)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - 🔒 Install from a lock file and verify npm signatures (#44) 
 - ♻️ Use the shared stop script of the base image (#42) 
 - ♻️ Use the same NGINX setup as the other apps (#41) 
