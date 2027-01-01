@@ -147,6 +147,8 @@ the v8 client, so that is no longer possible.
 - The Folding@home v8 client ships no local web interface, so the app has no
   Web UI. Monitoring and controlling it from a browser requires linking an
   account, see `account_token` above.
+- Stopping, restarting or updating the app can take a while when it's folding.
+  It gets up to 90 seconds to save its work first.
 
 ## Changelog & Releases
 

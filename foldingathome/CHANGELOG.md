@@ -1,4 +1,13 @@
 # Changelog since v1.0.0
+- 🐛 Give Folding@home time to save its work when it stops (#116)
+
+The app had no `timeout`, so the Supervisor killed it 10 seconds after asking it
+to stop. That can be too short: the client waits for its folding cores to write
+a checkpoint, and only gives up on a core after 60 seconds. Upstream allows 60
+seconds in its systemd service for the same reason.
+
+90 seconds also leaves room for what the client does before and after that. It's
+a maximum: the app still stops as soon as the client is done. 
 - ♻️ Use the shared stop script of the base image (#115) 
 - ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.7.0 (#113) 
 - ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.7.0 (#114)

@@ -1,11 +1,12 @@
 name: Folding@home
-version: d8de0a1
+version: f777b03
 slug: foldingathome
 description: Fighting disease with a world wide distributed super computer
 url: https://github.com/hassio-addons/app-foldingathome
 arch:
 - amd64
 init: false
+timeout: 90
 hassio_api: true
 ports:
   7396/tcp: null
