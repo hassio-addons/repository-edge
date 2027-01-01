@@ -1,1 +1,1 @@
-- ♻️ Use the same NGINX setup as the other apps (#36)
+- ♻️ Use the shared stop script of the base image (#37)
