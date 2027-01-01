@@ -1,4 +1,8 @@
 # Changelog since v0.5.0
+- ♻️ Use the same NGINX setup as the other apps (#59) 
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.0 (#57)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ✨ Use a renewed SSL certificate without a restart (#58)
 
 * ✨ Use a renewed SSL certificate without a restart
