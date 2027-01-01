@@ -1,4 +1,5 @@
 # Changelog since v0.1.0
+- ♻️ Use the same NGINX setup as the other apps (#29) 
 - ✨ Use a renewed SSL certificate without a restart (#27)
 
 * ✨ Use a renewed SSL certificate without a restart
