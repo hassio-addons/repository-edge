@@ -1,4 +1,5 @@
 # Changelog since v0.18.3
+- 🚑 Wait for the notebooks folder before starting Jupyter (#898) 
 - ♻️ Use the shared stop script of the base image (#897) 
 - ♻️ Use the same NGINX setup as the other apps (#896) 
 - ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.7.0 (#895)
