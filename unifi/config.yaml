@@ -1,5 +1,5 @@
 name: UniFi Network Application
-version: 96f6fd8
+version: 7caf257
 slug: unifi
 description: Manage your UniFi network using a web browser
 url: https://github.com/hassio-addons/app-unifi

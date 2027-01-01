@@ -1,4 +1,14 @@
 # Changelog since v5.3.2
+- 🐛 Let the UniFi database stop cleanly (#688)
+
+UniFi starts its own MongoDB database, but leaves it running when it stops. S6
+then asked the database to stop as the very last thing, and killed it 3 seconds
+later. With a lot of collections on a slow machine that is not enough: the
+database was killed while it was still writing, and had to recover on the next
+start.
+
+The app now stops the database itself once UniFi has ended, and waits for it up
+to 90 seconds. That leaves UniFi some of the 120 seconds the Supervisor gives us. 
 - 🐛 Give UniFi more time to stop (#687)
 
 The app had no `timeout`, so the Supervisor killed it 10 seconds after asking it
