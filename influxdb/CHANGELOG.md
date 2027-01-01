@@ -1,4 +1,9 @@
 # Changelog since v6.0.1
+- ✨ Use a renewed SSL certificate without a restart (#435)
+
+* ✨ Use a renewed SSL certificate without a restart
+
+* 🐛 Try a renewed certificate again if it fails at first 
 - ✨ Check logins over the socket of the Supervisor (#434) 
 - 🔧 Update the NGINX configuration (#433) 
 - 📚 Update our standard files (#432)
