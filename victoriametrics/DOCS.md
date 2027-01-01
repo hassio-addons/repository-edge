@@ -654,6 +654,21 @@ dashboards will keep up with the house.
 Graphs over the last hour or more do not notice this either way. It only shows
 in panels displaying the current value.
 
+### Option: `flush_interval`
+
+How often new metrics are forced from memory to disk, for example `30s` or
+`5m`. Use a number with an `s`, `m` or `h` suffix. Leave it empty to use the
+VictoriaMetrics default of `5s`; anything below one second counts as `1s`.
+
+VictoriaMetrics collects incoming metrics in memory first and writes them to
+disk in batches. A longer interval means fewer and larger disk writes, which
+helps the life of flash storage such as an SD card.
+
+**Warning**: _After a crash, a power cut or a forced kill, metrics that were not
+on disk yet are lost. That can be up to about twice this interval. Stopping or
+restarting the app normally still saves everything, and metrics that are still
+in memory can be queried like any other._
+
 ### Option: `memory_allowed_percent`
 
 The percentage of system memory the caches may occupy, between `10` and `90`.

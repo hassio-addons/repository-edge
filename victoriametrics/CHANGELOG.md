@@ -1,4 +1,14 @@
 # Changelog since v0.5.0
+- Add option to set the flush interval (#48)
+
+VictoriaMetrics forces its in-memory data to disk every 5 seconds by
+default, which adds up to a lot of small writes on flash storage. The new
+optional flush_interval option passes -inmemoryDataFlushInterval, so it can
+be raised, at the price of losing more of the newest metrics after a crash
+or power cut. Leaving it empty keeps the default.
+
+Co-authored-by: Claude Code <noreply@anthropic.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - ♻️ Use the shared stop script of the base image (#60) 
 - ♻️ Use the same NGINX setup as the other apps (#59) 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.0 (#57)

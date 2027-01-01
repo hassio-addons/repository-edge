@@ -60,6 +60,14 @@ configuration:
       finished scrape cannot show up as a dip. Lower it to `1s` when data is
       pushed here rather than scraped, and you want the newest values to show
       up right away.
+  flush_interval:
+    name: Flush interval
+    description: >-
+      How often new metrics are forced from memory to disk, for example `30s`
+      or `5m`. A longer interval means fewer disk writes, which is kind to an
+      SD card or other flash storage, but more of the newest metrics are lost
+      after a crash or power cut. Leave empty to use the VictoriaMetrics
+      default of `5s`.
   memory_allowed_percent:
     name: Memory limit
     description: >-
