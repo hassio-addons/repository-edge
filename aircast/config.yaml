@@ -1,5 +1,5 @@
 name: AirCast
-version: af8bdda
+version: 6fb4fc1
 slug: aircast
 description: AirPlay capabilities for your Chromecast devices.
 url: https://github.com/hassio-addons/app-aircast
