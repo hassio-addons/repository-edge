@@ -1,5 +1,5 @@
 name: Calibre-Web
-version: bf53ed9
+version: e70cd35
 slug: calibre-web
 description: Browse, read and download the ebooks in your Calibre library
 url: https://github.com/hassio-addons/app-calibre-web

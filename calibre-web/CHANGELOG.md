@@ -1,4 +1,14 @@
 # Changelog since v0.1.0
+- ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.7.0 (#28)
+
+* ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.7.0
+
+* ⬆️ Update libmagickwand-7.q16-10 to 8:7.1.1.43+dfsg1-1+deb13u16
+
+---------
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - ♻️ Use the same NGINX setup as the other apps (#29) 
 - ✨ Use a renewed SSL certificate without a restart (#27)
 
