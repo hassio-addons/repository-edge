@@ -745,10 +745,10 @@ SOFTWARE.
 [addon-doc-foldingathome]: https://github.com/hassio-addons/app-foldingathome/blob/c9f5be8/README.md
 [foldingathome-issue]: https://github.com/hassio-addons/app-foldingathome/issues
 [foldingathome-version-shield]: https://img.shields.io/badge/version-c9f5be8-blue.svg
-[addon-freshrss]: https://github.com/hassio-addons/app-freshrss/tree/72e8888
-[addon-doc-freshrss]: https://github.com/hassio-addons/app-freshrss/blob/72e8888/README.md
+[addon-freshrss]: https://github.com/hassio-addons/app-freshrss/tree/8976a77
+[addon-doc-freshrss]: https://github.com/hassio-addons/app-freshrss/blob/8976a77/README.md
 [freshrss-issue]: https://github.com/hassio-addons/app-freshrss/issues
-[freshrss-version-shield]: https://img.shields.io/badge/version-72e8888-blue.svg
+[freshrss-version-shield]: https://img.shields.io/badge/version-8976a77-blue.svg
 [addon-glances]: https://github.com/hassio-addons/app-glances/tree/a740ce1
 [addon-doc-glances]: https://github.com/hassio-addons/app-glances/blob/a740ce1/README.md
 [glances-issue]: https://github.com/hassio-addons/app-glances/issues
