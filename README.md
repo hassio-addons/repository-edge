@@ -825,10 +825,10 @@ SOFTWARE.
 [addon-doc-sabnzbd]: https://github.com/hassio-addons/app-sabnzbd/blob/01654a7/README.md
 [sabnzbd-issue]: https://github.com/hassio-addons/app-sabnzbd/issues
 [sabnzbd-version-shield]: https://img.shields.io/badge/version-01654a7-blue.svg
-[addon-sqlite-web]: https://github.com/hassio-addons/app-sqlite-web/tree/2fdee28
-[addon-doc-sqlite-web]: https://github.com/hassio-addons/app-sqlite-web/blob/2fdee28/README.md
+[addon-sqlite-web]: https://github.com/hassio-addons/app-sqlite-web/tree/5b370c0
+[addon-doc-sqlite-web]: https://github.com/hassio-addons/app-sqlite-web/blob/5b370c0/README.md
 [sqlite-web-issue]: https://github.com/hassio-addons/app-sqlite-web/issues
-[sqlite-web-version-shield]: https://img.shields.io/badge/version-2fdee28-blue.svg
+[sqlite-web-version-shield]: https://img.shields.io/badge/version-5b370c0-blue.svg
 [addon-overseerr]: https://github.com/hassio-addons/app-seerr/tree/9243e06
 [addon-doc-overseerr]: https://github.com/hassio-addons/app-seerr/blob/9243e06/README.md
 [overseerr-issue]: https://github.com/hassio-addons/app-seerr/issues
