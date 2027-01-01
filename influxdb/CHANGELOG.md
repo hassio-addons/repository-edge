@@ -1,4 +1,5 @@
 # Changelog since v6.0.1
+- ✅ Test that the app works (#440) 
 - 🐛 Make remote backup and restore work, when enabled (#439)
 
 The app publishes port 8088 for `influxd backup` and `influxd restore`, but
