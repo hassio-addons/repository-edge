@@ -1,4 +1,11 @@
 # Changelog since v14.0.1
+- 👷 Check and format everything with prek (#261)
+
+* 👷 Check and format everything with prek
+
+* 🎨 Format shell scripts with shfmt
+
+* 👷 Also check shell scripts without a shebang 
 - ♻️ Use the shared stop script of the base image (#260) 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.0 (#259)
 
