@@ -1,4 +1,12 @@
 # Changelog since v5.3.2
+- 🐛 Give UniFi more time to stop (#687)
+
+The app had no `timeout`, so the Supervisor killed it 10 seconds after asking it
+to stop. On one core and with an almost empty database, stopping already took up
+to 9.5 seconds. Slower or busy machines need more than that, for example during
+the cold backup of Home Assistant.
+
+It's a maximum: the app still stops as soon as it's done. 
 - ♻️ Use the shared stop script of the base image (#686) 
 - 📚 Update our standard files (#685)
 
