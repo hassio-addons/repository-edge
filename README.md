@@ -741,10 +741,10 @@ SOFTWARE.
 [addon-doc-file-explorer]: https://github.com/hassio-addons/app-file-explorer/blob/2155526/README.md
 [file-explorer-issue]: https://github.com/hassio-addons/app-file-explorer/issues
 [file-explorer-version-shield]: https://img.shields.io/badge/version-2155526-blue.svg
-[addon-foldingathome]: https://github.com/hassio-addons/app-foldingathome/tree/24580a3
-[addon-doc-foldingathome]: https://github.com/hassio-addons/app-foldingathome/blob/24580a3/README.md
+[addon-foldingathome]: https://github.com/hassio-addons/app-foldingathome/tree/d8de0a1
+[addon-doc-foldingathome]: https://github.com/hassio-addons/app-foldingathome/blob/d8de0a1/README.md
 [foldingathome-issue]: https://github.com/hassio-addons/app-foldingathome/issues
-[foldingathome-version-shield]: https://img.shields.io/badge/version-24580a3-blue.svg
+[foldingathome-version-shield]: https://img.shields.io/badge/version-d8de0a1-blue.svg
 [addon-freshrss]: https://github.com/hassio-addons/app-freshrss/tree/9083508
 [addon-doc-freshrss]: https://github.com/hassio-addons/app-freshrss/blob/9083508/README.md
 [freshrss-issue]: https://github.com/hassio-addons/app-freshrss/issues
