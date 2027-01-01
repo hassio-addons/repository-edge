@@ -1,4 +1,5 @@
 # Changelog since v0.23.2
+- 🔒 Override vulnerable dependencies with patched versions (#284) 
 - 🔒 Install from a lock file and verify npm signatures (#283) 
 - ♻️ Use the shared stop script of the base image (#282) 
 - ♻️ Use the same NGINX setup as the other apps (#281) 
