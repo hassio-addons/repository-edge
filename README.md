@@ -685,10 +685,10 @@ SOFTWARE.
 [addon-doc-actual-budget]: https://github.com/hassio-addons/app-actual-budget/blob/7eb827d/README.md
 [actual-budget-issue]: https://github.com/hassio-addons/app-actual-budget/issues
 [actual-budget-version-shield]: https://img.shields.io/badge/version-7eb827d-blue.svg
-[addon-adguard]: https://github.com/hassio-addons/app-adguard-home/tree/f58b00e
-[addon-doc-adguard]: https://github.com/hassio-addons/app-adguard-home/blob/f58b00e/README.md
+[addon-adguard]: https://github.com/hassio-addons/app-adguard-home/tree/9f5f3c7
+[addon-doc-adguard]: https://github.com/hassio-addons/app-adguard-home/blob/9f5f3c7/README.md
 [adguard-issue]: https://github.com/hassio-addons/app-adguard-home/issues
-[adguard-version-shield]: https://img.shields.io/badge/version-f58b00e-blue.svg
+[adguard-version-shield]: https://img.shields.io/badge/version-9f5f3c7-blue.svg
 [addon-ssh]: https://github.com/hassio-addons/app-ssh/tree/8fd28b2
 [addon-doc-ssh]: https://github.com/hassio-addons/app-ssh/blob/8fd28b2/README.md
 [ssh-issue]: https://github.com/hassio-addons/app-ssh/issues

@@ -1,5 +1,5 @@
 name: AdGuard Home
-version: f58b00e
+version: 9f5f3c7
 slug: adguard
 description: Network-wide ads & trackers blocking DNS server
 url: https://github.com/hassio-addons/app-adguard-home
