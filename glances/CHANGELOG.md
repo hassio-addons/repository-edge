@@ -1,4 +1,9 @@
 # Changelog since v0.23.2
+- ✨ Use a renewed SSL certificate without a restart (#739)
+
+* ✨ Use a renewed SSL certificate without a restart
+
+* 🐛 Try a renewed certificate again if it fails at first 
 - ⬆️ Update fastapi to v0.170.9 (#738)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
