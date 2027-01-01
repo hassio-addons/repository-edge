@@ -1,4 +1,5 @@
 # Changelog since v7.10.0
+- 🔒 Install from a lock file and verify npm signatures (#990) 
 - ♻️ Use the shared stop script of the base image (#989) 
 - ♻️ Use the same NGINX setup as the other apps (#988) 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.0 (#987)
