@@ -1,4 +1,5 @@
 # Changelog since v22.2.2
+- 🔧 Keep overrides on their current major version (#2361) 
 - ⬆️ Update uuid to v14 (#2359)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
