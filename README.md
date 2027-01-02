@@ -785,10 +785,10 @@ SOFTWARE.
 [addon-doc-mqtt-explorer]: https://github.com/hassio-addons/app-mqtt-explorer/blob/04ca8aa/README.md
 [mqtt-explorer-issue]: https://github.com/hassio-addons/app-mqtt-explorer/issues
 [mqtt-explorer-version-shield]: https://img.shields.io/badge/version-04ca8aa-blue.svg
-[addon-mqtt-io]: https://github.com/hassio-addons/app-mqtt-io/tree/d03b991
-[addon-doc-mqtt-io]: https://github.com/hassio-addons/app-mqtt-io/blob/d03b991/README.md
+[addon-mqtt-io]: https://github.com/hassio-addons/app-mqtt-io/tree/4eea37d
+[addon-doc-mqtt-io]: https://github.com/hassio-addons/app-mqtt-io/blob/4eea37d/README.md
 [mqtt-io-issue]: https://github.com/hassio-addons/app-mqtt-io/issues
-[mqtt-io-version-shield]: https://img.shields.io/badge/version-d03b991-blue.svg
+[mqtt-io-version-shield]: https://img.shields.io/badge/version-4eea37d-blue.svg
 [addon-mealie]: https://github.com/hassio-addons/app-mealie/tree/9f09afb
 [addon-doc-mealie]: https://github.com/hassio-addons/app-mealie/blob/9f09afb/README.md
 [mealie-issue]: https://github.com/hassio-addons/app-mealie/issues
