@@ -1,4 +1,5 @@
 # Changelog since v0.14.0
+- 👷 Check and format everything with prek (#434) 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.0 (#432) 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.0 (#433)
 
