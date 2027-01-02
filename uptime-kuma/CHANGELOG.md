@@ -1,4 +1,22 @@
 # Changelog since v0.19.8
+- Add custom CA certificate configuration for HTTPS checks (#436)
+
+* Add custom CA certificate configuration for HTTPS checks
+
+* Update documentation and script for custom CA certificate handling
+
+* Document custom CA certificate setup in config.yaml
+
+* Add instructions for using the YAML editor to configure custom CA certificates in config.yaml
+
+* Extend custom CA certificate support in the configuration and startup script.
+
+* Use a single option for the CA file, and check it before starting
+
+---------
+
+Co-authored-by: Vedat Senturk <vedat@botuk.de>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - 👷 Check and format everything with prek (#450) 
 - ♻️ Use the shared stop script of the base image (#449) 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.0 (#448)
