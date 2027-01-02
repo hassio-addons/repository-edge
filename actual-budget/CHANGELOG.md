@@ -1,4 +1,7 @@
 # Changelog since v0.2.0
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.1 (#47)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - 👷 Check and format everything with prek (#46) 
 - ⬆️ Update @actual-app/sync-server to v27 (#45)
 
