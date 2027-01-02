@@ -1,4 +1,5 @@
 # Changelog since v8.2.0
+- 👷 Check and format everything with prek (#379) 
 - ✅ Test that the app works (#378) 
 - 📚 Explain the ports of the SOCKS and HTTP proxy (#377)
 
