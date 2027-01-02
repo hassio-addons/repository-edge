@@ -1,1 +1,1 @@
-- ♻️ Use the shared stop script of the base image (#37)
+- 👷 Check and format everything with prek (#38)
