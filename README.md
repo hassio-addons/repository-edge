@@ -849,10 +849,10 @@ SOFTWARE.
 [addon-doc-spotweb]: https://github.com/hassio-addons/app-spotweb/blob/30294f5/README.md
 [spotweb-issue]: https://github.com/hassio-addons/app-spotweb/issues
 [spotweb-version-shield]: https://img.shields.io/badge/version-30294f5-blue.svg
-[addon-stirling-pdf]: https://github.com/hassio-addons/app-stirling-pdf/tree/e1d8989
-[addon-doc-stirling-pdf]: https://github.com/hassio-addons/app-stirling-pdf/blob/e1d8989/README.md
+[addon-stirling-pdf]: https://github.com/hassio-addons/app-stirling-pdf/tree/c23f628
+[addon-doc-stirling-pdf]: https://github.com/hassio-addons/app-stirling-pdf/blob/c23f628/README.md
 [stirling-pdf-issue]: https://github.com/hassio-addons/app-stirling-pdf/issues
-[stirling-pdf-version-shield]: https://img.shields.io/badge/version-e1d8989-blue.svg
+[stirling-pdf-version-shield]: https://img.shields.io/badge/version-c23f628-blue.svg
 [addon-vscode]: https://github.com/hassio-addons/app-vscode/tree/ffba1b6
 [addon-doc-vscode]: https://github.com/hassio-addons/app-vscode/blob/ffba1b6/README.md
 [vscode-issue]: https://github.com/hassio-addons/app-vscode/issues
