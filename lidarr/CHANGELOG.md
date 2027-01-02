@@ -1,4 +1,5 @@
 # Changelog since v0.16.1
+- 📚 Say app instead of add-on (#107) 
 - 🎨 Use four spaces in the Dockerfile (#106) 
 - 👷 Check and format everything with prek (#105) 
 - ♻️ Use the shared stop script of the base image (#104) 
