@@ -1,4 +1,5 @@
 # Changelog since v5.2.3
+- 👷 Check and format everything with prek (#226) 
 - ♻️ Use the shared stop script of the base image (#225) 
 - ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.7.0 (#224)
 
