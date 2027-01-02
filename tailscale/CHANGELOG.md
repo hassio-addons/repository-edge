@@ -1,4 +1,5 @@
 # Changelog since v0.32.3
+- 👷 Check and format everything with prek (#859) 
 - 🐛 Stop quickly when Tailscale is not logged in (#858)
 
 The post-tailscaled service waits for the login. It was a oneshot, and S6 can't stop the app while it waits for one. So without a login, the app only stopped when the Supervisor killed it after 120 seconds, without cleaning up its network rules.
