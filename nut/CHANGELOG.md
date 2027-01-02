@@ -1,4 +1,5 @@
 # Changelog since v0.18.2
+- ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.7.1 (#552) 
 - Add APC Modbus USB support via networkupstools/libmodbus (rtu_usb) (#544)
 
 Co-authored-by: Franck Nijhof <git@frenck.dev> 

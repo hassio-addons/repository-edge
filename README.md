@@ -797,10 +797,10 @@ SOFTWARE.
 [addon-doc-nzbget]: https://github.com/hassio-addons/app-nzbget/blob/a1b65f0/README.md
 [nzbget-issue]: https://github.com/hassio-addons/app-nzbget/issues
 [nzbget-version-shield]: https://img.shields.io/badge/version-a1b65f0-blue.svg
-[addon-nut]: https://github.com/hassio-addons/app-nut/tree/e76dc92
-[addon-doc-nut]: https://github.com/hassio-addons/app-nut/blob/e76dc92/README.md
+[addon-nut]: https://github.com/hassio-addons/app-nut/tree/d20153f
+[addon-doc-nut]: https://github.com/hassio-addons/app-nut/blob/d20153f/README.md
 [nut-issue]: https://github.com/hassio-addons/app-nut/issues
-[nut-version-shield]: https://img.shields.io/badge/version-e76dc92-blue.svg
+[nut-version-shield]: https://img.shields.io/badge/version-d20153f-blue.svg
 [addon-nginxproxymanager]: https://github.com/hassio-addons/app-nginx-proxy-manager/tree/3c49e8b
 [addon-doc-nginxproxymanager]: https://github.com/hassio-addons/app-nginx-proxy-manager/blob/3c49e8b/README.md
 [nginxproxymanager-issue]: https://github.com/hassio-addons/app-nginx-proxy-manager/issues

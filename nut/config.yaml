@@ -1,5 +1,5 @@
 name: Network UPS Tools
-version: e76dc92
+version: d20153f
 slug: nut
 description: Manage battery backup (UPS) devices
 url: https://github.com/hassio-addons/app-nut
