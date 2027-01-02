@@ -1,4 +1,5 @@
 # Changelog since v6.1.1
+- 📚 Say app instead of add-on (#456) 
 - 🎨 Use four spaces in the Dockerfile (#455) 
 - 👷 Check and format everything with prek (#454) 
 - ✅ Test that the app works (#453) 
