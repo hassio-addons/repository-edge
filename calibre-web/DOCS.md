@@ -98,8 +98,8 @@ See [Direct access](#direct-access).
 
 Calibre-Web publishes an OPDS catalogue at `/opds`, which is how reading apps
 like Moon+ Reader, KyBook, Marvin or Foliate browse and download from a library.
-Point the app at this add-on's address with the OPDS path on the end, and log in
-with the same account you use in the browser. This also needs
+Point the reading app at this app's address with the OPDS path on the end, and
+log in with the same account you use in the browser. This also needs
 [direct access](#direct-access).
 
 ## Configuration
