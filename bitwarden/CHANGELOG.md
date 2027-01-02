@@ -1,4 +1,17 @@
 # Changelog since v0.28.3
+- ✨ Add a health check (#487)
+
+* feat: add Supervisor watchdog healthcheck URL
+
+Add a watchdog URL pointing to Vaultwarden's /alive endpoint so
+Supervisor verifies the app and database are responsive, not just
+that the container is running.
+
+* Merge main, and use the health check of Vaultwarden
+
+---------
+
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - feat: exclude icon_cache and tmp from HA backups (#488)
 
 Exclude Vaultwarden's regenerable icon cache and temporary upload
