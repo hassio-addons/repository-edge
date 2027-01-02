@@ -1,4 +1,5 @@
 # Changelog since v0.18.3
+- 👷 Check and format everything with prek (#899) 
 - 🚑 Wait for the notebooks folder before starting Jupyter (#898) 
 - ♻️ Use the shared stop script of the base image (#897) 
 - ♻️ Use the same NGINX setup as the other apps (#896) 
