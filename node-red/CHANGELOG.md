@@ -1,4 +1,7 @@
 # Changelog since v22.2.2
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.1 (#2362)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - 🔧 Keep overrides on their current major version (#2361) 
 - ⬆️ Update uuid to v14 (#2359)
 
