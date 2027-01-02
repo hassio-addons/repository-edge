@@ -1,4 +1,5 @@
 # Changelog since v0.6.0
+- 👷 Check and format everything with prek (#79) 
 - 🔒 Install from a lock file and verify npm signatures (#78) 
 - ♻️ Use the shared stop script of the base image (#77) 
 - ♻️ Use the same NGINX setup as the other apps (#76) 
