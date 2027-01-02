@@ -817,10 +817,10 @@ SOFTWARE.
 [addon-doc-prowlarr]: https://github.com/hassio-addons/app-prowlarr/blob/7a5b8ad/README.md
 [prowlarr-issue]: https://github.com/hassio-addons/app-prowlarr/issues
 [prowlarr-version-shield]: https://img.shields.io/badge/version-7a5b8ad-blue.svg
-[addon-radarr]: https://github.com/hassio-addons/app-radarr/tree/106c378
-[addon-doc-radarr]: https://github.com/hassio-addons/app-radarr/blob/106c378/README.md
+[addon-radarr]: https://github.com/hassio-addons/app-radarr/tree/afc906f
+[addon-doc-radarr]: https://github.com/hassio-addons/app-radarr/blob/afc906f/README.md
 [radarr-issue]: https://github.com/hassio-addons/app-radarr/issues
-[radarr-version-shield]: https://img.shields.io/badge/version-106c378-blue.svg
+[radarr-version-shield]: https://img.shields.io/badge/version-afc906f-blue.svg
 [addon-sabnzbd]: https://github.com/hassio-addons/app-sabnzbd/tree/69daab7
 [addon-doc-sabnzbd]: https://github.com/hassio-addons/app-sabnzbd/blob/69daab7/README.md
 [sabnzbd-issue]: https://github.com/hassio-addons/app-sabnzbd/issues
