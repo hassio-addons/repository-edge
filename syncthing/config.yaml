@@ -1,5 +1,5 @@
 name: Syncthing
-version: ab850c3
+version: 89f33d0
 slug: syncthing
 description: Continuous file synchronization between all your devices
 url: https://github.com/hassio-addons/app-syncthing
