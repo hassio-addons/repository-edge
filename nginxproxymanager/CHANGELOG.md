@@ -1,4 +1,7 @@
 # Changelog since v4.2.0
+- ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.7.1 (#806)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - 📚 Say app instead of add-on (#805) 
 - 👷 Check and format everything with prek (#804) 
 - 🐛 Limit login attempts per client again (#803) 
