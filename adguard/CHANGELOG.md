@@ -1,4 +1,7 @@
 # Changelog since v6.3.2
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.1 (#776)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - 🐛 Make the block host options work again (#775) 
 - ✅ Test what AdGuard Home does with its options (#774) 
 - 👷 Check and format everything with prek (#773) 
