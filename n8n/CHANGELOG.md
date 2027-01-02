@@ -1,4 +1,7 @@
 # Changelog since v0.6.0
+- ✅ Test what the app does with its options (#83) 
+- 🐛 Put a changed or deleted credential back (#82) 
+- 🐛 Start without any ready-made credentials (#81) 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.1 (#80)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
