@@ -5,4 +5,4 @@ configuration:
     description: >-
       Controls the level of log details the app provides.
 network:
-  8181/tcp: Web interface
+  8181/tcp: Web interface (not required for Ingress)

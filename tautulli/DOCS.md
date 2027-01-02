@@ -54,22 +54,27 @@ more severe level, e.g., `debug` also shows `info` messages. By default,
 the `log_level` is set to `info`, which is the recommended setting unless
 you are troubleshooting.
 
-## Embedding into Home Assistant
+## Using Tautulli in Home Assistant
 
-It is possible to embed Tautulli directly into Home Assistant, allowing you to
-access your Tautulli through the Home Assistant frontend.
+Tautulli opens right inside Home Assistant with the "OPEN WEB UI" button. Turn on
+"Show in sidebar" to have it in the sidebar as well. Only administrators of your
+Home Assistant can open it this way.
 
-Home Assistant provides the `panel_iframe` integration, for these purposes.
+Port 8181 works the same as before, and is still useful for the Tautulli
+integration of Home Assistant, the Tautulli Remote app, and other things that
+use the API. You can change or turn off the port in the network settings of the
+app if you don't need it.
 
-Example configuration:
+Good to know:
 
-```yaml
-panel_iframe:
-  tautulli:
-    title: Tautulli
-    icon: mdi:filmstrip
-    url: http://address.to.your.home.assistant:8181
-```
+- You sign in to Tautulli inside Home Assistant as well. If you didn't set a
+  password yourself, Tautulli made one for you: you can find it in the log of the
+  app. Keep "Use Basic Authentication" turned off in Tautulli, as that doesn't
+  work inside Home Assistant.
+- Restart the app after you change the "HTTP Root" or "Enable HTTPS" settings of
+  Tautulli. It doesn't open inside Home Assistant until you do.
+- Use port 8181 to register a device for the Tautulli Remote app. The address
+  that Tautulli shows inside Home Assistant doesn't work for that.
 
 ## Changelog & Releases
 
