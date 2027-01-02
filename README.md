@@ -777,10 +777,10 @@ SOFTWARE.
 [addon-doc-jupyterlab]: https://github.com/hassio-addons/app-jupyterlab/blob/09f139a/README.md
 [jupyterlab-issue]: https://github.com/hassio-addons/app-jupyterlab/issues
 [jupyterlab-version-shield]: https://img.shields.io/badge/version-09f139a-blue.svg
-[addon-lidarr]: https://github.com/hassio-addons/app-lidarr/tree/3887e96
-[addon-doc-lidarr]: https://github.com/hassio-addons/app-lidarr/blob/3887e96/README.md
+[addon-lidarr]: https://github.com/hassio-addons/app-lidarr/tree/1dd7ad5
+[addon-doc-lidarr]: https://github.com/hassio-addons/app-lidarr/blob/1dd7ad5/README.md
 [lidarr-issue]: https://github.com/hassio-addons/app-lidarr/issues
-[lidarr-version-shield]: https://img.shields.io/badge/version-3887e96-blue.svg
+[lidarr-version-shield]: https://img.shields.io/badge/version-1dd7ad5-blue.svg
 [addon-mqtt-explorer]: https://github.com/hassio-addons/app-mqtt-explorer/tree/04ca8aa
 [addon-doc-mqtt-explorer]: https://github.com/hassio-addons/app-mqtt-explorer/blob/04ca8aa/README.md
 [mqtt-explorer-issue]: https://github.com/hassio-addons/app-mqtt-explorer/issues
