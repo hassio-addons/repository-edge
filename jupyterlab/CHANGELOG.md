@@ -1,4 +1,7 @@
 # Changelog since v0.18.3
+- ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.7.1 (#900)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - 👷 Check and format everything with prek (#899) 
 - 🚑 Wait for the notebooks folder before starting Jupyter (#898) 
 - ♻️ Use the shared stop script of the base image (#897) 
