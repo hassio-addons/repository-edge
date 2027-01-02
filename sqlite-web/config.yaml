@@ -1,5 +1,5 @@
 name: SQLite Web
-version: 9f23734
+version: dad620c
 slug: sqlite-web
 description: Explore your SQLite database
 url: https://github.com/hassio-addons/app-sqlite-web/tree/main/README.md
