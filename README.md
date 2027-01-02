@@ -917,10 +917,10 @@ SOFTWARE.
 [addon-doc-zerotier]: https://github.com/hassio-addons/app-zerotier/blob/08480b8/README.md
 [zerotier-issue]: https://github.com/hassio-addons/app-zerotier/issues
 [zerotier-version-shield]: https://img.shields.io/badge/version-08480b8-blue.svg
-[addon-chrony]: https://github.com/hassio-addons/app-chrony/tree/f377444
-[addon-doc-chrony]: https://github.com/hassio-addons/app-chrony/blob/f377444/README.md
+[addon-chrony]: https://github.com/hassio-addons/app-chrony/tree/9d3e745
+[addon-doc-chrony]: https://github.com/hassio-addons/app-chrony/blob/9d3e745/README.md
 [chrony-issue]: https://github.com/hassio-addons/app-chrony/issues
-[chrony-version-shield]: https://img.shields.io/badge/version-f377444-blue.svg
+[chrony-version-shield]: https://img.shields.io/badge/version-9d3e745-blue.svg
 [addon-motioneye]: https://github.com/hassio-addons/app-motioneye/tree/3314a8e
 [addon-doc-motioneye]: https://github.com/hassio-addons/app-motioneye/blob/3314a8e/README.md
 [motioneye-issue]: https://github.com/hassio-addons/app-motioneye/issues

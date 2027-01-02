@@ -1,4 +1,7 @@
 # Changelog since v6.1.0
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.1 (#247)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - 👷 Check and format everything with prek (#246) 
 - Allow pools and servers (#215)
 
