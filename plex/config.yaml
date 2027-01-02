@@ -1,5 +1,5 @@
 name: Plex Media Server
-version: e3df77b
+version: bbbd0ca
 slug: plex
 description: Recorded media, live TV, online news, and podcasts ready to stream.
 url: https://github.com/hassio-addons/app-plex
