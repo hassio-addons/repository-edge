@@ -1,4 +1,5 @@
 # Changelog since v13.1.0
+- 👷 Check and format everything with prek (#557) 
 - ✅ Test that the app works (#556) 
 - ♻️ Use the shared stop script of the base image (#555) 
 - ♻️ Use the same NGINX setup as the other apps (#554) 
