@@ -853,10 +853,10 @@ SOFTWARE.
 [addon-doc-stirling-pdf]: https://github.com/hassio-addons/app-stirling-pdf/blob/c23f628/README.md
 [stirling-pdf-issue]: https://github.com/hassio-addons/app-stirling-pdf/issues
 [stirling-pdf-version-shield]: https://img.shields.io/badge/version-c23f628-blue.svg
-[addon-vscode]: https://github.com/hassio-addons/app-vscode/tree/ffba1b6
-[addon-doc-vscode]: https://github.com/hassio-addons/app-vscode/blob/ffba1b6/README.md
+[addon-vscode]: https://github.com/hassio-addons/app-vscode/tree/2cf370f
+[addon-doc-vscode]: https://github.com/hassio-addons/app-vscode/blob/2cf370f/README.md
 [vscode-issue]: https://github.com/hassio-addons/app-vscode/issues
-[vscode-version-shield]: https://img.shields.io/badge/version-ffba1b6-blue.svg
+[vscode-version-shield]: https://img.shields.io/badge/version-2cf370f-blue.svg
 [addon-syncthing]: https://github.com/hassio-addons/app-syncthing/tree/98354d6
 [addon-doc-syncthing]: https://github.com/hassio-addons/app-syncthing/blob/98354d6/README.md
 [syncthing-issue]: https://github.com/hassio-addons/app-syncthing/issues
