@@ -1,4 +1,5 @@
 # Changelog since v4.2.0
+- 📚 Say app instead of add-on (#805) 
 - 👷 Check and format everything with prek (#804) 
 - 🐛 Limit login attempts per client again (#803) 
 - ♻️ Use the shared stop script of the base image (#802) 
