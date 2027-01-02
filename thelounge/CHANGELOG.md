@@ -1,4 +1,7 @@
 # Changelog since v0.23.2
+- ⬆️ Update ua-parser-js to v2 (#288)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - 👷 Check and format everything with prek (#290) 
 - ✅ Test that the app works (#289) 
 - ⬆️ Update linkify-it to v5.0.5 (#285)
