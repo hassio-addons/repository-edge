@@ -1,5 +1,5 @@
 name: Seerr
-version: be5230d
+version: 88bbfba
 slug: overseerr
 description: Media request and discovery manager for Jellyfin, Plex, and Emby
 url: https://github.com/hassio-addons/app-seerr/tree/main/README.md
