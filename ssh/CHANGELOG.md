@@ -1,4 +1,9 @@
 # Changelog since v24.2.1
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.1 (#1228)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- 🐛 Run commands over SSH when sessions are shared (#1226) 
+- 🐛 Keep running after a connection with the debug log level (#1225) 
 - 📚 Say app instead of add-on (#1224) 
 - 👷 Check and format everything with prek (#1223) 
 - Add support for auth via TrustedUserCAKeys (#1200)

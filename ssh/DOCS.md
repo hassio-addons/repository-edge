@@ -118,9 +118,8 @@ more severe level, e.g., `debug` also shows `info` messages. By default,
 the `log_level` is set to `info`, which is the recommended setting unless
 you are troubleshooting.
 
-Using `trace` or `debug` log levels puts the SSH and Terminal daemons into
-debug mode. While SSH is running in debug mode, it will be only able to
-accept one single connection at the time.
+Using `trace` or `debug` log levels also makes the SSH and Terminal daemons
+show more details.
 
 ### Option group `ssh`
 
@@ -221,11 +220,11 @@ However, ZSH might not be your preferred choice. By setting this option to
 
 #### Option: `share_sessions`
 
-By default, the terminal session between the web client and SSH is shared.
-This allows you to pick up where you left your terminal from either of those.
+Set this option to `true` to share the terminal session between the web client
+and SSH. This allows you to pick up where you left your terminal from either of
+those.
 
-This option allows you to disable this behavior by setting it to `false`, which
-effectively sets SSH to behave as it used to be.
+It is off by default, so a login with SSH starts a session of its own.
 
 #### Option: `legacy_paths`
 
