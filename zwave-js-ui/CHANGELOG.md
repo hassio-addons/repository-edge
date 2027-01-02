@@ -1,4 +1,7 @@
 # Changelog since v7.10.0
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.1 (#993)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - 👷 Check and format everything with prek (#992) 
 - 🐛 Stop quickly when no Z-Wave stick is set up (#991)
 

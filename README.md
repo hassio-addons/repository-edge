@@ -909,10 +909,10 @@ SOFTWARE.
 [addon-doc-wireguard]: https://github.com/hassio-addons/app-wireguard/blob/ccf5751/README.md
 [wireguard-issue]: https://github.com/hassio-addons/app-wireguard/issues
 [wireguard-version-shield]: https://img.shields.io/badge/version-ccf5751-blue.svg
-[addon-zwave-js-ui]: https://github.com/hassio-addons/app-zwave-js-ui/tree/60e1e07
-[addon-doc-zwave-js-ui]: https://github.com/hassio-addons/app-zwave-js-ui/blob/60e1e07/README.md
+[addon-zwave-js-ui]: https://github.com/hassio-addons/app-zwave-js-ui/tree/344ef86
+[addon-doc-zwave-js-ui]: https://github.com/hassio-addons/app-zwave-js-ui/blob/344ef86/README.md
 [zwave-js-ui-issue]: https://github.com/hassio-addons/app-zwave-js-ui/issues
-[zwave-js-ui-version-shield]: https://img.shields.io/badge/version-60e1e07-blue.svg
+[zwave-js-ui-version-shield]: https://img.shields.io/badge/version-344ef86-blue.svg
 [addon-zerotier]: https://github.com/hassio-addons/app-zerotier/tree/08480b8
 [addon-doc-zerotier]: https://github.com/hassio-addons/app-zerotier/blob/08480b8/README.md
 [zerotier-issue]: https://github.com/hassio-addons/app-zerotier/issues
