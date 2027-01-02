@@ -1,4 +1,6 @@
 # Changelog since v0.5.2
+- 🎨 Use four spaces in the Dockerfile (#128) 
+- 👷 Check and format everything with prek (#127) 
 - ♻️ Use the shared stop script of the base image (#126) 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.0 (#125)
 
