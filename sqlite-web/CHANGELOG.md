@@ -1,4 +1,7 @@
 # Changelog since v6.1.1
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.1 (#457)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - 📚 Say app instead of add-on (#456) 
 - 🎨 Use four spaces in the Dockerfile (#455) 
 - 👷 Check and format everything with prek (#454) 
