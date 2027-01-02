@@ -1,4 +1,5 @@
 # Changelog since v7.10.0
+- 👷 Check and format everything with prek (#992) 
 - 🐛 Stop quickly when no Z-Wave stick is set up (#991)
 
 The discovery service waits until the Z-Wave server answers, which doesn't happen without a stick. It was a oneshot, and S6 can't stop the app while it waits for one. So the app only stopped when the Supervisor killed it after 30 seconds.
