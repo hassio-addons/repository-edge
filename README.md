@@ -857,10 +857,10 @@ SOFTWARE.
 [addon-doc-vscode]: https://github.com/hassio-addons/app-vscode/blob/ffba1b6/README.md
 [vscode-issue]: https://github.com/hassio-addons/app-vscode/issues
 [vscode-version-shield]: https://img.shields.io/badge/version-ffba1b6-blue.svg
-[addon-syncthing]: https://github.com/hassio-addons/app-syncthing/tree/89f33d0
-[addon-doc-syncthing]: https://github.com/hassio-addons/app-syncthing/blob/89f33d0/README.md
+[addon-syncthing]: https://github.com/hassio-addons/app-syncthing/tree/98354d6
+[addon-doc-syncthing]: https://github.com/hassio-addons/app-syncthing/blob/98354d6/README.md
 [syncthing-issue]: https://github.com/hassio-addons/app-syncthing/issues
-[syncthing-version-shield]: https://img.shields.io/badge/version-89f33d0-blue.svg
+[syncthing-version-shield]: https://img.shields.io/badge/version-98354d6-blue.svg
 [addon-tailscale]: https://github.com/hassio-addons/app-tailscale/tree/bd99a82
 [addon-doc-tailscale]: https://github.com/hassio-addons/app-tailscale/blob/bd99a82/README.md
 [tailscale-issue]: https://github.com/hassio-addons/app-tailscale/issues
