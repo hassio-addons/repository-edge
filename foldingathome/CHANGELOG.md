@@ -1,4 +1,5 @@
 # Changelog since v1.0.0
+- 📚 Say app instead of add-on (#119) 
 - 👷 Check and format everything with prek (#118) 
 - 🐛 Stop Folding@home at once while the client is starting (#117)
 
