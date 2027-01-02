@@ -1,4 +1,9 @@
 # Changelog since v24.2.1
+- ✅ Test what the app does with its options (#1227)
+
+* ✅ Test what the app does with its options
+
+* Tell a shared session from a separate one 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.1 (#1228)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
