@@ -1,4 +1,5 @@
 # Changelog since v0.23.2
+- 👷 Check and format everything with prek (#290) 
 - ✅ Test that the app works (#289) 
 - ⬆️ Update linkify-it to v5.0.5 (#285)
 
