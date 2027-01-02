@@ -757,14 +757,26 @@ request. Leave `leave_front_door_open` alone._
 
 ## Backups
 
-This app is backed up cold, which means Home Assistant stops it for the moment
-it takes to copy the database. A time series database that is copied while it
-is writing can come back subtly broken, and finding out a year later is not
-the moment you want to discover that.
+This app keeps running while it is backed up, so you don't lose metrics during
+a backup. Copying the files of a database that is being written to can give you
+a broken copy. Therefore, the app asks VictoriaMetrics for a snapshot right
+before the backup: a consistent copy of the data at that moment. That copy goes
+into the backup, and is put back in place when you restore it.
 
-The trade is a short gap in your metrics whenever a backup runs, and backups
-that grow with your history. If you keep years of data, consider whether this
-app belongs in your daily backup or only in the occasional full one.
+The copy uses hard links, so it's ready in moments and takes almost no extra
+disk space.
+
+Things to know:
+
+- The backup has the data from the moment the backup started. Anything written
+  after that is not in it.
+- Backups grow with your history. If you keep years of data, consider whether
+  this app belongs in your daily backup or only in the occasional full one.
+- When the app stops, it leaves such a copy behind as well, so backups also work
+  while the app is stopped. If it didn't stop normally, for example, because of
+  a power failure, start the app before you make a backup. The same goes if the
+  app was already stopped when you updated from a version that didn't do this.
+- You can still restore backups made by earlier versions of this app.
 
 ## Known quirks
 

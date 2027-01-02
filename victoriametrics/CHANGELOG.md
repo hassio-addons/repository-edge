@@ -1,4 +1,46 @@
 # Changelog since v0.5.0
+- Back up while running, using a VictoriaMetrics snapshot (#32)
+
+* Back up while running, using a VictoriaMetrics snapshot
+
+The app used to be backed up cold: Home Assistant stopped it for the
+duration of every backup. Anything pushed to it in that time is lost, since
+the InfluxDB integration does not buffer writes. On a 2 GB database that was
+about 2.5 minutes per backup, and 1393 dropped events in one observed run.
+
+Back up hot instead. Right before a backup, a pre-backup command flushes
+pending data, asks VictoriaMetrics for an instant snapshot and turns it
+into a self-contained copy made of hard links (the snapshot itself is only
+a set of links into the live data, so it cannot be backed up as it is). The
+live data is excluded from the backup, and the copy is removed again after
+it. When the app is restored, the copy is moved into place before
+VictoriaMetrics starts.
+
+Backups made by earlier versions can still be restored, as they hold the
+live data.
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01WYE2nxxK39a4kLJfwpS2ow
+
+* Address review: keep other snapshots, include legacy index, safer restore order
+
+- vm-backup-pre only deletes the snapshot it made itself instead of
+  calling /snapshot/delete_all
+- also copy the legacy indexdb of databases created by old versions
+- vm-restore moves data last so an interrupted restore is repeated
+- DOCS.md: soften the disk space statement
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01WYE2nxxK39a4kLJfwpS2ow
+
+* Support stopped apps and the latest VictoriaMetrics
+
+* Remove the default backup mode
+
+---------
+
+Co-authored-by: Claude Sonnet 5.5 <noreply@anthropic.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - Cache successful Supervisor auth checks in nginx (#33)
 
 * Cache successful Supervisor auth checks in nginx
