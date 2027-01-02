@@ -1,4 +1,5 @@
 # Changelog since v5.3.2
+- 👷 Check and format everything with prek (#689) 
 - 🐛 Let the UniFi database stop cleanly (#688)
 
 UniFi starts its own MongoDB database, but leaves it running when it stops. S6
