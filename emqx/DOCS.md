@@ -36,7 +36,7 @@ comparison to installing any other Home Assistant app.
 1. Be sure to first set up authentication in for your MQTT client, but setting
    up an authentication method in the EMQX web UI under "Access Control" ->
    "Authentication".
-1. Read the step above again and **make sure** you have set up authetication.
+1. Read the step above again and **make sure** you have set up authentication.
 
 _Notes:_
 
@@ -111,9 +111,9 @@ to merge them.
 - This app cannot run simultaneously with the Mosquitto app.
 - EMQX uses ports 1883, 8083, 8084, and 8883 by default. It is possible
   one of your existing apps conflicts with that. In such cases, either
-  change the ports of the other app or change the listner ports of EMQX.
+  change the ports of the other app or change the listener ports of EMQX.
   To change the ports of EMQX, you will need to temporary stop the conflicting
-  app, as you need to access the EMQX web UI to change the listner ports.
+  app, as you need to access the EMQX web UI to change the listener ports.
 - The WebRTC integration by AlexxIT is known to cause a port conflict on
   port 8083. Temporary disabling the integration (similar as the point above
   for apps) can be used to allow accessing the EMQX web UI to adjust the
