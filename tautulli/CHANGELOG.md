@@ -1,4 +1,6 @@
 # Changelog since v6.1.2
+- 🎨 Use four spaces in the Dockerfile (#475) 
+- 👷 Check and format everything with prek (#474) 
 - ♻️ Use the shared stop script of the base image (#473) 
 - ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.7.0 (#472)
 

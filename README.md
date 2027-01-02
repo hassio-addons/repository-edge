@@ -869,10 +869,10 @@ SOFTWARE.
 [addon-doc-tasmoadmin]: https://github.com/hassio-addons/app-tasmoadmin/blob/db733f5/README.md
 [tasmoadmin-issue]: https://github.com/hassio-addons/app-tasmoadmin/issues
 [tasmoadmin-version-shield]: https://img.shields.io/badge/version-db733f5-blue.svg
-[addon-tautulli]: https://github.com/hassio-addons/app-tautulli/tree/b4cf86a
-[addon-doc-tautulli]: https://github.com/hassio-addons/app-tautulli/blob/b4cf86a/README.md
+[addon-tautulli]: https://github.com/hassio-addons/app-tautulli/tree/9e5dd44
+[addon-doc-tautulli]: https://github.com/hassio-addons/app-tautulli/blob/9e5dd44/README.md
 [tautulli-issue]: https://github.com/hassio-addons/app-tautulli/issues
-[tautulli-version-shield]: https://img.shields.io/badge/version-b4cf86a-blue.svg
+[tautulli-version-shield]: https://img.shields.io/badge/version-9e5dd44-blue.svg
 [addon-thelounge]: https://github.com/hassio-addons/app-thelounge/tree/76368de
 [addon-doc-thelounge]: https://github.com/hassio-addons/app-thelounge/blob/76368de/README.md
 [thelounge-issue]: https://github.com/hassio-addons/app-thelounge/issues
