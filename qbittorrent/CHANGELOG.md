@@ -1,4 +1,5 @@
 # Changelog since v0.1.1
+- 🐛 Make the web interface work on any published port (#42) 
 - 🎨 Use four spaces in the Dockerfile (#41) 
 - 👷 Check and format everything with prek (#40) 
 - ♻️ Use the shared stop script of the base image (#39) 

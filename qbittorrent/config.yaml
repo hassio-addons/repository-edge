@@ -1,5 +1,5 @@
 name: qBittorrent
-version: 9e1ca54
+version: e5bc38f
 slug: qbittorrent
 description: Fast, stable and lightweight BitTorrent client
 url: https://github.com/hassio-addons/app-qbittorrent

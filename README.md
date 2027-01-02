@@ -933,10 +933,10 @@ SOFTWARE.
 [addon-doc-phpmyadmin]: https://github.com/hassio-addons/app-phpmyadmin/blob/b2f49e7/README.md
 [phpmyadmin-issue]: https://github.com/hassio-addons/app-phpmyadmin/issues
 [phpmyadmin-version-shield]: https://img.shields.io/badge/version-b2f49e7-blue.svg
-[addon-qbittorrent]: https://github.com/hassio-addons/app-qbittorrent/tree/9e1ca54
-[addon-doc-qbittorrent]: https://github.com/hassio-addons/app-qbittorrent/blob/9e1ca54/README.md
+[addon-qbittorrent]: https://github.com/hassio-addons/app-qbittorrent/tree/e5bc38f
+[addon-doc-qbittorrent]: https://github.com/hassio-addons/app-qbittorrent/blob/e5bc38f/README.md
 [qbittorrent-issue]: https://github.com/hassio-addons/app-qbittorrent/issues
-[qbittorrent-version-shield]: https://img.shields.io/badge/version-9e1ca54-blue.svg
+[qbittorrent-version-shield]: https://img.shields.io/badge/version-e5bc38f-blue.svg
 [discord-ha]: https://discord.gg/c5DvZ4e
 [discord]: https://discord.me/hassioaddons
 [forum-frenck]: https://community.home-assistant.io/u/frenck/?u=frenck

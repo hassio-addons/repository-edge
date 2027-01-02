@@ -244,6 +244,12 @@ torrents and expects the files to still be where it left them.
   sidebar panel to, and `6881` is what the container publishes. Changing the
   web interface port inside qBittorrent breaks the panel straight away, and is
   undone at the next restart.
+- qBittorrent itself refuses requests for any other port than `8080`. If you
+  publish the web interface as another number, this app turns off "Enable Host
+  header validation", under **Tools** > **Options** > **Web UI**. That check
+  allows every name by default, so you don't lose anything. If you did fill in
+  your own "Server domains" there, this app leaves it on and the web interface
+  only works as port `8080`.
 - Changing the host side of port `6881` in the "Network" section does not
   change the port qBittorrent tells peers about. See
   [Incoming connections](#incoming-connections).
