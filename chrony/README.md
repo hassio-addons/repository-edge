@@ -34,5 +34,5 @@ If you are more interested in stable releases of our apps:
 [buymeacoffee]: https://www.buymeacoffee.com/sinclairpaul
 [maintenance-shield]: https://img.shields.io/maintenance/yes/2026.svg
 [project-stage-shield]: https://img.shields.io/badge/project%20stage-production%20ready-brightgreen.svg
-[release-shield]: https://img.shields.io/badge/version-4232a48-blue.svg
-[release]: https://github.com/hassio-addons/app-chrony/tree/4232a48
+[release-shield]: https://img.shields.io/badge/version-f377444-blue.svg
+[release]: https://github.com/hassio-addons/app-chrony/tree/f377444

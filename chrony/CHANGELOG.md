@@ -1,4 +1,15 @@
 # Changelog since v6.1.0
+- 👷 Check and format everything with prek (#246) 
+- Allow pools and servers (#215)
+
+Chrony allows both pools and servers to be used simultaneously.
+For example using a local time server in addition to a public
+NTP service.
+* Support both `ntp_pool` and `ntp_server` to be used at the same time.
+* Add `maxsources` option to pool configuration.
+
+Signed-off-by: SuperQ <superq@gmail.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - ♻️ Use the shared stop script of the base image (#245) 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.0 (#244)
 

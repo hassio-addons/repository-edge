@@ -1,5 +1,5 @@
 name: chrony
-version: 4232a48
+version: f377444
 slug: chrony
 description: A local NTP (Network Time Protocol) server for cameras etc.
 url: https://github.com/hassio-addons/app-chrony
@@ -17,16 +17,14 @@ ports_description:
   123/udp: NTP; Network Time Protocol
 options:
   set_system_clock: true
-  mode: pool
   ntp_pool: pool.ntp.org
-  ntp_server:
-  - 54.39.13.155
-  - briareus.schulte.org
+  ntp_server: []
 schema:
   log_level: list(trace|debug|info|notice|warning|error|fatal)?
   set_system_clock: bool
   ntp_pool: str?
+  ntp_pool_maxsources: int(1,16)?
   ntp_server:
   - str?
-  mode: list(pool|server)
+  mode: list(pool|server)?
 image: ghcr.io/hassio-addons/chrony

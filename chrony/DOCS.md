@@ -26,11 +26,9 @@ Example app configuration:
 
 ```yaml
 set_system_clock: true
-mode: pool
 ntp_pool: pool.ntp.org
 ntp_server:
-  - 54.39.13.155
-  - briareus.schulte.org
+  - 192.168.1.10
 ```
 
 **Note**: _This is just an example, don't copy and paste it! Create your own!_
@@ -59,25 +57,35 @@ The `set_system_clock` option configures chrony to set the local system clock.
 For some systems it may be preferable to use a different mechanism for
 setting the system time.
 
-### Option: `mode`
-
-The `mode` option configures chrony to use either `pool` or `server` mode.
-These options are:
-
-- `pool`: References a pool of servers such as pool.ntp.org (Recommended).
-- `server`: References a list of specific names or addresses.
-
-Based on the mode the `ntp_pool` or `ntp_server` option will be used.
-
 ### Option: `ntp_pool`
 
-Used by pool mode and configures the pool name to be used, should be a DNS
-record with multiple entries. The application will select which to reference.
+The name of the NTP pool to get the time from. This should be a DNS record with
+multiple entries, chrony selects which ones to use.
+
+You can use a pool and servers at the same time, and need at least one of them.
+Make this option empty if you only want to use the servers in `ntp_server`:
+
+```yaml
+ntp_pool: ""
+```
+
+### Option: `ntp_pool_maxsources`
+
+The maximum number of servers to use from the pool, between 1 and 16.
+It is 4 if you don't set this option.
 
 ### Option: `ntp_server`
 
-Used by server mode, an array of server names or IP Addresses used as the
-time source. The application will select which to reference.
+A list of names or IP addresses of servers to get the time from, for example, a
+time server in your own network. It is empty by default.
+
+### Option: `mode`
+
+This option is deprecated, please don't use it anymore. It used to select either
+`pool` or `server`, but these can be used together now.
+
+If you still have it set, the app removes it when it starts. It also empties the
+option it made the app ignore, so the app keeps using the same time servers.
 
 ## Changelog & Releases
 
