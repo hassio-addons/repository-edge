@@ -36,6 +36,6 @@ If you are more interested in stable releases of our apps:
 [buymeacoffee]: https://www.buymeacoffee.com/sinclairpaul
 [maintenance-shield]: https://img.shields.io/maintenance/yes/2026.svg
 [project-stage-shield]: https://img.shields.io/badge/project%20stage-production%20ready-brightgreen.svg
-[release-shield]: https://img.shields.io/badge/version-1096a38-blue.svg
-[release]: https://github.com/hassio-addons/app-bookstack/tree/1096a38
+[release-shield]: https://img.shields.io/badge/version-dc8cd9e-blue.svg
+[release]: https://github.com/hassio-addons/app-bookstack/tree/dc8cd9e
 [screenshot]: https://github.com/hassio-addons/app-bookstack/raw/main/images/screenshot.png
