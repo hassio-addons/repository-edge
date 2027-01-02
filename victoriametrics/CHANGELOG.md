@@ -1,4 +1,5 @@
 # Changelog since v0.5.0
+- 👷 Check and format everything with prek (#61) 
 - Add option to set the flush interval (#48)
 
 VictoriaMetrics forces its in-memory data to disk every 5 seconds by
