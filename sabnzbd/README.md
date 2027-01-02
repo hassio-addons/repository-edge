@@ -40,5 +40,5 @@ If you are more interested in stable releases of our apps:
 [forum]: https://community.home-assistant.io/t/?u=frenck
 [maintenance-shield]: https://img.shields.io/maintenance/yes/2026.svg
 [project-stage-shield]: https://img.shields.io/badge/project%20stage-experimental-yellow.svg
-[release-shield]: https://img.shields.io/badge/version-7d047ec-blue.svg
-[release]: https://github.com/hassio-addons/app-sabnzbd/tree/7d047ec
+[release-shield]: https://img.shields.io/badge/version-69daab7-blue.svg
+[release]: https://github.com/hassio-addons/app-sabnzbd/tree/69daab7
