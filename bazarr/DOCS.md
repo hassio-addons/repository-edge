@@ -19,8 +19,8 @@ comparison to installing any other Home Assistant app.
 1. Complete the wizard shown on screen.
 
 - Set the download folders to, for example,
-  `/media/bazarr/Donwloads/complete` and
-  `/media/bazarr/Donwloads/incomplete`
+  `/media/bazarr/Downloads/complete` and
+  `/media/bazarr/Downloads/incomplete`
 
 ## Configuration
 

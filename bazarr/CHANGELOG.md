@@ -1,4 +1,5 @@
 # Changelog since v0.7.0
+- 👷 Check and format everything with prek (#132) 
 - ♻️ Use the shared stop script of the base image (#131) 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.0 (#130)
 
