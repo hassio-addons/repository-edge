@@ -1,4 +1,8 @@
 # Changelog since v0.26.5
+- 📚 Say app instead of add-on (#622) 
+- 🔒 Install frontend packages from Grocy's own lock file (#621)
+
+Use the yarn.lock that Grocy ships, so a wrong hash or an outdated lock file fails the build. Also check the registry signatures. 
 - 👷 Check and format everything with prek (#620) 
 - Implement native Home Assistant Ingress authentication (#544)
 
