@@ -1,4 +1,17 @@
 # Changelog since v5.2.3
+- 📚 Document the codec setting (#272)
+
+* 📚 Document latency_rtp 2267 ms cap and codec choice
+
+Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+Session: aircast-self-healing-102526
+
+* Drop the latency note, clarify the codec option
+
+---------
+
+Co-authored-by: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - 👷 Check and format everything with prek (#285) 
 - ♻️ Use the shared stop script of the base image (#284) 
 - ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.7.0 (#283)
