@@ -1,4 +1,7 @@
 # Changelog since v0.18.2
+- Add APC Modbus USB support via networkupstools/libmodbus (rtu_usb) (#544)
+
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - 👷 Check and format everything with prek (#555) 
 - ✅ Test that the app works (#554) 
 - ♻️ Use the shared stop script of the base image (#553) 
