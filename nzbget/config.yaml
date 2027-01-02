@@ -1,5 +1,5 @@
 name: NZBGet
-version: 6a75421
+version: a1b65f0
 slug: nzbget
 description: Efficient Usenet downloader, written in C++
 url: https://github.com/hassio-addons/app-nzbget

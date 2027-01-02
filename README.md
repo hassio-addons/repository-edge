@@ -793,10 +793,10 @@ SOFTWARE.
 [addon-doc-mealie]: https://github.com/hassio-addons/app-mealie/blob/da4ec0e/README.md
 [mealie-issue]: https://github.com/hassio-addons/app-mealie/issues
 [mealie-version-shield]: https://img.shields.io/badge/version-da4ec0e-blue.svg
-[addon-nzbget]: https://github.com/hassio-addons/app-nzbget/tree/6a75421
-[addon-doc-nzbget]: https://github.com/hassio-addons/app-nzbget/blob/6a75421/README.md
+[addon-nzbget]: https://github.com/hassio-addons/app-nzbget/tree/a1b65f0
+[addon-doc-nzbget]: https://github.com/hassio-addons/app-nzbget/blob/a1b65f0/README.md
 [nzbget-issue]: https://github.com/hassio-addons/app-nzbget/issues
-[nzbget-version-shield]: https://img.shields.io/badge/version-6a75421-blue.svg
+[nzbget-version-shield]: https://img.shields.io/badge/version-a1b65f0-blue.svg
 [addon-nut]: https://github.com/hassio-addons/app-nut/tree/154e5f8
 [addon-doc-nut]: https://github.com/hassio-addons/app-nut/blob/154e5f8/README.md
 [nut-issue]: https://github.com/hassio-addons/app-nut/issues
