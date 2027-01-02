@@ -1,4 +1,10 @@
 # Changelog since v8.2.0
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.1 (#383)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ✅ Test what the app does with its options (#382) 
+- 🐛 Remove the access of clients that are not in the options anymore (#381) 
+- 🐛 Fix ports with an IP address and without a published port (#380) 
 - 👷 Check and format everything with prek (#379) 
 - ✅ Test that the app works (#378) 
 - 📚 Explain the ports of the SOCKS and HTTP proxy (#377)

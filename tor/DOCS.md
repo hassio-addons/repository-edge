@@ -134,6 +134,9 @@ Valid client names are 1 to 16 characters long and only use characters in
 `A-Za-z0-9+-_` (no spaces). If this option is set, the hidden service is not
 accessible for clients without authorization anymore.
 
+If you remove a client from this list, the app deletes its keys and that client
+can't access the hidden service anymore. Adding it again gives it a new key.
+
 Clients need to place the generated `.auth_private` file in their Tor
 `ClientOnionAuthDir` directory. See the [Tor client access setup](#tor-client-access-setup)
 section below for details.

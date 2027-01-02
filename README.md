@@ -877,10 +877,10 @@ SOFTWARE.
 [addon-doc-thelounge]: https://github.com/hassio-addons/app-thelounge/blob/861aa91/README.md
 [thelounge-issue]: https://github.com/hassio-addons/app-thelounge/issues
 [thelounge-version-shield]: https://img.shields.io/badge/version-861aa91-blue.svg
-[addon-tor]: https://github.com/hassio-addons/app-tor/tree/7f56ec7
-[addon-doc-tor]: https://github.com/hassio-addons/app-tor/blob/7f56ec7/README.md
+[addon-tor]: https://github.com/hassio-addons/app-tor/tree/f7b0647
+[addon-doc-tor]: https://github.com/hassio-addons/app-tor/blob/f7b0647/README.md
 [tor-issue]: https://github.com/hassio-addons/app-tor/issues
-[tor-version-shield]: https://img.shields.io/badge/version-7f56ec7-blue.svg
+[tor-version-shield]: https://img.shields.io/badge/version-f7b0647-blue.svg
 [addon-traccar]: https://github.com/hassio-addons/app-traccar/tree/7775af1
 [addon-doc-traccar]: https://github.com/hassio-addons/app-traccar/blob/7775af1/README.md
 [traccar-issue]: https://github.com/hassio-addons/app-traccar/issues
