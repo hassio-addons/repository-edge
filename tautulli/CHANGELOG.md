@@ -1,4 +1,7 @@
 # Changelog since v6.1.2
+- ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.7.1 (#476)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - Add Ingress and sidebar support (#445)
 
 * Create config.yaml
