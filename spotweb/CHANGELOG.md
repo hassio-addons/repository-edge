@@ -1,4 +1,5 @@
 # Changelog since v0.2.0
+- 👷 Check and format everything with prek (#41) 
 - ⬆️ Update Spotweb to fff12a5 (#36)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
