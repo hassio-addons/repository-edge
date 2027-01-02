@@ -1,4 +1,5 @@
 # Changelog since v0.1.0
+- 👷 Check and format everything with prek (#34) 
 - ✨ Add extra_sources option (#7)
 
 File Browser works out the used and free space per source, so a drive
