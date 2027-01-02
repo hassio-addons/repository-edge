@@ -1,4 +1,5 @@
 # Changelog since v0.28.3
+- 👷 Check and format everything with prek (#494) 
 - ✨ Add a health check (#487)
 
 * feat: add Supervisor watchdog healthcheck URL
