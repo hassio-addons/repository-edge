@@ -1,4 +1,6 @@
 # Changelog since v6.3.2
+- 🐛 Make the block host options work again (#775) 
+- ✅ Test what AdGuard Home does with its options (#774) 
 - 👷 Check and format everything with prek (#773) 
 - ♻️ Use the shared stop script of the base image (#772) 
 - ♻️ Use the same NGINX setup as the other apps (#771) 
