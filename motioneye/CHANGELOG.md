@@ -1,4 +1,5 @@
 # Changelog since v0.24.1
+- 👷 Check and format everything with prek (#674) 
 - ♻️ Align default configuration with motionEye 0.44.0 (#673)
 
 motion.conf:
