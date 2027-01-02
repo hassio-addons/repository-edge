@@ -1,5 +1,5 @@
 name: Audiobookshelf
-version: 50684b8
+version: f9fed34
 slug: audiobookshelf
 description: Self-hosted audiobook and podcast server
 url: https://github.com/hassio-addons/app-audiobookshelf
