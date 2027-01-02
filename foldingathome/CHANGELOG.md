@@ -1,4 +1,5 @@
 # Changelog since v1.0.0
+- 👷 Check and format everything with prek (#118) 
 - 🐛 Stop Folding@home at once while the client is starting (#117)
 
 The service that tells the client to start folding waits up to 5 minutes until
