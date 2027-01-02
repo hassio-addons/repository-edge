@@ -1,4 +1,7 @@
 # Changelog since v6.0.1
+- ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.7.1 (#442)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - 👷 Check and format everything with prek (#441) 
 - ✅ Test that the app works (#440) 
 - 🐛 Make remote backup and restore work, when enabled (#439)
