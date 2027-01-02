@@ -1,4 +1,5 @@
 # Changelog since v22.2.2
+- 👷 Check and format everything with prek (#2360) 
 - ⬆️ Update protobufjs to v8 (#2358)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
