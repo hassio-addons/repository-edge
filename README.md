@@ -693,10 +693,10 @@ SOFTWARE.
 [addon-doc-ssh]: https://github.com/hassio-addons/app-ssh/blob/9d1712d/README.md
 [ssh-issue]: https://github.com/hassio-addons/app-ssh/issues
 [ssh-version-shield]: https://img.shields.io/badge/version-9d1712d-blue.svg
-[addon-aircast]: https://github.com/hassio-addons/app-aircast/tree/aeca578
-[addon-doc-aircast]: https://github.com/hassio-addons/app-aircast/blob/aeca578/README.md
+[addon-aircast]: https://github.com/hassio-addons/app-aircast/tree/b26c8da
+[addon-doc-aircast]: https://github.com/hassio-addons/app-aircast/blob/b26c8da/README.md
 [aircast-issue]: https://github.com/hassio-addons/app-aircast/issues
-[aircast-version-shield]: https://img.shields.io/badge/version-aeca578-blue.svg
+[aircast-version-shield]: https://img.shields.io/badge/version-b26c8da-blue.svg
 [addon-airsonos]: https://github.com/hassio-addons/app-airsonos/tree/0329ce5
 [addon-doc-airsonos]: https://github.com/hassio-addons/app-airsonos/blob/0329ce5/README.md
 [airsonos-issue]: https://github.com/hassio-addons/app-airsonos/issues
