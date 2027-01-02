@@ -1,4 +1,42 @@
 # Changelog since v0.5.0
+- Cache successful Supervisor auth checks in nginx (#33)
+
+* Cache successful Supervisor auth checks in nginx
+
+Fixes hassio-addons/app-victoriametrics#28
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01WYE2nxvkn9qwrNPdP8KfgL
+
+* Enable proxy buffering for cached Supervisor auth location
+
+proxy_params.conf sets proxy_buffering off for the whole server, which
+nginx inherits into /authentication. nginx does not store unbuffered
+responses in the proxy cache, so the auth cache would never be filled.
+Buffering the tiny auth response is harmless; query streaming in
+location / stays unbuffered.
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01WYE2nvorV8EPfYtELpn4XM
+
+* Keep the auth cache in memory and shorten it to one minute
+
+The cache key is the Authorization header, which carries the password
+in reusable form. Move the cache to /dev/shm so it is never written to
+the container's disk, and cut the validity from 5 minutes to 1 minute
+(inactive entries are purged after 1 minute as well). That still avoids
+nearly all Core password checks for a client writing every second and
+limits how long a changed or removed login keeps working.
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01WYE2nvorV8EPfYtELpn4XM
+
+* Keep the login cache off the disk, and document it
+
+---------
+
+Co-authored-by: Claude <noreply@anthropic.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - 👷 Check and format everything with prek (#61) 
 - Add option to set the flush interval (#48)
 

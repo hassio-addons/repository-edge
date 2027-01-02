@@ -746,6 +746,11 @@ curl -u "your-ha-user:your-password" \
   "http://homeassistant.local:8428/api/v1/query?query=up"
 ```
 
+A successful check is remembered for one minute, so Home Assistant doesn't have
+to verify the password again for every single request. This means that after you
+change a password or remove a user, the old login can keep working on this port
+for up to a minute.
+
 **Warning**: _Without that check, anybody who can reach the port can read
 every metric you have collected and delete the entire database in a single
 request. Leave `leave_front_door_open` alone._
