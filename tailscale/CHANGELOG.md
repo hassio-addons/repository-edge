@@ -1,4 +1,25 @@
 # Changelog since v0.32.3
+- Show timestamps in app logs by default (#821)
+
+* Show timestamps in app logs by default
+
+* Make sed, grep and awk parameter usage consistent
+
+* Remove timestamp for web service also
+
+* Drop superfluous arguments from awk commands
+
+* Use awk for log filtering instead of sed
+
+BusyBox sed reads one line ahead so it knows whether the current line is the last one (the $ address). Line N is only processed once line N+1 arrives or the input closes.
+
+stdbuf can't fix that, because this isn't a buffering problem: sed is deliberately holding the line.
+
+* make tailscaled to use log-formatter
+
+---------
+
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.1 (#860)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
