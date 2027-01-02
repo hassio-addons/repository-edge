@@ -701,10 +701,10 @@ SOFTWARE.
 [addon-doc-airsonos]: https://github.com/hassio-addons/app-airsonos/blob/eb94347/README.md
 [airsonos-issue]: https://github.com/hassio-addons/app-airsonos/issues
 [airsonos-version-shield]: https://img.shields.io/badge/version-eb94347-blue.svg
-[addon-appdaemon]: https://github.com/hassio-addons/app-appdaemon/tree/64b2853
-[addon-doc-appdaemon]: https://github.com/hassio-addons/app-appdaemon/blob/64b2853/README.md
+[addon-appdaemon]: https://github.com/hassio-addons/app-appdaemon/tree/d9f27b5
+[addon-doc-appdaemon]: https://github.com/hassio-addons/app-appdaemon/blob/d9f27b5/README.md
 [appdaemon-issue]: https://github.com/hassio-addons/app-appdaemon/issues
-[appdaemon-version-shield]: https://img.shields.io/badge/version-64b2853-blue.svg
+[appdaemon-version-shield]: https://img.shields.io/badge/version-d9f27b5-blue.svg
 [addon-audiobookshelf]: https://github.com/hassio-addons/app-audiobookshelf/tree/f9fed34
 [addon-doc-audiobookshelf]: https://github.com/hassio-addons/app-audiobookshelf/blob/f9fed34/README.md
 [audiobookshelf-issue]: https://github.com/hassio-addons/app-audiobookshelf/issues
