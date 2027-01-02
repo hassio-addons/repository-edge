@@ -1,4 +1,5 @@
 # Changelog since v24.2.1
+- 📚 Say app instead of add-on (#1224) 
 - 👷 Check and format everything with prek (#1223) 
 - Add support for auth via TrustedUserCAKeys (#1200)
 

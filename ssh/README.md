@@ -17,7 +17,7 @@ also includes a command-line tool to do things like restart, update,
 and check your instance.
 
 This is an enhanced version of the provided
-[SSH add-on by Home Assistant][hass-ssh] and focuses on security,
+[SSH app by Home Assistant][hass-ssh] and focuses on security,
 usability, flexibility and also provides access using a web interface.
 
 ![Web Terminal in the Home Assistant Frontend][screenshot]
@@ -96,7 +96,7 @@ If you are more interested in stable releases of our apps:
 [patreon-shield]: https://frenck.dev/wp-content/uploads/2019/12/patreon.png
 [patreon]: https://www.patreon.com/frenck
 [project-stage-shield]: https://img.shields.io/badge/project%20stage-production%20ready-brightgreen.svg
-[release-shield]: https://img.shields.io/badge/version-ef2f829-blue.svg
-[release]: https://github.com/hassio-addons/app-ssh/tree/ef2f829
+[release-shield]: https://img.shields.io/badge/version-fae45df-blue.svg
+[release]: https://github.com/hassio-addons/app-ssh/tree/fae45df
 [screenshot]: https://github.com/hassio-addons/app-ssh/raw/main/images/screenshot.png
 [zsh]: https://en.wikipedia.org/wiki/Z_shell
