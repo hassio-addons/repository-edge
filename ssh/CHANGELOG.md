@@ -1,4 +1,5 @@
 # Changelog since v24.2.1
+- 👷 Check and format everything with prek (#1223) 
 - Add support for auth via TrustedUserCAKeys (#1200)
 
 Co-authored-by: Franck Nijhof <git@frenck.dev> 

@@ -1,5 +1,5 @@
 name: Advanced SSH & Web Terminal
-version: 9d1712d
+version: ef2f829
 slug: ssh
 description: A supercharged SSH & Web Terminal access to your Home Assistant instance
 url: https://github.com/hassio-addons/app-ssh
