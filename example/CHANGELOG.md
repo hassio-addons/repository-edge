@@ -1,4 +1,5 @@
 # Changelog since v14.0.1
+- 👷 Use the shared prek configuration (#262) 
 - 👷 Check and format everything with prek (#261)
 
 * 👷 Check and format everything with prek
