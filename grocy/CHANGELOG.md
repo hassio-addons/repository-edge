@@ -1,4 +1,5 @@
 # Changelog since v0.26.5
+- 👷 Check and format everything with prek (#620) 
 - Implement native Home Assistant Ingress authentication (#544)
 
 * Erase HTTP_REMOTE_USER header.

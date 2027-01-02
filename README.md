@@ -757,10 +757,10 @@ SOFTWARE.
 [addon-doc-grafana]: https://github.com/hassio-addons/app-grafana/blob/23c959a/README.md
 [grafana-issue]: https://github.com/hassio-addons/app-grafana/issues
 [grafana-version-shield]: https://img.shields.io/badge/version-23c959a-blue.svg
-[addon-grocy]: https://github.com/hassio-addons/app-grocy/tree/334d451
-[addon-doc-grocy]: https://github.com/hassio-addons/app-grocy/blob/334d451/README.md
+[addon-grocy]: https://github.com/hassio-addons/app-grocy/tree/403da88
+[addon-doc-grocy]: https://github.com/hassio-addons/app-grocy/blob/403da88/README.md
 [grocy-issue]: https://github.com/hassio-addons/app-grocy/issues
-[grocy-version-shield]: https://img.shields.io/badge/version-334d451-blue.svg
+[grocy-version-shield]: https://img.shields.io/badge/version-403da88-blue.svg
 [addon-homebox]: https://github.com/hassio-addons/app-homebox/tree/bdad882
 [addon-doc-homebox]: https://github.com/hassio-addons/app-homebox/blob/bdad882/README.md
 [homebox-issue]: https://github.com/hassio-addons/app-homebox/issues
