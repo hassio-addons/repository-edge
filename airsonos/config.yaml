@@ -1,5 +1,5 @@
 name: AirSonos
-version: eb94347
+version: 046f5e3
 slug: airsonos
 description: AirPlay capabilities for your Sonos (and UPnP) devices.
 url: https://github.com/hassio-addons/app-airsonos

@@ -697,10 +697,10 @@ SOFTWARE.
 [addon-doc-aircast]: https://github.com/hassio-addons/app-aircast/blob/a13c57f/README.md
 [aircast-issue]: https://github.com/hassio-addons/app-aircast/issues
 [aircast-version-shield]: https://img.shields.io/badge/version-a13c57f-blue.svg
-[addon-airsonos]: https://github.com/hassio-addons/app-airsonos/tree/eb94347
-[addon-doc-airsonos]: https://github.com/hassio-addons/app-airsonos/blob/eb94347/README.md
+[addon-airsonos]: https://github.com/hassio-addons/app-airsonos/tree/046f5e3
+[addon-doc-airsonos]: https://github.com/hassio-addons/app-airsonos/blob/046f5e3/README.md
 [airsonos-issue]: https://github.com/hassio-addons/app-airsonos/issues
-[airsonos-version-shield]: https://img.shields.io/badge/version-eb94347-blue.svg
+[airsonos-version-shield]: https://img.shields.io/badge/version-046f5e3-blue.svg
 [addon-appdaemon]: https://github.com/hassio-addons/app-appdaemon/tree/d9f27b5
 [addon-doc-appdaemon]: https://github.com/hassio-addons/app-appdaemon/blob/d9f27b5/README.md
 [appdaemon-issue]: https://github.com/hassio-addons/app-appdaemon/issues
